@@ -1,4 +1,4 @@
-const CACHE_NAME = 'nexus-pulse-v1';
+const CACHE_NAME = 'nexus-pulse-v2';
 const CORE_ASSETS = [
   './',
   './index.html',
