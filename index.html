@@ -128,6 +128,45 @@
       from { transform: rotate(0deg); }
       to { transform: rotate(360deg); }
     }
+
+    /* NHK Unified Motion System */
+    button, a.group, article.glass-card {
+      transition: transform 0.2s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.2s ease, border-color 0.2s ease, box-shadow 0.22s ease, color 0.18s ease;
+    }
+    button:active { transform: scale(0.96); }
+    a.group:active { transform: scale(0.988); }
+    .ripple-host { position: relative; overflow: hidden; }
+    .nhk-ripple {
+      position: absolute;
+      border-radius: 9999px;
+      pointer-events: none;
+      transform: translate(-50%, -50%) scale(0);
+      background: radial-gradient(circle, rgba(56, 189, 248, 0.40) 0%, rgba(139, 92, 246, 0.16) 55%, transparent 72%);
+      animation: nhkRipple 500ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    @keyframes nhkRipple {
+      0% { transform: translate(-50%, -50%) scale(0); opacity: 0.9; }
+      100% { transform: translate(-50%, -50%) scale(1); opacity: 0; }
+    }
+    @keyframes panelReveal {
+      from { opacity: 0; transform: translateY(10px) scale(0.992); }
+      to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+    .animate-reveal { animation: panelReveal 310ms cubic-bezier(0.22, 1, 0.36, 1) both; }
+    @keyframes drawerSlide {
+      from { transform: translateX(100%); opacity: 0.7; }
+      to { transform: translateX(0); opacity: 1; }
+    }
+    .drawer-slide { animation: drawerSlide 240ms cubic-bezier(0.22, 1, 0.36, 1) both; }
+    @keyframes bookmarkBounce {
+      0% { transform: scale(1); }
+      45% { transform: scale(1.24); }
+      100% { transform: scale(1); }
+    }
+    .bookmark-pop { animation: bookmarkBounce 300ms cubic-bezier(0.22, 1, 0.36, 1); }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+    }
     .no-scrollbar::-webkit-scrollbar {
       display: none;
     }
@@ -429,7 +468,7 @@
 
   <!-- Slide-Over Saved Briefings Drawer -->
   <div id="bookmarkDrawerBackdrop" class="hidden fixed inset-0 z-50 bg-black/70 backdrop-blur-sm flex justify-end">
-    <div class="w-full max-w-md bg-slate-950 border-l border-slate-800 h-full flex flex-col shadow-2xl">
+    <div class="drawer-slide w-full max-w-md bg-slate-950 border-l border-slate-800 h-full flex flex-col shadow-2xl">
       <div class="p-4 border-b border-slate-800 flex items-center justify-between">
         <div class="flex items-center gap-2">
           <i data-lucide="bookmark" class="w-4 h-4 text-cyan-400"></i>
@@ -2907,12 +2946,12 @@
 
       if (heroStrip) {
         heroStrip.classList.toggle('hidden', topHeroes.length === 0);
-        heroStrip.innerHTML = topHeroes.map(({ outlet, story }) => {
+        heroStrip.innerHTML = topHeroes.map(({ outlet, story }, hIdx) => {
           const saved = isBookmarked(story.id);
           const age = formatRelativeAge(story.publishedAt) || story.date;
           const fresh = isFreshStory(story.publishedAt);
           return `
-            <article class="group relative rounded-2xl overflow-hidden border border-slate-800/90 hover:border-violet-400/55 bg-slate-950 shadow-xl transition min-h-[215px] flex flex-col justify-end">
+            <article style="animation-delay:${hIdx * 45}ms" class="animate-reveal group relative rounded-2xl overflow-hidden border border-slate-800/90 hover:border-violet-400/55 bg-slate-950 shadow-xl transition min-h-[215px] flex flex-col justify-end">
               ${story.image ? `
                 <img
                   src="${escapeHtml(story.image)}"
@@ -2972,7 +3011,7 @@
         return;
       }
 
-      grid.innerHTML = filteredOutlets.map(outlet => {
+      grid.innerHTML = filteredOutlets.map((outlet, oIdx) => {
         const [lead, ...rest] = outlet.stories;
         const leadSaved = lead ? isBookmarked(lead.id) : false;
         const leadAge = lead ? (formatRelativeAge(lead.publishedAt) || lead.date) : '';
@@ -2980,7 +3019,7 @@
         const leadSummary = lead ? (lead.enSummary || lead.summary || '') : '';
 
         return `
-          <article class="glass-card glass-card-hover rounded-2xl p-4 flex flex-col justify-between">
+          <article style="animation-delay:${Math.min(oIdx, 5) * 40}ms" class="animate-reveal glass-card glass-card-hover rounded-2xl p-4 flex flex-col justify-between">
             <div>
               <div class="flex items-center justify-between gap-2 pb-3 border-b border-slate-800/80">
                 <div class="flex items-center gap-2 min-w-0">
@@ -3144,8 +3183,8 @@
       const showMatches = state.footballMode === 'both' || state.footballMode === 'matches';
       const showStandings = state.footballMode === 'both' || state.footballMode === 'standings';
 
-      grid.innerHTML = leagues.map(league => `
-        <div class="space-y-3">
+      grid.innerHTML = leagues.map((league, lIdx) => `
+        <div style="animation-delay:${lIdx * 45}ms" class="animate-reveal space-y-3">
           <div class="flex flex-wrap items-center justify-between gap-2">
             <div class="flex items-center gap-2.5">
               <h3 class="text-base sm:text-lg font-bold text-white">${escapeHtml(league.name)}</h3>
@@ -3391,7 +3430,7 @@
       const countdown = item.state === 'in' ? '● LIVE NOW' : formatEventCountdown(item.isoDate);
 
       return `
-        <article class="glass-card glass-card-hover ${titleClass} rounded-2xl overflow-hidden flex flex-col justify-between">
+        <article class="animate-reveal glass-card glass-card-hover ${titleClass} rounded-2xl overflow-hidden flex flex-col justify-between">
           <div>
             <!-- Fight Poster Arena Header with Fighter Portraits -->
             <div class="${arenaClass} p-4 border-b border-slate-800/80 relative">
@@ -3474,7 +3513,7 @@
       const bWon = item.winner === item.fighterB;
 
       return `
-        <article class="glass-card glass-card-hover ${titleClass} rounded-2xl overflow-hidden flex flex-col justify-between">
+        <article class="animate-reveal glass-card glass-card-hover ${titleClass} rounded-2xl overflow-hidden flex flex-col justify-between">
           <div>
             <!-- Fight Result Poster Header with Winner Spotlight -->
             <div class="${arenaClass} p-4 border-b border-slate-800/80 relative">
@@ -3786,11 +3825,37 @@
         }
       });
 
+      // Global tactile click ripple on buttons & interactive cards
+      document.addEventListener('pointerdown', e => {
+        if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+        const host = e.target.closest('button, a.group');
+        if (!host || host.disabled) return;
+        const rect = host.getBoundingClientRect();
+        const size = Math.max(rect.width, rect.height) * 1.85;
+        host.classList.add('ripple-host');
+        const span = document.createElement('span');
+        span.className = 'nhk-ripple';
+        span.style.width = `${size}px`;
+        span.style.height = `${size}px`;
+        span.style.left = `${e.clientX - rect.left}px`;
+        span.style.top = `${e.clientY - rect.top}px`;
+        host.appendChild(span);
+        setTimeout(() => span.remove(), 520);
+      });
+
       document.getElementById('sectionNav').addEventListener('click', e => {
         const btn = e.target.closest('.nav-pill');
         if (!btn) return;
         state.activeSection = btn.dataset.section;
         renderSectionVisibility();
+        ['news', 'football', 'combat'].forEach(s => {
+          const sec = document.getElementById(`sec-${s}`);
+          if (sec && !sec.classList.contains('hidden')) {
+            sec.classList.remove('animate-reveal');
+            void sec.offsetWidth;
+            sec.classList.add('animate-reveal');
+          }
+        });
         if (typeof lucide !== 'undefined') lucide.createIcons();
       });
 
