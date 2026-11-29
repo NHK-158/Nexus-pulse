@@ -5,15 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
-    <link rel="manifest" href="./manifest.json" />
+  <meta name="apple-mobile-web-app-title" content="NHK Pulse" />
+  <link rel="manifest" href="./manifest.json" />
   <meta name="theme-color" content="#050814" />
-  <link rel="apple-touch-icon" href="./icons/icon-192.png" />
-  <title>NEXUS // PULSE — Futuristic Weather, News & Sports Command UI</title>
+  <link rel="apple-touch-icon" sizes="180x180" href="./icons/apple-touch-icon.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png" />
+  <title>NHK Pulse — Live News, European Football &amp; UFC/Boxing</title>
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
-  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
   <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
-  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
-  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
   <script>
     tailwind.config = {
       darkMode: 'class',
@@ -159,27 +158,27 @@
       <div class="flex flex-wrap items-center justify-between gap-3">
         <!-- Brand & Live Status -->
         <div class="flex items-center gap-3 min-w-0">
-          <a href="https://nhk-158.github.io/" title="Back to NHK Command" class="inline-flex items-center gap-1.5 rounded-xl border border-slate-700/80 bg-slate-900/90 px-2.5 py-2 text-xs font-mono text-slate-300 hover:border-cyan-400/60 hover:text-white transition shrink-0">
+          <a href="https://nhk-158.github.io/" title="Back to NHK Hub" class="inline-flex items-center gap-1.5 rounded-xl border border-slate-700/80 bg-slate-900/90 px-2.5 py-2 text-xs font-mono text-slate-300 hover:border-cyan-400/60 hover:text-white transition shrink-0">
             <i data-lucide="arrow-left" class="w-3.5 h-3.5 text-cyan-400"></i>
-            <span class="hidden sm:inline">NHK Command</span>
+            <span class="hidden sm:inline">NHK Hub</span>
           </a>
           <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-cyan-400 via-sky-500 to-violet-600 p-[1px] shrink-0 shadow-lg shadow-cyan-500/20">
             <div class="w-full h-full rounded-[11px] bg-slate-950 flex items-center justify-center">
-              <i data-lucide="radar" class="w-5 h-5 text-cyan-400"></i>
+              <i data-lucide="newspaper" class="w-5 h-5 text-cyan-400"></i>
             </div>
           </div>
           <div class="min-w-0">
             <div class="flex items-center gap-2">
               <h1 class="text-base sm:text-lg font-bold tracking-wider text-white truncate">
-                NEXUS <span class="text-cyan-400">//</span> PULSE
+                NHK <span class="text-cyan-400">PULSE</span>
               </h1>
               <span class="hidden sm:inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full text-[10px] font-mono uppercase tracking-widest bg-emerald-500/10 text-emerald-300 border border-emerald-500/30">
                 <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 pulse-dot"></span>
-                Sydney NSW (AEDT)
+                News • Football • Combat
               </span>
             </div>
             <p class="text-xs text-slate-400 font-mono truncate" id="liveClockDisplay">
-              Austral, NSW • Syncing live Sydney clock...
+              Sydney NSW • Syncing live clock...
             </p>
           </div>
         </div>
@@ -220,10 +219,7 @@
       <!-- Primary Section Switcher -->
       <nav aria-label="Primary dashboard sections" class="mt-3 flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-0.5" id="sectionNav">
         <button type="button" data-section="overview" class="nav-pill px-3.5 py-1.5 rounded-lg text-xs font-semibold tracking-wide transition whitespace-nowrap flex items-center gap-1.5">
-          <i data-lucide="layout-grid" class="w-3.5 h-3.5"></i> Command Overview
-        </button>
-        <button type="button" data-section="weather" class="nav-pill px-3.5 py-1.5 rounded-lg text-xs font-semibold tracking-wide transition whitespace-nowrap flex items-center gap-1.5">
-          <i data-lucide="cloud-lightning" class="w-3.5 h-3.5"></i> Weather & BOM Radar
+          <i data-lucide="layout-grid" class="w-3.5 h-3.5"></i> Pulse Overview
         </button>
         <button type="button" data-section="news" class="nav-pill px-3.5 py-1.5 rounded-lg text-xs font-semibold tracking-wide transition whitespace-nowrap flex items-center gap-1.5">
           <i data-lucide="newspaper" class="w-3.5 h-3.5"></i> News Matrix
@@ -249,209 +245,6 @@
       </div>
       <button id="resetSearchBannerBtn" type="button" class="text-xs font-mono text-cyan-300 hover:text-white underline underline-offset-4">Reset filter</button>
     </div>
-
-    <!-- ========================================================= -->
-    <!-- SECTION 1: WEATHER, LIVE BOM RADAR & TOP 5 WEATHER APPS   -->
-    <!-- ========================================================= -->
-    <section id="sec-weather" class="space-y-4">
-      <div class="flex flex-wrap items-center justify-between gap-3">
-        <div class="flex items-center gap-2.5">
-          <span class="w-2 h-6 rounded-full bg-gradient-to-b from-cyan-400 to-sky-600"></span>
-          <div>
-            <h2 class="text-lg sm:text-xl font-bold tracking-tight text-white">Austral, NSW Weather Telemetry, Live Radar & Apps</h2>
-            <p class="text-xs text-slate-400">Live observations via Badgerys Creek AWS (ID 067108) • Official BOM Austral forecast & live Sydney radar</p>
-          </div>
-        </div>
-        <div class="flex items-center gap-2">
-          <div class="inline-flex rounded-xl bg-slate-900/90 border border-slate-700/80 p-0.5 text-xs font-mono">
-            <button type="button" id="unitCBtn" class="px-2.5 py-1 rounded-lg transition">°C</button>
-            <button type="button" id="unitFBtn" class="px-2.5 py-1 rounded-lg transition">°F</button>
-          </div>
-        </div>
-      </div>
-
-      <!-- Live Weather Advisory Banner -->
-      <div class="rounded-2xl border border-cyan-500/35 bg-gradient-to-r from-cyan-500/12 via-sky-500/10 to-slate-900/80 px-4 py-3 flex flex-wrap items-center justify-between gap-3">
-        <div class="flex items-start sm:items-center gap-3">
-          <div class="p-2 rounded-xl bg-cyan-500/20 text-cyan-300 shrink-0">
-            <i data-lucide="sun" class="w-4 h-4"></i>
-          </div>
-          <div class="text-xs sm:text-sm">
-            <span class="font-semibold text-cyan-200">Austral, NSW Daily Outlook:</span>
-            <span id="weatherAdvisoryText" class="text-slate-200"> Syncing live conditions, rain chance & UV peak from Open-Meteo & BOM...</span>
-          </div>
-        </div>
-        <a href="https://www.bom.gov.au/places/nsw/austral/forecast" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-xs font-mono text-cyan-300 hover:text-cyan-100 shrink-0">
-          BOM Forecast <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
-        </a>
-      </div>
-
-      <!-- Weather Grid: Current Telemetry + Chart + 5-Day Strip -->
-      <div class="grid grid-cols-1 lg:grid-cols-12 gap-4">
-        <div class="lg:col-span-5 glass-card rounded-2xl p-5 flex flex-col justify-between relative overflow-hidden">
-          <div class="absolute -right-8 -top-8 w-40 h-40 rounded-full bg-cyan-500/10 blur-2xl pointer-events-none"></div>
-          <div class="flex items-start justify-between gap-3">
-            <div>
-              <div class="inline-flex items-center gap-1.5 text-xs font-mono uppercase tracking-widest text-cyan-300">
-                <i data-lucide="map-pin" class="w-3.5 h-3.5"></i> Austral, NSW 2179
-              </div>
-              <div class="mt-2 flex items-baseline gap-2">
-                <span id="heroTemp" class="text-5xl font-bold tracking-tight text-white font-mono">22.8°C</span>
-                <span id="heroFeels" class="text-xs text-slate-400 font-mono">Feels 22.3°C</span>
-              </div>
-              <p id="heroCondition" class="mt-1 text-sm text-sky-200 font-medium">Live Austral Telemetry</p>
-              <p id="heroRange" class="text-xs text-slate-400 mt-0.5">Loading today's range...</p>
-            </div>
-            <div class="p-3 rounded-2xl bg-cyan-500/10 border border-cyan-500/25 text-cyan-300">
-              <i data-lucide="cloud-sun" class="w-9 h-9"></i>
-            </div>
-          </div>
-
-          <div class="grid grid-cols-2 sm:grid-cols-3 gap-2.5 mt-5">
-            <div class="rounded-xl bg-slate-900/75 border border-slate-800 p-2.5">
-              <div class="text-[10px] uppercase tracking-wider text-slate-400 font-mono">Humidity</div>
-              <div id="heroHumidity" class="text-sm font-bold text-white mt-0.5 font-mono">--%</div>
-              <div class="text-[10px] text-slate-500">Live Open-Meteo</div>
-            </div>
-            <div class="rounded-xl bg-slate-900/75 border border-slate-800 p-2.5">
-              <div class="text-[10px] uppercase tracking-wider text-slate-400 font-mono">Wind</div>
-              <div id="heroWind" class="text-sm font-bold text-white mt-0.5 font-mono">-- km/h</div>
-              <div class="text-[10px] text-slate-500">10m surface</div>
-            </div>
-            <div class="rounded-xl bg-slate-900/75 border border-slate-800 p-2.5">
-              <div class="text-[10px] uppercase tracking-wider text-slate-400 font-mono">Rain Chance</div>
-              <div id="heroRainProb" class="text-sm font-bold text-cyan-300 mt-0.5 font-mono">--%</div>
-              <div class="text-[10px] text-slate-500">Today max</div>
-            </div>
-            <div class="rounded-xl bg-slate-900/75 border border-slate-800 p-2.5">
-              <div class="text-[10px] uppercase tracking-wider text-slate-400 font-mono">UV Index</div>
-              <div id="heroUv" class="text-sm font-bold text-rose-400 mt-0.5 font-mono">--</div>
-              <div class="text-[10px] text-slate-500">Daily peak</div>
-            </div>
-            <div class="rounded-xl bg-slate-900/75 border border-slate-800 p-2.5">
-              <div class="text-[10px] uppercase tracking-wider text-slate-400 font-mono">Station</div>
-              <div class="text-sm font-bold text-white mt-0.5 font-mono">Austral</div>
-              <div class="text-[10px] text-slate-500">NSW 2179</div>
-            </div>
-            <div class="rounded-xl bg-slate-900/75 border border-slate-800 p-2.5">
-              <div class="text-[10px] uppercase tracking-wider text-slate-400 font-mono">Forecast</div>
-              <div class="text-sm font-bold text-amber-300 mt-0.5 font-mono">BOM / OM</div>
-              <div class="text-[10px] text-slate-500">Live Sync</div>
-            </div>
-          </div>
-
-          <div class="mt-4 pt-3 border-t border-slate-800/80 flex flex-wrap items-center justify-between gap-2 text-[11px] text-slate-400">
-            <span id="weatherObsStamp">Syncing live Austral NSW weather...</span>
-            <a href="https://www.bom.gov.au/products/IDN60801/IDN60801.94752.shtml" target="_blank" rel="noopener noreferrer" class="text-cyan-400 hover:text-cyan-200 inline-flex items-center gap-1">
-              BOM AWS Data <i data-lucide="external-link" class="w-3 h-3"></i>
-            </a>
-          </div>
-        </div>
-
-        <div class="lg:col-span-7 glass-card rounded-2xl p-5 flex flex-col justify-between">
-          <div class="flex items-center justify-between gap-2 mb-3">
-            <div>
-              <h3 class="text-sm font-bold text-white tracking-wide">5-Day Temperature & Rain Trajectory</h3>
-              <p id="forecastRangeLabel" class="text-[11px] text-slate-400">Live 5-Day Outlook • Austral, NSW</p>
-            </div>
-            <span class="text-[10px] font-mono px-2 py-1 rounded-lg bg-slate-900 border border-slate-800 text-cyan-300">BOM 5-DAY</span>
-          </div>
-
-          <div class="relative h-44 w-full">
-            <canvas id="weatherChart"></canvas>
-          </div>
-
-          <div id="forecastStrip" class="grid grid-cols-2 sm:grid-cols-5 gap-2 mt-4"></div>
-        </div>
-      </div>
-
-      <!-- LIVE BOM / SYDNEY PRECIPITATION RADAR MODULE (HOURLY AUTO-REFRESH) -->
-      <div class="glass-card rounded-2xl p-4 sm:p-5 space-y-3 border-cyan-500/30">
-        <div class="flex flex-wrap items-center justify-between gap-3">
-          <div class="flex items-center gap-2.5">
-            <div class="p-2 rounded-xl bg-cyan-500/15 border border-cyan-500/35 text-cyan-300">
-              <i data-lucide="radio" class="w-4 h-4"></i>
-            </div>
-            <div>
-              <div class="flex flex-wrap items-center gap-2">
-                <h3 class="text-sm sm:text-base font-bold text-white">Live BOM & Sydney Rain Radar — Austral, NSW (128 km)</h3>
-                <span class="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full text-[10px] font-mono bg-cyan-500/15 text-cyan-200 border border-cyan-500/35">
-                  <span class="w-1.5 h-1.5 rounded-full bg-cyan-400 pulse-dot"></span>
-                  Hourly Auto-Refresh
-                </span>
-              </div>
-              <p class="text-[11px] text-slate-400" id="radarStatusText">
-                Centered on Austral NSW (-33.9268, 150.8083) • Live precipitation overlay & BOM Terrey Hills / Appin coverage
-              </p>
-            </div>
-          </div>
-
-          <div class="flex flex-wrap items-center gap-2">
-            <span id="radarCountdown" class="px-2.5 py-1 rounded-lg bg-slate-900 border border-slate-800 text-[11px] font-mono text-cyan-300">
-              Next refresh: 59:59
-            </span>
-            <button type="button" id="toggleRadarPlayBtn" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-slate-900 hover:bg-slate-800 border border-slate-700 text-xs font-mono text-slate-200 transition">
-              <i data-lucide="pause" class="w-3.5 h-3.5 text-cyan-400"></i>
-              <span id="radarPlayLabel">Pause Loop</span>
-            </button>
-            <button type="button" id="refreshRadarBtn" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-cyan-500/20 hover:bg-cyan-500/30 border border-cyan-500/40 text-xs font-mono text-cyan-200 transition">
-              <i data-lucide="refresh-cw" class="w-3.5 h-3.5"></i> Refresh Now
-            </button>
-          </div>
-        </div>
-
-        <!-- Zoom Presets & Map Style Bar (Touch-Friendly for iPhone/iPad) -->
-        <div class="flex flex-wrap items-center justify-between gap-2">
-          <div class="flex flex-wrap items-center gap-1.5" id="radarZoomControls">
-            <span class="text-[10px] font-mono uppercase text-slate-400 mr-1">Zoom:</span>
-            <button type="button" data-zoom="7" class="radar-zoom-btn px-2.5 py-1.5 rounded-lg bg-slate-900 border border-slate-700 text-[11px] font-mono text-slate-300 hover:border-cyan-400/60 hover:text-white transition">NSW (7x)</button>
-            <button type="button" data-zoom="9" class="radar-zoom-btn px-2.5 py-1.5 rounded-lg bg-slate-900 border border-slate-700 text-[11px] font-mono text-slate-300 hover:border-cyan-400/60 hover:text-white transition">Sydney (9x)</button>
-            <button type="button" data-zoom="11" class="radar-zoom-btn px-2.5 py-1.5 rounded-lg bg-cyan-500/20 border border-cyan-400/50 text-[11px] font-mono text-cyan-200 font-bold transition">Austral (11x)</button>
-            <button type="button" data-zoom="13" class="radar-zoom-btn px-2.5 py-1.5 rounded-lg bg-slate-900 border border-slate-700 text-[11px] font-mono text-slate-300 hover:border-cyan-400/60 hover:text-white transition">Street (13x)</button>
-          </div>
-          <div class="inline-flex rounded-lg bg-slate-900 border border-slate-700 p-0.5 text-[11px] font-mono" id="radarStyleToggle">
-            <button type="button" data-map-style="dark" class="radar-style-btn px-2.5 py-1 rounded-md bg-cyan-500/25 text-cyan-200 font-bold transition">Dark Map</button>
-            <button type="button" data-map-style="satellite" class="radar-style-btn px-2.5 py-1 rounded-md text-slate-400 hover:text-white transition">Satellite</button>
-          </div>
-        </div>
-
-        <div class="relative rounded-xl overflow-hidden border border-slate-800">
-          <div id="bomRadarMap" class="w-full h-[290px] sm:h-[350px] z-10"></div>
-          <div class="absolute bottom-3 left-3 z-[400] px-2.5 py-1 rounded-lg bg-slate-950/90 border border-slate-700/80 text-[11px] font-mono text-cyan-200 pointer-events-none" id="radarFrameBadge">
-            Loading live radar sweep...
-          </div>
-        </div>
-
-        <div class="flex flex-wrap items-center justify-between gap-2 pt-1 text-[11px] font-mono">
-          <div class="flex flex-wrap items-center gap-2">
-            <span class="text-slate-500">Official BOM Stations:</span>
-            <a href="https://www.bom.gov.au/weather-and-climate/rain-radar-and-weather-maps?radar=71-sydney-%28terrey-hills%29" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1 rounded-lg bg-slate-900/90 hover:bg-cyan-500/15 border border-slate-700 hover:border-cyan-500/40 text-cyan-300 inline-flex items-center gap-1 transition">
-              Sydney (Terrey Hills) <i data-lucide="external-link" class="w-3 h-3"></i>
-            </a>
-            <a href="https://www.bom.gov.au/weather-and-climate/rain-radar-and-weather-maps?radar=3-wollongong-%28appin%29" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1 rounded-lg bg-slate-900/90 hover:bg-cyan-500/15 border border-slate-700 hover:border-cyan-500/40 text-cyan-300 inline-flex items-center gap-1 transition">
-              Wollongong (Appin) <i data-lucide="external-link" class="w-3 h-3"></i>
-            </a>
-            <a href="https://www.bom.gov.au/products/IDR71B.loop.shtml" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1 rounded-lg bg-slate-900/90 hover:bg-cyan-500/15 border border-slate-700 hover:border-cyan-500/40 text-slate-300 hover:text-cyan-200 inline-flex items-center gap-1 transition">
-              BOM 1h Loop (IDR71B) <i data-lucide="external-link" class="w-3 h-3"></i>
-            </a>
-            <a href="https://www.windy.com/-33.927/150.808?rain,-33.927,150.808,11" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1 rounded-lg bg-slate-900/90 hover:bg-cyan-500/15 border border-slate-700 hover:border-cyan-500/40 text-emerald-300 hover:text-emerald-100 inline-flex items-center gap-1 transition">
-              Windy Austral Close-Up <i data-lucide="external-link" class="w-3 h-3"></i>
-            </a>
-          </div>
-          <span id="radarLastSynced" class="text-slate-500">Synced: 21:59 AEDT</span>
-        </div>
-      </div>
-
-      <!-- Top 5 Weather Apps Hub -->
-      <div>
-        <div class="flex items-center justify-between mb-2.5">
-          <h3 class="text-xs font-mono uppercase tracking-widest text-cyan-300 flex items-center gap-2">
-            <i data-lucide="smartphone" class="w-3.5 h-3.5"></i> Top 5 Weather Apps & Radar Portals (Australia)
-          </h3>
-        </div>
-        <div id="weatherAppsGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3"></div>
-      </div>
-    </section>
 
     <!-- ========================================================= -->
     <!-- SECTION 2: NEWS WEBSITES MATRIX (VISUAL EDITION + AUTO-REFRESH) -->
@@ -630,8 +423,8 @@
 
   <!-- Footer -->
   <footer class="max-w-7xl mx-auto px-4 sm:px-6 py-6 mt-8 border-t border-slate-800/70 text-xs text-slate-500 flex flex-wrap items-center justify-between gap-2">
-    <div id="footerLiveStamp">NEXUS // PULSE Command UI • Live Sydney NSW (AEDT) telemetry across Weather, News, European Football & Combat Sports.</div>
-    <div class="font-mono text-[11px] text-slate-400">Auto-refreshes live in browser & every 30 min via GitHub Actions.</div>
+    <div id="footerLiveStamp">NHK PULSE • Live News Matrix, European Football &amp; UFC/World Boxing in Sydney NSW time.</div>
+    <div class="font-mono text-[11px] text-slate-400">Auto-refreshes live in browser &amp; every 30 min via GitHub Actions.</div>
   </footer>
 
   <!-- Slide-Over Saved Briefings Drawer -->
@@ -2350,17 +2143,7 @@
           hour12: false
         }).format(current);
         const el = document.getElementById('liveClockDisplay');
-        if (el) el.textContent = `Austral, NSW • ${aedt} ${tz} (${utc} UTC)`;
-
-        // Radar & Weather (every 30 min)
-        state.radarSecLeft -= 1;
-        if (state.radarSecLeft <= 0) {
-          state.radarSecLeft = 1800;
-          loadLiveRadarFrames(true);
-          fetchLiveWeather();
-        }
-        const rCd = document.getElementById('radarCountdown');
-        if (rCd) rCd.textContent = `Next refresh: ${formatMMSS(state.radarSecLeft)}`;
+        if (el) el.textContent = `Sydney NSW • ${aedt} ${tz} (${utc} UTC)`;
 
         // News (every 15 min)
         state.auNewsSecLeft -= 1;
@@ -2558,7 +2341,6 @@
             }
           });
         }
-        if (live.weather) applyWeatherPayload(live.weather);
         if (Array.isArray(live.football) && live.football.length) {
           applyFootballPayload(live.football, 'Feed Sync');
         }
@@ -2941,7 +2723,7 @@
     // 7. VISUAL RENDERERS (WEATHER, NEWSROOM, LIVE FOOTBALL, FIGHT POSTERS)
     // =========================================================================
     function renderSectionVisibility() {
-      const sections = ['weather', 'news', 'football', 'combat'];
+      const sections = ['news', 'football', 'combat'];
       sections.forEach(s => {
         const el = document.getElementById(`sec-${s}`);
         if (!el) return;
@@ -2955,10 +2737,6 @@
           ? 'nav-pill px-3.5 py-1.5 rounded-lg text-xs font-semibold tracking-wide transition whitespace-nowrap flex items-center gap-1.5 bg-cyan-500/20 text-cyan-200 border border-cyan-400/50 shadow-sm shadow-cyan-500/20'
           : 'nav-pill px-3.5 py-1.5 rounded-lg text-xs font-semibold tracking-wide transition whitespace-nowrap flex items-center gap-1.5 bg-slate-900/70 text-slate-400 border border-slate-800 hover:text-slate-100 hover:border-slate-700';
       });
-
-      if ((state.activeSection === 'overview' || state.activeSection === 'weather') && radarMap) {
-        setTimeout(() => radarMap.invalidateSize(), 120);
-      }
     }
 
     function renderWeather() {
@@ -3972,7 +3750,6 @@
     function renderAll() {
       renderSectionVisibility();
       renderSearchBanner();
-      renderWeather();
       renderNews();
       renderFootball();
       renderCombat();
@@ -3992,12 +3769,9 @@
         });
       }
 
-      // Initial render + immediate parallel live hydration across all 4 engines!
+      // Initial render + immediate parallel live hydration across News, Football & Combat
       renderAll();
-      initBomRadarMap();
       hydrateLiveFeed(false).then(() => {
-        // Layer direct real-time browser APIs on top of live-feed.json
-        fetchLiveWeather();
         syncFootballLive(true);
         syncCombatLive(true);
       });
@@ -4009,7 +3783,6 @@
           hydrateLiveFeed(false);
           syncFootballLive(true);
           syncCombatLive(true);
-          fetchLiveWeather();
         }
       });
 
@@ -4018,65 +3791,7 @@
         if (!btn) return;
         state.activeSection = btn.dataset.section;
         renderSectionVisibility();
-        if (state.activeSection === 'overview' || state.activeSection === 'weather') {
-          renderWeather();
-          if (typeof lucide !== 'undefined') lucide.createIcons();
-        }
-      });
-
-      document.getElementById('unitCBtn').addEventListener('click', () => {
-        state.tempUnit = 'C';
-        renderWeather();
         if (typeof lucide !== 'undefined') lucide.createIcons();
-      });
-      document.getElementById('unitFBtn').addEventListener('click', () => {
-        state.tempUnit = 'F';
-        renderWeather();
-        if (typeof lucide !== 'undefined') lucide.createIcons();
-      });
-
-      document.getElementById('toggleRadarPlayBtn').addEventListener('click', () => {
-        state.radarPlaying = !state.radarPlaying;
-        const lbl = document.getElementById('radarPlayLabel');
-        if (lbl) lbl.textContent = state.radarPlaying ? 'Pause Loop' : 'Play Loop';
-        showToast(state.radarPlaying ? 'Radar animation resumed' : 'Radar animation paused');
-      });
-      document.getElementById('refreshRadarBtn').addEventListener('click', () => {
-        loadLiveRadarFrames(false);
-        fetchLiveWeather();
-        showToast('Refreshing live Sydney rain radar & weather...');
-      });
-
-      document.getElementById('radarZoomControls').addEventListener('click', e => {
-        const btn = e.target.closest('.radar-zoom-btn');
-        if (!btn || !radarMap) return;
-        const z = Number(btn.dataset.zoom);
-        radarMap.setView([-33.9268, 150.8083], z, { animate: true });
-        document.querySelectorAll('.radar-zoom-btn').forEach(b => {
-          const active = b === btn;
-          b.className = active
-            ? 'radar-zoom-btn px-2.5 py-1.5 rounded-lg bg-cyan-500/20 border border-cyan-400/50 text-[11px] font-mono text-cyan-200 font-bold transition'
-            : 'radar-zoom-btn px-2.5 py-1.5 rounded-lg bg-slate-900 border border-slate-700 text-[11px] font-mono text-slate-300 hover:border-cyan-400/60 hover:text-white transition';
-        });
-      });
-
-      document.getElementById('radarStyleToggle').addEventListener('click', e => {
-        const btn = e.target.closest('.radar-style-btn');
-        if (!btn || !radarMap) return;
-        const style = btn.dataset.mapStyle;
-        if (style === 'satellite') {
-          if (radarMap.hasLayer(radarBaseDark)) radarMap.removeLayer(radarBaseDark);
-          if (!radarMap.hasLayer(radarBaseSat)) radarBaseSat.addTo(radarMap);
-        } else {
-          if (radarMap.hasLayer(radarBaseSat)) radarMap.removeLayer(radarBaseSat);
-          if (!radarMap.hasLayer(radarBaseDark)) radarBaseDark.addTo(radarMap);
-        }
-        document.querySelectorAll('.radar-style-btn').forEach(b => {
-          const active = b === btn;
-          b.className = active
-            ? 'radar-style-btn px-2.5 py-1 rounded-md bg-cyan-500/25 text-cyan-200 font-bold transition'
-            : 'radar-style-btn px-2.5 py-1 rounded-md text-slate-400 hover:text-white transition';
-        });
       });
 
       document.getElementById('refreshAuNewsBtn').addEventListener('click', () => syncNewsLive(false));

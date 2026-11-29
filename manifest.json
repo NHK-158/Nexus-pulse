@@ -1,7 +1,7 @@
 {
-  "name": "NEXUS // PULSE \u2014 Weather, News & Sports Hub",
-  "short_name": "NEXUS PULSE",
-  "description": "Futuristic Sydney/Austral weather & radar, Australian/World/Vietnamese/Sport news, European Football standings, and UFC & World Boxing Sydney AEDT calendar.",
+  "name": "NHK Pulse — Live News, Football & Fight Center",
+  "short_name": "NHK Pulse",
+  "description": "Live Australian, Worldwide, Vietnamese & Sport photo newsrooms, real-time European Football scores & tables, and UFC & World Boxing fight calendar in Sydney time.",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",

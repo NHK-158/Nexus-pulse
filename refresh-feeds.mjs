@@ -1,14 +1,13 @@
 /**
- * NEXUS // PULSE — Automated Live Feed Updater (Node.js 20+, zero npm dependencies)
+ * NHK Pulse — Automated Live Feed Updater (Node.js 20+, zero npm dependencies)
  * Runs every 30 minutes via .github/workflows/hourly-refresh.yml
  *
  * Fetches:
- * 1. Austral NSW live weather + 5-day forecast (Open-Meteo)
- * 2. 24 live RSS/Atom news feeds (AU, World, VN, Sport) WITH article thumbnails/photos & timestamps
- * 3. Live European Football scores, fixtures & competition standings + club crests (ESPN API)
- * 4. Live UFC events, results, fighter headshots, flags & records (ESPN MMA API)
- * 5. Live Combat Sports Photo Wire (ESPN UFC News + Sky Sports Boxing + BadLeftHook + MMA Fighting)
- * 6. Boxing fighter portraits (Wikipedia REST API)
+ * 1. 24 live RSS/Atom news feeds (AU, World, VN, Sport) WITH article thumbnails/photos & timestamps
+ * 2. Live European Football scores, fixtures & competition standings + club crests (ESPN API)
+ * 3. Live UFC events, results, fighter headshots, flags & records (ESPN MMA API)
+ * 4. Live Combat Sports Photo Wire (ESPN UFC News + Sky Sports Boxing + BadLeftHook + MMA Fighting)
+ * 5. Boxing fighter portraits (Wikipedia REST API)
  *
  * Writes ./data/live-feed.json for instant hydration on page load & periodic refresh.
  */
