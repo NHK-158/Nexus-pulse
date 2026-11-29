@@ -4,6 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <meta name="apple-mobile-web-app-title" content="NHK Pulse" />
   <link rel="manifest" href="./manifest.json" />
@@ -39,6 +40,9 @@
     :root {
       color-scheme: dark;
     }
+    html {
+      background-color: #050814;
+    }
     body {
       background-color: #050814;
       background-image:
@@ -49,6 +53,24 @@
         linear-gradient(90deg, rgba(148, 163, 184, 0.035) 1px, transparent 1px);
       background-size: 100% 100%, 100% 100%, 100% 100%, 38px 38px, 38px 38px;
       background-attachment: fixed;
+      min-height: 100dvh;
+      padding-bottom: env(safe-area-inset-bottom, 0px);
+      overflow-x: clip;
+    }
+    @supports (-webkit-touch-callout: none) {
+      body { background-attachment: scroll; }
+    }
+    @media (max-width: 640px) {
+      input, select, textarea { font-size: 16px !important; }
+    }
+    .safe-header {
+      padding-top: env(safe-area-inset-top, 0px);
+      padding-left: env(safe-area-inset-left, 0px);
+      padding-right: env(safe-area-inset-right, 0px);
+    }
+    .safe-main {
+      padding-left: calc(env(safe-area-inset-left, 0px) + 0.875rem);
+      padding-right: calc(env(safe-area-inset-right, 0px) + 0.875rem);
     }
     .glass-card {
       background: linear-gradient(155deg, rgba(15, 23, 42, 0.84) 0%, rgba(9, 14, 29, 0.90) 100%);
@@ -191,14 +213,15 @@
 </head>
 <body class="text-slate-100 font-sans antialiased min-h-screen overflow-x-hidden selection:bg-cyan-500/30 selection:text-cyan-100">
 
-  <!-- Top Sticky Futuristic Command Header -->
-  <header class="sticky top-0 z-40 border-b border-slate-800/80 bg-void/85 backdrop-blur-xl">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-3">
-      <div class="flex flex-wrap items-center justify-between gap-3">
+  <!-- Top Sticky Futuristic Command Header (iOS Safe-Area Aware) -->
+  <header class="safe-header sticky top-0 z-40 border-b border-slate-800/80 bg-void/92 backdrop-blur-xl">
+    <div class="max-w-7xl mx-auto px-3.5 sm:px-6 py-2.5 sm:py-3">
+      <div class="flex flex-wrap items-center justify-between gap-2.5 sm:gap-3">
         <!-- Brand & Live Status -->
-        <div class="flex items-center gap-3 min-w-0">
-          <a href="https://nhk-158.github.io/" title="Back to NHK Hub" class="inline-flex items-center gap-1.5 rounded-xl border border-slate-700/80 bg-slate-900/90 px-2.5 py-2 text-xs font-mono text-slate-300 hover:border-cyan-400/60 hover:text-white transition shrink-0">
+        <div class="flex items-center gap-2.5 sm:gap-3 min-w-0">
+          <a href="https://nhk-158.github.io/" title="Back to NHK Hub" class="inline-flex items-center gap-1.5 rounded-xl border border-slate-700/80 bg-slate-900/90 px-2.5 py-2 text-xs font-mono text-slate-200 hover:border-cyan-400/60 hover:text-white transition shrink-0">
             <i data-lucide="arrow-left" class="w-3.5 h-3.5 text-cyan-400"></i>
+            <span class="sm:hidden">Hub</span>
             <span class="hidden sm:inline">NHK Hub</span>
           </a>
           <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-cyan-400 via-sky-500 to-violet-600 p-[1px] shrink-0 shadow-lg shadow-cyan-500/20">
@@ -274,7 +297,7 @@
   </header>
 
   <!-- Main Workspace -->
-  <main class="max-w-7xl mx-auto px-4 sm:px-6 py-6 space-y-8">
+  <main class="safe-main max-w-7xl mx-auto sm:px-6 py-5 sm:py-6 space-y-8">
 
     <!-- Search Active Banner -->
     <div id="searchBanner" class="hidden glass-card rounded-2xl px-4 py-3 flex items-center justify-between gap-3 border-cyan-500/40">
@@ -3220,21 +3243,29 @@
                     <div class="space-y-2">
                       ${league.live.map(m => `
                         <a href="${escapeHtml(m.url || league.sourceUrl)}" target="_blank" rel="noopener noreferrer"
-                           class="grid grid-cols-12 items-center gap-2 px-3 py-2.5 rounded-xl bg-rose-500/10 border border-rose-500/45 hover:border-rose-400 transition text-xs">
-                          <span class="col-span-2 text-[10px] font-mono font-bold text-rose-300 flex items-center gap-1">
-                            <span class="w-1.5 h-1.5 rounded-full bg-rose-400 live-pulse"></span>${escapeHtml(m.detail || 'LIVE')}
-                          </span>
-                          <span class="col-span-4 flex items-center justify-end gap-1.5 font-semibold text-white min-w-0">
-                            <span class="truncate text-right">${escapeHtml(m.home)}</span>
-                            ${renderTeamCrest(m.homeLogo, m.home)}
-                          </span>
-                          <span class="col-span-2 text-center font-mono font-bold text-rose-200 bg-rose-500/20 border border-rose-400/40 rounded-lg py-0.5">
-                            ${escapeHtml(m.homeScore)}–${escapeHtml(m.awayScore)}
-                          </span>
-                          <span class="col-span-4 flex items-center gap-1.5 font-semibold text-white min-w-0">
-                            ${renderTeamCrest(m.awayLogo, m.away)}
-                            <span class="truncate">${escapeHtml(m.away)}</span>
-                          </span>
+                           class="group block rounded-xl bg-rose-500/10 border border-rose-500/45 hover:border-rose-400 p-3 transition">
+                          <div class="flex items-center justify-between gap-2 pb-2 mb-2 border-b border-rose-500/20 text-[10px] font-mono">
+                            <span class="inline-flex items-center gap-1.5 font-bold text-rose-300">
+                              <span class="w-1.5 h-1.5 rounded-full bg-rose-400 live-pulse"></span>${escapeHtml(m.detail || 'LIVE')}
+                            </span>
+                            <span class="text-rose-200/80 uppercase">In Play</span>
+                          </div>
+                          <div class="space-y-1.5 text-xs sm:text-sm">
+                            <div class="flex items-center justify-between gap-3">
+                              <div class="flex items-center gap-2 min-w-0">
+                                ${renderTeamCrest(m.homeLogo, m.home, 'w-5 h-5')}
+                                <span class="font-semibold text-white leading-snug">${escapeHtml(m.home)}</span>
+                              </div>
+                              <span class="font-mono font-extrabold text-sm text-rose-200 bg-rose-500/25 border border-rose-400/40 rounded-lg px-2 py-0.5 shrink-0">${escapeHtml(m.homeScore)}</span>
+                            </div>
+                            <div class="flex items-center justify-between gap-3">
+                              <div class="flex items-center gap-2 min-w-0">
+                                ${renderTeamCrest(m.awayLogo, m.away, 'w-5 h-5')}
+                                <span class="font-semibold text-white leading-snug">${escapeHtml(m.away)}</span>
+                              </div>
+                              <span class="font-mono font-extrabold text-sm text-rose-200 bg-rose-500/25 border border-rose-400/40 rounded-lg px-2 py-0.5 shrink-0">${escapeHtml(m.awayScore)}</span>
+                            </div>
+                          </div>
                         </a>
                       `).join('')}
                     </div>
@@ -3246,29 +3277,39 @@
                     <div class="text-[10px] font-mono uppercase tracking-widest text-emerald-300 mb-2 flex items-center gap-1.5">
                       <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span> Latest Verified Results (Instant Update)
                     </div>
-                    <div class="space-y-1.5">
+                    <div class="space-y-2">
                       ${league.results.slice(0, 8).map(m => {
-                        const scoreStr = m.score || `${m.homeScore}–${m.awayScore}`;
-                        const dateStr = m.isoDate ? formatMatchSydney(m.isoDate, false) : (m.date || '');
-                        const hNum = Number(m.homeScore), aNum = Number(m.awayScore);
-                        const hasNums = m.homeScore !== undefined && m.homeScore !== '' && !isNaN(hNum) && !isNaN(aNum);
+                        const rawScore = m.score ? String(m.score).split(/[–-]/) : [m.homeScore, m.awayScore];
+                        const hScore = (m.homeScore !== undefined && m.homeScore !== '') ? String(m.homeScore) : (rawScore[0] || '0').trim();
+                        const aScore = (m.awayScore !== undefined && m.awayScore !== '') ? String(m.awayScore) : (rawScore[1] || '0').trim();
+                        const dateStr = m.isoDate ? formatMatchSydney(m.isoDate, true) : (m.date || '');
+                        const hNum = Number(hScore), aNum = Number(aScore);
+                        const hasNums = !isNaN(hNum) && !isNaN(aNum);
                         const hWin = hasNums && hNum > aNum;
                         const aWin = hasNums && aNum > hNum;
                         return `
                           <a href="${escapeHtml(m.url || league.sourceUrl)}" target="_blank" rel="noopener noreferrer"
-                             class="grid grid-cols-12 items-center gap-1.5 px-3 py-2 rounded-xl bg-slate-900/75 border border-slate-800/80 hover:border-emerald-500/45 transition text-xs">
-                            <span class="col-span-3 text-[10px] font-mono text-slate-400 truncate">${escapeHtml(dateStr)}</span>
-                            <span class="col-span-3 flex items-center justify-end gap-1.5 min-w-0">
-                              <span class="truncate text-right ${hWin ? 'font-bold text-white' : 'font-medium text-slate-300'}">${escapeHtml(m.home)}</span>
-                              ${renderTeamCrest(m.homeLogo, m.home, 'w-4 h-4')}
-                            </span>
-                            <span class="col-span-3 text-center font-mono font-bold text-emerald-300 bg-emerald-500/10 border border-emerald-500/25 rounded-lg py-0.5 text-[11px]">
-                              ${escapeHtml(scoreStr)} <span class="text-[9px] text-emerald-400/75 font-normal ml-0.5">FT</span>
-                            </span>
-                            <span class="col-span-3 flex items-center gap-1.5 min-w-0">
-                              ${renderTeamCrest(m.awayLogo, m.away, 'w-4 h-4')}
-                              <span class="truncate ${aWin ? 'font-bold text-white' : 'font-medium text-slate-300'}">${escapeHtml(m.away)}</span>
-                            </span>
+                             class="group block rounded-xl bg-slate-900/75 border border-slate-800/85 hover:border-emerald-500/45 p-3 transition">
+                            <div class="flex items-center justify-between gap-2 pb-2 mb-2 border-b border-slate-800/70 text-[10px] font-mono">
+                              <span class="text-slate-400">${escapeHtml(dateStr)}</span>
+                              <span class="px-1.5 py-0.5 rounded bg-emerald-500/15 border border-emerald-500/30 text-emerald-300 font-bold shrink-0">FT</span>
+                            </div>
+                            <div class="space-y-1.5 text-xs sm:text-[13px]">
+                              <div class="flex items-center justify-between gap-3">
+                                <div class="flex items-center gap-2 min-w-0">
+                                  ${renderTeamCrest(m.homeLogo, m.home, 'w-5 h-5')}
+                                  <span class="leading-snug ${hWin ? 'font-bold text-white' : 'font-medium text-slate-300'}">${escapeHtml(m.home)}</span>
+                                </div>
+                                <span class="font-mono font-bold text-sm px-2 py-0.5 rounded-lg shrink-0 ${hWin ? 'text-emerald-300 bg-emerald-500/15 border border-emerald-500/35' : 'text-slate-300 bg-slate-950/70 border border-slate-800'}">${escapeHtml(hScore)}</span>
+                              </div>
+                              <div class="flex items-center justify-between gap-3">
+                                <div class="flex items-center gap-2 min-w-0">
+                                  ${renderTeamCrest(m.awayLogo, m.away, 'w-5 h-5')}
+                                  <span class="leading-snug ${aWin ? 'font-bold text-white' : 'font-medium text-slate-300'}">${escapeHtml(m.away)}</span>
+                                </div>
+                                <span class="font-mono font-bold text-sm px-2 py-0.5 rounded-lg shrink-0 ${aWin ? 'text-emerald-300 bg-emerald-500/15 border border-emerald-500/35' : 'text-slate-300 bg-slate-950/70 border border-slate-800'}">${escapeHtml(aScore)}</span>
+                              </div>
+                            </div>
                           </a>
                         `;
                       }).join('')}
@@ -3281,20 +3322,26 @@
                     <div class="text-[10px] font-mono uppercase tracking-widest text-cyan-300 mb-2 flex items-center gap-1.5">
                       <span class="w-1.5 h-1.5 rounded-full bg-cyan-400"></span> Upcoming Fixtures (Sydney NSW Time)
                     </div>
-                    <div class="space-y-1.5">
+                    <div class="space-y-2">
                       ${league.upcoming.slice(0, 8).map(m => {
                         const dateStr = m.isoDate ? formatMatchSydney(m.isoDate, true) : (m.date || '');
                         return `
                           <a href="${escapeHtml(m.url || league.sourceUrl)}" target="_blank" rel="noopener noreferrer"
-                             class="flex flex-wrap sm:flex-nowrap items-center justify-between gap-2 px-3 py-2.5 rounded-xl bg-slate-900/60 border border-slate-800/80 hover:border-cyan-500/45 transition text-xs">
-                            <span class="text-[10px] font-mono text-cyan-300 shrink-0">${escapeHtml(dateStr)}</span>
-                            <span class="flex items-center gap-1.5 font-semibold text-slate-100 min-w-0">
-                              ${renderTeamCrest(m.homeLogo, m.home, 'w-4 h-4')}
-                              <span class="truncate">${escapeHtml(m.home)}</span>
-                              <span class="text-slate-500 font-mono text-[10px] mx-0.5">vs</span>
-                              <span class="truncate">${escapeHtml(m.away)}</span>
-                              ${renderTeamCrest(m.awayLogo, m.away, 'w-4 h-4')}
-                            </span>
+                             class="group block rounded-xl bg-slate-900/60 border border-slate-800/85 hover:border-cyan-500/45 p-3 transition">
+                            <div class="flex items-center justify-between gap-2 pb-2 mb-2 border-b border-slate-800/70 text-[10px] font-mono">
+                              <span class="text-cyan-300 font-semibold">${escapeHtml(dateStr)}</span>
+                              <span class="px-1.5 py-0.5 rounded bg-cyan-500/12 border border-cyan-500/25 text-cyan-200 shrink-0">KICKOFF</span>
+                            </div>
+                            <div class="space-y-1.5 text-xs sm:text-[13px]">
+                              <div class="flex items-center gap-2">
+                                ${renderTeamCrest(m.homeLogo, m.home, 'w-5 h-5')}
+                                <span class="font-semibold text-slate-100 leading-snug">${escapeHtml(m.home)}</span>
+                              </div>
+                              <div class="flex items-center gap-2">
+                                ${renderTeamCrest(m.awayLogo, m.away, 'w-5 h-5')}
+                                <span class="font-semibold text-slate-100 leading-snug">${escapeHtml(m.away)}</span>
+                              </div>
+                            </div>
                           </a>
                         `;
                       }).join('')}
@@ -3318,12 +3365,12 @@
                   <table class="w-full text-left border-collapse text-xs">
                     <thead>
                       <tr class="border-b border-slate-800 text-[10px] font-mono text-slate-400 uppercase bg-slate-900/70">
-                        <th class="py-2 pl-2.5 pr-1 w-8">#</th>
+                        <th class="py-2 pl-2.5 pr-1 w-7">#</th>
                         <th class="py-2 px-2">Club</th>
                         <th class="py-2 px-1.5 text-center">P</th>
-                        <th class="py-2 px-1.5 text-center">W</th>
-                        <th class="py-2 px-1.5 text-center">D</th>
-                        <th class="py-2 px-1.5 text-center">L</th>
+                        <th class="py-2 px-1.5 text-center hidden sm:table-cell">W</th>
+                        <th class="py-2 px-1.5 text-center hidden sm:table-cell">D</th>
+                        <th class="py-2 px-1.5 text-center hidden sm:table-cell">L</th>
                         <th class="py-2 px-1.5 text-center">GD</th>
                         <th class="py-2 pl-1.5 pr-2.5 text-right text-cyan-300">Pts</th>
                       </tr>
@@ -3336,19 +3383,22 @@
                         const rowAccent = isTop ? 'border-l-2 border-l-emerald-400/80' : isRel ? 'border-l-2 border-l-rose-400/80' : 'border-l-2 border-l-transparent';
                         return `
                           <tr class="hover:bg-slate-800/40 transition ${rowAccent}">
-                            <td class="py-1.5 pl-2 pr-1 font-bold ${posColor}">${r.pos}</td>
-                            <td class="py-1.5 px-2 font-sans font-medium text-slate-100 whitespace-nowrap">
+                            <td class="py-2 sm:py-1.5 pl-2 pr-1 font-bold ${posColor}">${r.pos}</td>
+                            <td class="py-2 sm:py-1.5 px-2 font-sans font-medium text-slate-100">
                               <div class="flex items-center gap-2">
                                 ${renderTeamCrest(r.logo, r.team, 'w-4 h-4')}
-                                <span>${escapeHtml(r.team)}</span>
+                                <div class="min-w-0">
+                                  <div class="leading-tight font-medium text-slate-100">${escapeHtml(r.team)}</div>
+                                  <div class="sm:hidden text-[10px] font-mono text-slate-500 mt-0.5">${r.w}W–${r.d}D–${r.l}L</div>
+                                </div>
                               </div>
                             </td>
-                            <td class="py-1.5 px-1.5 text-center text-slate-400">${r.mp}</td>
-                            <td class="py-1.5 px-1.5 text-center text-slate-300">${r.w}</td>
-                            <td class="py-1.5 px-1.5 text-center text-slate-400">${r.d}</td>
-                            <td class="py-1.5 px-1.5 text-center text-slate-400">${r.l}</td>
-                            <td class="py-1.5 px-1.5 text-center ${String(r.gd).startsWith('+') ? 'text-emerald-300' : String(r.gd) === '0' ? 'text-slate-400' : 'text-rose-400'}">${escapeHtml(r.gd)}</td>
-                            <td class="py-1.5 pl-1.5 pr-2.5 text-right font-bold text-white">${r.pts}</td>
+                            <td class="py-2 sm:py-1.5 px-1.5 text-center text-slate-400">${r.mp}</td>
+                            <td class="py-2 sm:py-1.5 px-1.5 text-center text-slate-300 hidden sm:table-cell">${r.w}</td>
+                            <td class="py-2 sm:py-1.5 px-1.5 text-center text-slate-400 hidden sm:table-cell">${r.d}</td>
+                            <td class="py-2 sm:py-1.5 px-1.5 text-center text-slate-400 hidden sm:table-cell">${r.l}</td>
+                            <td class="py-2 sm:py-1.5 px-1.5 text-center ${String(r.gd).startsWith('+') ? 'text-emerald-300' : String(r.gd) === '0' ? 'text-slate-400' : 'text-rose-400'}">${escapeHtml(r.gd)}</td>
+                            <td class="py-2 sm:py-1.5 pl-1.5 pr-2.5 text-right font-bold text-white">${r.pts}</td>
                           </tr>
                         `;
                       }).join('')}
@@ -3473,18 +3523,18 @@
 
             <!-- Fight Schedule & Venue Details -->
             <div class="p-4 space-y-2.5">
-              <div class="rounded-xl bg-cyan-500/10 border border-cyan-500/35 px-3 py-2 flex items-center gap-2">
-                <i data-lucide="clock" class="w-4 h-4 text-cyan-300 shrink-0"></i>
+              <div class="rounded-xl bg-cyan-500/10 border border-cyan-500/35 px-3 py-2 flex items-start gap-2">
+                <i data-lucide="clock" class="w-4 h-4 text-cyan-300 shrink-0 mt-0.5"></i>
                 <div class="min-w-0">
-                  <div class="text-xs font-mono font-bold text-cyan-200">${escapeHtml(item.sydneyTime)}</div>
-                  <div class="text-[10px] font-mono text-slate-400 truncate">${escapeHtml(item.localTime || item.venue)}</div>
+                  <div class="text-xs font-mono font-bold text-cyan-200 leading-snug">${escapeHtml(item.sydneyTime)}</div>
+                  <div class="text-[10px] font-mono text-slate-400 leading-snug mt-0.5">${escapeHtml(item.localTime || item.venue)}</div>
                 </div>
               </div>
 
               <div class="text-xs text-amber-200/95 font-semibold">${escapeHtml(item.division)}</div>
-              <div class="text-xs text-slate-400 flex items-center gap-1.5">
-                <i data-lucide="map-pin" class="w-3.5 h-3.5 text-cyan-400 shrink-0"></i>
-                <span class="truncate">${escapeHtml(item.venue)}</span>
+              <div class="text-xs text-slate-400 flex items-start gap-1.5">
+                <i data-lucide="map-pin" class="w-3.5 h-3.5 text-cyan-400 shrink-0 mt-0.5"></i>
+                <span class="leading-snug">${escapeHtml(item.venue)}</span>
               </div>
             </div>
           </div>
