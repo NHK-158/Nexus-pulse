@@ -1,32 +1,22 @@
 {
-  "updatedAtIso": "2026-11-30T04:04:02.402Z",
-  "updatedAtAedt": "30 Nov, 15:04 AEDT",
+  "updatedAtIso": "2026-11-30T16:00:33.768Z",
+  "updatedAtAedt": "01 Dec, 03:00 AEDT",
   "weather": {
-    "tempC": 22,
-    "feelsC": 21.1,
-    "humidity": 59,
-    "windKmh": 21.3,
-    "condition": "Partly Cloudy",
-    "obsMinC": 15,
-    "obsMaxC": 26,
-    "forecastMaxC": 26,
+    "tempC": 16.7,
+    "feelsC": 17.4,
+    "humidity": 81,
+    "windKmh": 2.7,
+    "condition": "Overcast",
+    "obsMinC": 17,
+    "obsMaxC": 27,
+    "forecastMaxC": 27,
     "forecast": [
       {
         "day": "Today",
-        "minC": 15,
-        "maxC": 26,
-        "rain": "10%",
-        "rainNum": 10,
-        "uv": "9",
-        "cond": "Light Drizzle",
-        "icon": "cloud-drizzle"
-      },
-      {
-        "day": "Tue, 1 Dec",
         "minC": 17,
-        "maxC": 25,
-        "rain": "11%",
-        "rainNum": 11,
+        "maxC": 27,
+        "rain": "24%",
+        "rainNum": 24,
         "uv": "9",
         "cond": "Light Drizzle",
         "icon": "cloud-drizzle"
@@ -34,19 +24,19 @@
       {
         "day": "Wed, 2 Dec",
         "minC": 15,
-        "maxC": 33,
-        "rain": "4%",
-        "rainNum": 4,
+        "maxC": 34,
+        "rain": "0%",
+        "rainNum": 0,
         "uv": "9",
-        "cond": "Overcast",
-        "icon": "cloud"
+        "cond": "Partly Cloudy",
+        "icon": "cloud-sun"
       },
       {
         "day": "Thu, 3 Dec",
-        "minC": 19,
+        "minC": 18,
         "maxC": 37,
-        "rain": "4%",
-        "rainNum": 4,
+        "rain": "2%",
+        "rainNum": 2,
         "uv": "9",
         "cond": "Mostly Clear",
         "icon": "sun"
@@ -55,11 +45,21 @@
         "day": "Fri, 4 Dec",
         "minC": 21,
         "maxC": 39,
-        "rain": "26%",
-        "rainNum": 26,
+        "rain": "28%",
+        "rainNum": 28,
         "uv": "9",
-        "cond": "Mostly Clear",
-        "icon": "sun"
+        "cond": "Light Drizzle",
+        "icon": "cloud-drizzle"
+      },
+      {
+        "day": "Sat, 5 Dec",
+        "minC": 20,
+        "maxC": 30,
+        "rain": "4%",
+        "rainNum": 4,
+        "uv": "9",
+        "cond": "Overcast",
+        "icon": "cloud"
       }
     ]
   },
@@ -73,48 +73,48 @@
         "stories": [
           {
             "id": "au-01-1",
-            "title": "Hugh Jackman rallies around Aussie Tom Slingsby after SailGP heartbreak",
-            "url": "https://7news.com.au/sport/sailing/hugh-jackman-rallies-around-aussie-tom-slingsby-after-sailgp-heartbreak-c-23230856",
-            "date": "30 Nov, 15:00 AEDT",
-            "publishedAt": "2026-11-30T04:00:22.000Z",
-            "summary": "The Hollywood icon sent a text message to the Olympic gold medallist.",
-            "image": "https://images.7news.com.au/publication/C-23230856/1dd8ca65a77afa2a0c9cad3f1c8e9a22cb189b80-16x9-x0y2w1280h720.jpg"
+            "title": "2027 Zeekr 7GT Performance AWD review: Quick drive",
+            "url": "https://7news.com.au/motoring/2027-zeekr-7gt-performance-awd-review-quick-drive-c-23233676",
+            "date": "01 Dec, 01:02 AEDT",
+            "publishedAt": "2026-11-30T14:02:15.000Z",
+            "summary": "We head to Guangzhou to get a first road drive of the new Zeekr 7GT electric sports wagon on home turf, ahead of its Australian launch early in 2027.",
+            "image": "https://images.7news.com.au/publication/C-23233676/b7ac5f122120d25fadebe9987f6f0aa7240ba7fc-16x9-x0y353w3761h2116.jpg"
           },
           {
             "id": "au-01-2",
-            "title": "Man taken to hospital after incident with weapon at Adelaide’s Yatala Labour Prison",
-            "url": "https://7news.com.au/news/adelaide/man-taken-to-hospital-after-incident-with-weapon-at-adelaides-yatala-labour-prison-c-23230145",
-            "date": "30 Nov, 14:57 AEDT",
-            "publishedAt": "2026-11-30T03:57:33.000Z",
-            "summary": "The incident prompted a major emergency response.",
-            "image": "https://images.7news.com.au/publication/C-23230145/140f18992ee890f025a45e2b71381126d1c18283-16x9-x0y0w1280h720.jpg"
+            "title": "2027 Zeekr 7GT prices: Electric wagon launching with sharp offers",
+            "url": "https://7news.com.au/motoring/2027-zeekr-7gt-prices-electric-wagon-launching-with-sharp-offers-c-23233592",
+            "date": "01 Dec, 01:01 AEDT",
+            "publishedAt": "2026-11-30T14:01:42.000Z",
+            "summary": "Pricing and preliminary specs for the anticipated Zeekr 7GT have been confirmed as pre-orders open across Australia.",
+            "image": "https://images.7news.com.au/publication/C-23233592/e881ec54ded81ade5c7f489df252ce7bfab37c8f-16x9-x0y321w6155h3462.jpg"
           },
           {
             "id": "au-01-3",
-            "title": "Marvel Stadium responds mid backlash over ‘no security’ after sickening fall at Harry Styles’ Melbourne concert",
-            "url": "https://7news.com.au/news/marvel-stadium-responds-to-backlash-over-no-security-after-sickening-fall-at-harry-styles-melbourne-concert-c-23229839",
-            "date": "30 Nov, 14:33 AEDT",
-            "publishedAt": "2026-11-30T03:33:33.000Z",
-            "summary": "Authorities have revealed a fresh update on the condition of the fall victim, a woman believed to be in her 30s.",
-            "image": "https://images.7news.com.au/publication/C-23229839/f1ffaaa819fc29ee57150ab75a704573440c3bdb-16x9-x0y0w1280h720.png"
+            "title": "Cruel dog poisoner caught on camera targeting beloved pet in Melbourne's north",
+            "url": "https://7news.com.au/news/crime/cruel-dog-poisoner-caught-on-camera-targeting-beloved-pet-in-melbournes-north-c-23233246",
+            "date": "30 Nov, 23:53 AEDT",
+            "publishedAt": "2026-11-30T12:53:10.000Z",
+            "summary": "Police are hunting the culprit, who left behind threatening notes and tainted food.",
+            "image": "https://images.7news.com.au/publication/C-23233246/9a6aa10dfb950748d9e9199ec3a9e5d0d415ba27-16x9-x0y0w1280h720.png"
           },
           {
             "id": "au-01-4",
-            "title": "Christmas Giveaway: This top Aussie jeweller is giving away gold and silver jewellery for 12 days this Christmas",
-            "url": "https://7news.com.au/7you/fashion/christmas-giveaway-this-top-aussie-jeweller-is-giving-away-gold-and-silver-jewellery-for-12-days-this-christmas-c-23230090",
-            "date": "30 Nov, 14:27 AEDT",
-            "publishedAt": "2026-11-30T03:27:04.000Z",
-            "summary": "From solid 9k gold and sterling silver jewellery to free engraving.",
-            "image": "https://images.7news.com.au/publication/C-23230090/dc6df02ab3185c64f3b7008a60daa21447fbdbc6-16x9-x0y0w1920h1080.jpg"
+            "title": "NSW faces massive power shortfall as Eraring power station closure looms in 2029",
+            "url": "https://7news.com.au/politics/nsw-faces-massive-power-shortfall-as-eraring-power-station-closure-looms-in-2029-c-23233165",
+            "date": "30 Nov, 23:39 AEDT",
+            "publishedAt": "2026-11-30T12:39:26.000Z",
+            "summary": "The government now faces a costly decision that will hit taxpayers hard.",
+            "image": "https://images.7news.com.au/publication/C-23233165/feeb0c7b0f4f4908202a9f488b043d0884049bb3-16x9-x0y0w1280h720.png"
           },
           {
             "id": "au-01-5",
-            "title": "Manly captain Tom Trbojevic makes surprise return to training while on leave after rejecting contract extension",
-            "url": "https://7news.com.au/sport/rugby-league/manly-captain-tom-trbojevic-makes-surprise-return-to-training-while-on-leave-after-rejecting-contract-extension-c-23230790",
-            "date": "30 Nov, 14:26 AEDT",
-            "publishedAt": "2026-11-30T03:26:22.000Z",
-            "summary": "The contract loomed as a pay cut as his club manages a serious salary cap squeeze.",
-            "image": "https://images.7news.com.au/publication/C-23230790/19205fba013e0c449280920ca88b5c4c65a7fd04-16x9-x0y0w1280h720.jpg"
+            "title": "New data reveals Aussies need less super than expected for retirement",
+            "url": "https://7news.com.au/lifestyle/new-data-reveals-aussies-need-less-super-than-expected-for-retirement-c-23233155",
+            "date": "30 Nov, 23:28 AEDT",
+            "publishedAt": "2026-11-30T12:28:33.000Z",
+            "summary": "New research has revealed the surprising amount you actually need in your nest egg to live comfortably.",
+            "image": "https://images.7news.com.au/publication/C-23233155/4033285f0ef5bc038adab317c1ef74658d00e248-16x9-x0y0w1280h720.png"
           }
         ]
       },
@@ -126,48 +126,48 @@
         "stories": [
           {
             "id": "au-02-1",
-            "title": "Chinese heiress dealt blow after injuring Sandilands’ chauffeur with Rolls-Royce",
-            "url": "https://www.smh.com.au/national/nsw/chinese-heiress-dealt-blow-after-injuring-sandilands-chauffeur-with-rolls-royce-20261130-p61if1.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
-            "date": "30 Nov, 14:55 AEDT",
-            "publishedAt": "2026-11-30T03:55:09.000Z",
-            "summary": "A head-on crash in Rose Bay, between a Rolls-Royce worth more than many houses and a Mercedes-Benz, ended with a man seriously injured.",
-            "image": "https://static.ffx.io/images/$zoom_0.8539%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_325%2C$y_96/t_crop_custom/q_86%2Cf_auto/0762b0075da225625f95373e2a28305acfc613e8"
+            "title": "Forty-year slump: Home values suffer like it’s the 1980s",
+            "url": "https://www.smh.com.au/politics/federal/forty-year-slump-home-values-suffer-like-it-s-the-1980s-20261201-p61id0.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+            "date": "01 Dec, 24:01 AEDT",
+            "publishedAt": "2026-11-30T13:01:00.000Z",
+            "summary": "Hundreds of thousands of dollars have been wiped from house values in some cities amid signs higher interest rates are forcing households to slash spending.",
+            "image": "https://static.ffx.io/images/$zoom_0.29478768518518517%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_61%2C$y_0/t_crop_custom/q_86%2Cf_auto/76f1e3200a6afc5d91b3e0efcc361e90dd2c8d81"
           },
           {
             "id": "au-02-2",
-            "title": "Australia news LIVE: Taylor seizes on Labor blame game after Victorian election; Butler denies Albanese in hiding after result",
-            "url": "https://www.smh.com.au/national/australia-news-live-us-production-of-aukus-subs-unchanged-despite-government-s-claims-of-improvement-greens-leader-says-party-is-ready-to-form-opposition-in-victoria-20261130-p61ia1.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
-            "date": "30 Nov, 14:50 AEDT",
-            "publishedAt": "2026-11-30T03:50:04.000Z",
-            "summary": "Follow along as we bring you the latest live news updates from Australia and around the world.",
-            "image": "https://static.ffx.io/images/$zoom_0.2273%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_182%2C$y_0/t_crop_custom/q_86%2Cf_auto/1adeb246d5e0c2ef3b7d081b6cf0426db8a85605"
+            "title": "Once the nation’s standout property performer, Perth now leads the biggest slump in 40 years",
+            "url": "https://www.smh.com.au/property/news/once-the-nation-s-standout-property-performer-perth-now-leads-the-biggest-slump-in-40-years-20261201-p61ikr.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+            "date": "01 Dec, 24:01 AEDT",
+            "publishedAt": "2026-11-30T13:01:00.000Z",
+            "summary": "Perth recorded the second-sharpest drop of any capital city – behind only Brisbane – as the nation’s property market plunges into its largest downturn since…",
+            "image": "https://static.ffx.io/images/$zoom_0.5516%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_60/t_crop_custom/q_86%2Cf_auto/d33eba4448b980e36511c4c038a837a677865bd5699be2443738adc9e0f4d711"
           },
           {
             "id": "au-02-3",
-            "title": "Big Build royal commission LIVE updates: Industry boss warned Allan on CFMEU’s demands lifting costs",
-            "url": "https://www.smh.com.au/national/victoria/big-build-royal-commission-live-updates-hearings-resume-after-labor-election-loss-gap-road-remains-in-focus-20261130-p61ibh.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
-            "date": "30 Nov, 14:36 AEDT",
-            "publishedAt": "2026-11-30T03:36:03.000Z",
-            "summary": "Witnesses are back in the box as the incoming government pledges to expand the inquiry’s terms of reference and personnel.",
-            "image": "https://static.ffx.io/images/$zoom_0.6619%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_109/t_crop_custom/q_86%2Cf_auto/9d0e69eceac62c10d0bc7605cd654a4ea2765245"
+            "title": "Victoria, NSW face 2029 power supply crunch as Snowy 2.0 delays bite",
+            "url": "https://www.smh.com.au/business/the-economy/victoria-nsw-face-2029-power-supply-crunch-as-snowy-2-0-delays-bite-20261201-p61ih5.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+            "date": "01 Dec, 24:00 AEDT",
+            "publishedAt": "2026-11-30T13:00:00.000Z",
+            "summary": "A major setback in the delivery of Australia’s largest renewable energy project will leave the grid precariously balanced as more coal plants are retired.",
+            "image": "https://static.ffx.io/images/$zoom_0.6557%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_jpg/b2ab1fdc73c304b15c4b12bbc76394b8302b1005"
           },
           {
             "id": "au-02-4",
-            "title": "Van Dijk on what makes Liverpool special",
-            "url": "https://www.smh.com.au/sport/soccer/van-dijk-on-what-makes-liverpool-special-20261130-p61ihg.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
-            "date": "30 Nov, 14:23 AEDT",
-            "publishedAt": "2026-11-30T03:23:53.000Z",
-            "summary": "Virgil van Dijk discusses 'You'll Never Walk Alone' and what makes Liverpool so special.",
-            "image": "https://static.ffx.io/images/$width_800%2C$height_450/t_crop_fill/q_86%2Cf_jpg/07afe8b6b7fe7fbffc5a5552d6e35c0ca24bde13"
+            "title": "Superquiz, Tuesday, December 1",
+            "url": "https://www.smh.com.au/national/superquiz-tuesday-december-1-20261130-p61ihp.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+            "date": "30 Nov, 23:59 AEDT",
+            "publishedAt": "2026-11-30T12:59:00.000Z",
+            "summary": "Trivia buffs, test your knowledge with today’s interactive superquiz.",
+            "image": "https://static.ffx.io/images/$zoom_0.9805555555555555%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_242/t_crop_custom/q_86%2Ce_sharpen:60%2Cf_auto/24d8c9ba98147348592ea2ed292e48328b593d46"
           },
           {
             "id": "au-02-5",
-            "title": "Victorian election 2026 results LIVE: Greens leader Ellen Sandell speaks out about Coalition plan to privatise sewerage; Jess Wilson is sworn in as premier",
-            "url": "https://www.smh.com.au/national/victoria/victorian-election-2026-results-live-jess-wilson-gets-to-work-after-victory-greens-eye-opposition-as-labor-looks-for-answers-20261130-p61i9p.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
-            "date": "30 Nov, 14:23 AEDT",
-            "publishedAt": "2026-11-30T03:23:07.000Z",
-            "summary": "Victoria’s premier-elect has wasted no time in getting to work after a crushing electoral victory that left major questions about the final make-up of…",
-            "image": "https://static.ffx.io/images/$zoom_0.352%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_173%2C$y_0/t_crop_custom/q_86%2Cf_auto/6a06e4d2f5dd8c9c47a5156e8b3a0f58906f8608"
+            "title": "Best of cartoons, December 1, 2026",
+            "url": "https://www.smh.com.au/politics/federal/best-of-cartoons-december-1-2026-20261130-p61ij2.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+            "date": "30 Nov, 21:56 AEDT",
+            "publishedAt": "2026-11-30T10:56:02.000Z",
+            "summary": "The news of the day as interpreted by our talented artists, illustrators and cartoonists.",
+            "image": "https://static.ffx.io/images/$zoom_0.4696%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_247%2C$y_116/t_crop_custom/q_86%2Cf_auto/b7d88273949407ae367f15342a9c31983b30eadc"
           }
         ]
       },
@@ -179,6 +179,15 @@
         "stories": [
           {
             "id": "au-04-1",
+            "title": "Nathan Lyon to play on following Test axing",
+            "url": "https://www.abc.net.au/news/2026-11-30/nathan-lyon-australia-test-cricket-new-zealand/107444224",
+            "date": "30 Nov, 18:28 AEDT",
+            "publishedAt": "2026-11-30T07:28:52.000Z",
+            "summary": "After missing his first Test squad in 15 years, Nathan Lyon is keen to play for New South Wales in the Sheffield Shield in an effort to save his international…",
+            "image": "https://live-production.wcms.abc-cdn.net.au/fad7f2ab180e900b447c9f29ff15c6ea?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=71&width=862&height=485"
+          },
+          {
+            "id": "au-04-2",
             "title": "Papua New Guinea Chiefs land yet another NRL star",
             "url": "https://www.abc.net.au/news/2026-11-30/xavier-willison-signs-with-png-chiefs/107442916",
             "date": "30 Nov, 14:30 AEDT",
@@ -187,7 +196,7 @@
             "image": "https://live-production.wcms.abc-cdn.net.au/eb0a65c51c34d88a87b4db4fc8511f7a?impolicy=wcms_crop_resize&cropH=1066&cropW=1895&xPos=260&yPos=393&width=862&height=485"
           },
           {
-            "id": "au-04-2",
+            "id": "au-04-3",
             "title": "US boxing star Charlo labels long-awaited Tszyu fight 'washed and dead'",
             "url": "https://www.abc.net.au/news/2026-11-30/boxing-jermell-charlo-tim-tszyu-fight-chance-washed-dead/107442076",
             "date": "30 Nov, 11:41 AEDT",
@@ -196,7 +205,7 @@
             "image": "https://live-production.wcms.abc-cdn.net.au/be4c60b73382f6a5f36c93d7edc738a4?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=73&width=862&height=485"
           },
           {
-            "id": "au-04-3",
+            "id": "au-04-4",
             "title": "Aussie world champs claim bronze after shock loss to Japan at Dubai 7s",
             "url": "https://www.abc.net.au/news/2026-11-30/rugby-sevens-dubai-world-series-australia-third-japan/107441634",
             "date": "30 Nov, 09:37 AEDT",
@@ -205,22 +214,13 @@
             "image": "https://live-production.wcms.abc-cdn.net.au/a8d79f7f325ec8a27b7a1cddc8bd770d?impolicy=wcms_crop_resize&cropH=2302&cropW=4092&xPos=0&yPos=135&width=862&height=485"
           },
           {
-            "id": "au-04-4",
+            "id": "au-04-5",
             "title": "Manchester City to lodge VAR complaint after 'blatant' missed penalty",
             "url": "https://www.abc.net.au/news/2026-11-30/football-man-city-vs-arsenal-var-drama-premier-league/107441278",
             "date": "30 Nov, 07:53 AEDT",
             "publishedAt": "2026-11-29T20:53:49.000Z",
             "summary": "Manchester City is denied a game-winning penalty in the dying seconds after VAR rules against an apparent handball from Arsenal.",
             "image": "https://live-production.wcms.abc-cdn.net.au/29dd1e78561e4ef29dc1802656be699d?impolicy=wcms_crop_resize&cropH=1688&cropW=3000&xPos=0&yPos=10&width=862&height=485"
-          },
-          {
-            "id": "au-04-5",
-            "title": "'Jinxed' Russell suffers more bad luck as Antonelli offers to let him win",
-            "url": "https://www.abc.net.au/news/2026-11-30/george-russell-loses-to-kimi-antonelli-in-qatar/107441060",
-            "date": "30 Nov, 07:21 AEDT",
-            "publishedAt": "2026-11-29T20:21:33.000Z",
-            "summary": "George Russell's disappointing 2026 F1 season is encapsulated by the Qatar Grand Prix, where bad luck left him watching his teammate win another race.",
-            "image": "https://live-production.wcms.abc-cdn.net.au/e7389969efd4fca812fa3f552f9cc936?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=260&width=862&height=485"
           }
         ]
       },
@@ -232,48 +232,48 @@
         "stories": [
           {
             "id": "au-05-1",
-            "title": "Chinese heiress dealt blow after injuring Sandilands’ chauffeur with Rolls-Royce",
-            "url": "https://www.theage.com.au/national/nsw/chinese-heiress-dealt-blow-after-injuring-sandilands-chauffeur-with-rolls-royce-20261130-p61if1.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
-            "date": "30 Nov, 14:55 AEDT",
-            "publishedAt": "2026-11-30T03:55:09.000Z",
-            "summary": "A head-on crash in Rose Bay, between a Rolls-Royce worth more than many houses and a Mercedes-Benz, ended with a man seriously injured.",
-            "image": "https://static.ffx.io/images/$zoom_0.8539%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_325%2C$y_96/t_crop_custom/q_86%2Cf_auto/0762b0075da225625f95373e2a28305acfc613e8"
+            "title": "Forty-year slump: Home values suffer like it’s the 1980s",
+            "url": "https://www.theage.com.au/politics/federal/forty-year-slump-home-values-suffer-like-it-s-the-1980s-20261201-p61id0.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+            "date": "01 Dec, 24:01 AEDT",
+            "publishedAt": "2026-11-30T13:01:00.000Z",
+            "summary": "Hundreds of thousands of dollars have been wiped from house values in some cities amid signs higher interest rates are forcing households to slash spending.",
+            "image": "https://static.ffx.io/images/$zoom_0.29478768518518517%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_61%2C$y_0/t_crop_custom/q_86%2Cf_auto/76f1e3200a6afc5d91b3e0efcc361e90dd2c8d81"
           },
           {
             "id": "au-05-2",
-            "title": "Australia news LIVE: Taylor seizes on Labor blame game after Victorian election; Butler denies Albanese in hiding after result",
-            "url": "https://www.theage.com.au/national/australia-news-live-us-production-of-aukus-subs-unchanged-despite-government-s-claims-of-improvement-greens-leader-says-party-is-ready-to-form-opposition-in-victoria-20261130-p61ia1.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
-            "date": "30 Nov, 14:50 AEDT",
-            "publishedAt": "2026-11-30T03:50:04.000Z",
-            "summary": "Follow along as we bring you the latest live news updates from Australia and around the world.",
-            "image": "https://static.ffx.io/images/$zoom_0.2273%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_182%2C$y_0/t_crop_custom/q_86%2Cf_auto/1adeb246d5e0c2ef3b7d081b6cf0426db8a85605"
+            "title": "Once the nation’s standout property performer, Perth now leads the biggest slump in 40 years",
+            "url": "https://www.theage.com.au/property/news/once-the-nation-s-standout-property-performer-perth-now-leads-the-biggest-slump-in-40-years-20261201-p61ikr.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+            "date": "01 Dec, 24:01 AEDT",
+            "publishedAt": "2026-11-30T13:01:00.000Z",
+            "summary": "Perth recorded the second-sharpest drop of any capital city – behind only Brisbane – as the nation’s property market plunges into its largest downturn since…",
+            "image": "https://static.ffx.io/images/$zoom_0.5516%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_60/t_crop_custom/q_86%2Cf_auto/d33eba4448b980e36511c4c038a837a677865bd5699be2443738adc9e0f4d711"
           },
           {
             "id": "au-05-3",
-            "title": "Big Build royal commission LIVE updates: Industry boss warned Allan on CFMEU’s demands lifting costs",
-            "url": "https://www.theage.com.au/national/victoria/big-build-royal-commission-live-updates-hearings-resume-after-labor-election-loss-gap-road-remains-in-focus-20261130-p61ibh.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
-            "date": "30 Nov, 14:36 AEDT",
-            "publishedAt": "2026-11-30T03:36:03.000Z",
-            "summary": "Witnesses are back in the box as the incoming government pledges to expand the inquiry’s terms of reference and personnel.",
-            "image": "https://static.ffx.io/images/$zoom_0.6619%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_109/t_crop_custom/q_86%2Cf_auto/9d0e69eceac62c10d0bc7605cd654a4ea2765245"
+            "title": "Victoria, NSW face 2029 power supply crunch as Snowy 2.0 delays bite",
+            "url": "https://www.theage.com.au/business/the-economy/victoria-nsw-face-2029-power-supply-crunch-as-snowy-2-0-delays-bite-20261201-p61ih5.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+            "date": "01 Dec, 24:00 AEDT",
+            "publishedAt": "2026-11-30T13:00:00.000Z",
+            "summary": "A major setback in the delivery of Australia’s largest renewable energy project will leave the grid precariously balanced as more coal plants are retired.",
+            "image": "https://static.ffx.io/images/$zoom_0.6557%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_jpg/b2ab1fdc73c304b15c4b12bbc76394b8302b1005"
           },
           {
             "id": "au-05-4",
-            "title": "Van Dijk on what makes Liverpool special",
-            "url": "https://www.theage.com.au/sport/soccer/van-dijk-on-what-makes-liverpool-special-20261130-p61ihg.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
-            "date": "30 Nov, 14:23 AEDT",
-            "publishedAt": "2026-11-30T03:23:53.000Z",
-            "summary": "Virgil van Dijk discusses 'You'll Never Walk Alone' and what makes Liverpool so special.",
-            "image": "https://static.ffx.io/images/$width_800%2C$height_450/t_crop_fill/q_86%2Cf_jpg/07afe8b6b7fe7fbffc5a5552d6e35c0ca24bde13"
+            "title": "Superquiz, Tuesday, December 1",
+            "url": "https://www.theage.com.au/national/superquiz-tuesday-december-1-20261130-p61ihp.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+            "date": "30 Nov, 23:59 AEDT",
+            "publishedAt": "2026-11-30T12:59:00.000Z",
+            "summary": "Trivia buffs, test your knowledge with today’s interactive superquiz.",
+            "image": "https://static.ffx.io/images/$zoom_0.9805555555555555%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_242/t_crop_custom/q_86%2Ce_sharpen:60%2Cf_auto/24d8c9ba98147348592ea2ed292e48328b593d46"
           },
           {
             "id": "au-05-5",
-            "title": "Victorian election 2026 results LIVE: Greens leader Ellen Sandell speaks out about Coalition plan to privatise sewerage; Jess Wilson is sworn in as premier",
-            "url": "https://www.theage.com.au/national/victoria/victorian-election-2026-results-live-jess-wilson-gets-to-work-after-victory-greens-eye-opposition-as-labor-looks-for-answers-20261130-p61i9p.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
-            "date": "30 Nov, 14:23 AEDT",
-            "publishedAt": "2026-11-30T03:23:07.000Z",
-            "summary": "Victoria’s premier-elect has wasted no time in getting to work after a crushing electoral victory that left major questions about the final make-up of…",
-            "image": "https://static.ffx.io/images/$zoom_0.352%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_173%2C$y_0/t_crop_custom/q_86%2Cf_auto/6a06e4d2f5dd8c9c47a5156e8b3a0f58906f8608"
+            "title": "Best of cartoons, December 1, 2026",
+            "url": "https://www.theage.com.au/politics/federal/best-of-cartoons-december-1-2026-20261130-p61ij2.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+            "date": "30 Nov, 21:56 AEDT",
+            "publishedAt": "2026-11-30T10:56:02.000Z",
+            "summary": "The news of the day as interpreted by our talented artists, illustrators and cartoonists.",
+            "image": "https://static.ffx.io/images/$zoom_0.4696%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_247%2C$y_116/t_crop_custom/q_86%2Cf_auto/b7d88273949407ae367f15342a9c31983b30eadc"
           }
         ]
       },
@@ -285,6 +285,33 @@
         "stories": [
           {
             "id": "au-06-1",
+            "title": "View from The Hill: No pressure, Jim, but the budget update just became a tougher test",
+            "url": "https://theconversation.com/view-from-the-hill-no-pressure-jim-but-the-budget-update-just-became-a-tougher-test-296265",
+            "date": "30 Nov, 17:19 AEDT",
+            "publishedAt": "2026-11-30T06:19:40.000Z",
+            "summary": "Labor’s Victorian disaster has further heightened the importance of the December budget update for the Albanese government, heaping more pressure on Treasurer…",
+            "image": "https://counter.theconversation.com/content/296265/count.gif"
+          },
+          {
+            "id": "au-06-2",
+            "title": "Labor’s primary vote at Victorian election was its lowest since 1902",
+            "url": "https://theconversation.com/labors-primary-vote-at-victorian-election-was-its-lowest-since-1902-297823",
+            "date": "30 Nov, 17:11 AEDT",
+            "publishedAt": "2026-11-30T06:11:30.000Z",
+            "summary": "Labor’s primary vote at the Victorian election was its lowest since 1902 and its seat share is likely to be its worst since it started contesting Victorian…",
+            "image": "https://counter.theconversation.com/content/297823/count.gif"
+          },
+          {
+            "id": "au-06-3",
+            "title": "While attention was on One Nation, the Greens had a historic result in Victoria – and may yet be the opposition",
+            "url": "https://theconversation.com/while-attention-was-on-one-nation-the-greens-had-a-historic-result-in-victoria-and-may-yet-be-the-opposition-297827",
+            "date": "30 Nov, 16:43 AEDT",
+            "publishedAt": "2026-11-30T05:43:50.000Z",
+            "summary": "The 2026 Victorian state election has delivered a historic result for the Greens. Bouncing back from the loss of national Greens leader Adam Bandt in last…",
+            "image": "https://counter.theconversation.com/content/297827/count.gif"
+          },
+          {
+            "id": "au-06-4",
             "title": "Former Philippine President Rodrigo Duterte goes on trial at the ICC – this is why the case is so important",
             "url": "https://theconversation.com/former-philippine-president-rodrigo-duterte-goes-on-trial-at-the-icc-this-is-why-the-case-is-so-important-296289",
             "date": "30 Nov, 13:42 AEDT",
@@ -293,40 +320,13 @@
             "image": "https://counter.theconversation.com/content/296289/count.gif"
           },
           {
-            "id": "au-06-2",
+            "id": "au-06-5",
             "title": "Do we really need to drink two litres of water a day?",
             "url": "https://theconversation.com/do-we-really-need-to-drink-two-litres-of-water-a-day-292358",
             "date": "30 Nov, 12:30 AEDT",
             "publishedAt": "2026-11-30T01:30:51.000Z",
             "summary": "Duran Ekiz/Pexels, Milan2099/Getty via Canva, Canva, The Conversation , CC BY-NC You know you need to drink water, but how do you know you’re drinking enough?…",
             "image": "https://images.theconversation.com/files/772323/original/file-20261117-64-nq1qjn.png?ixlib=rb-4.1.1"
-          },
-          {
-            "id": "au-06-3",
-            "title": "All Blacks’ bruising season: are players paying the price of commercial demands?",
-            "url": "https://theconversation.com/all-blacks-bruising-season-are-players-paying-the-price-of-commercial-demands-297289",
-            "date": "30 Nov, 12:08 AEDT",
-            "publishedAt": "2026-11-30T01:08:37.000Z",
-            "summary": "Giuseppe Fama/Getty Images The All Blacks have been praised for their 26-8 victory over England at the weekend, ending the year third in the World Rugby men’s…",
-            "image": "https://images.theconversation.com/files/774874/original/file-20261129-62-rm0hdc.jpg?ixlib=rb-4.1.1"
-          },
-          {
-            "id": "au-06-4",
-            "title": "Overcrowding, overserving, understaffing: live music punters on venues and sexual safety",
-            "url": "https://theconversation.com/overcrowding-overserving-understaffing-live-music-punters-on-venues-and-sexual-safety-295973",
-            "date": "30 Nov, 11:36 AEDT",
-            "publishedAt": "2026-11-30T00:36:25.000Z",
-            "summary": "Hendo Wang/Unsplash As the festive season approaches, Australians are gearing up for gigs, festivals and nights out. Live music venues bring people together –…",
-            "image": "https://images.theconversation.com/files/770721/original/file-20261109-64-5n1qih.jpg?ixlib=rb-4.1.1"
-          },
-          {
-            "id": "au-06-5",
-            "title": "The Strangers: an animal consoles a grieving author in this gloriously odd mix of memoir and fiction",
-            "url": "https://theconversation.com/the-strangers-an-animal-consoles-a-grieving-author-in-this-gloriously-odd-mix-of-memoir-and-fiction-294242",
-            "date": "30 Nov, 11:13 AEDT",
-            "publishedAt": "2026-11-30T00:13:47.000Z",
-            "summary": "Zulfugar Karimov/Unsplash It’s dusk, my dog and I are alone on a golf course in the eastern suburbs of Sydney – and we’re running from zombies. I can hear them…",
-            "image": "https://images.theconversation.com/files/769495/original/file-20261102-64-lme5ok.jpg?ixlib=rb-4.1.1"
           }
         ]
       }
@@ -340,48 +340,48 @@
         "stories": [
           {
             "id": "world-01-1",
-            "title": "Watch: Questions remain as People's Party claims victory in Spain's election",
-            "url": "https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RSS&at_campaign=rss",
-            "date": "30 Nov, 13:40 AEDT",
-            "publishedAt": "2026-11-30T02:40:09.000Z",
-            "summary": "Spain's People's Party and the far-right Vox party are on track to hold a majority of seats if they agree to a coalition.",
-            "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9287/live/879a8670-ec61-11f1-99b6-a35a62fa4264.jpg"
+            "title": "Spain's right-wing parties look to form coalition as Sánchez quits Socialist Party over election loss",
+            "url": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss",
+            "date": "01 Dec, 02:46 AEDT",
+            "publishedAt": "2026-11-30T15:46:43.000Z",
+            "summary": "Alberto Núñez Feijóo's People's Party can command a majority in Spain if it works with the anti-immigration Vox.",
+            "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ba17/live/1999d790-ecbe-11f1-99a1-253766e7ad8b.jpg"
           },
           {
             "id": "world-01-2",
-            "title": "North Korean barbecue boom points to cash influx from war and cyber-crime",
-            "url": "https://www.bbc.co.uk/news/articles/c64gn0lkvzq9o?at_medium=RSS&at_campaign=rss",
-            "date": "30 Nov, 10:19 AEDT",
-            "publishedAt": "2026-11-29T23:19:35.000Z",
-            "summary": "A string of expensive new barbecue restaurants is seen as a sign of a burgeoning consumption class.",
-            "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de0c/live/e16a33d0-e711-11f1-8eab-2f1116919fa3.jpg"
+            "title": "Court rejects Sarkozy appeal in Libya campaign financing case",
+            "url": "https://www.bbc.co.uk/news/articles/cmp3vxqnk3p4o?at_medium=RSS&at_campaign=rss",
+            "date": "01 Dec, 02:42 AEDT",
+            "publishedAt": "2026-11-30T15:42:06.000Z",
+            "summary": "The former French president was convicted of attempting to secure money from Libya for an election campaign.",
+            "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e02e/live/cfe9fdc0-eccf-11f1-9bde-a990e3a760d4.jpg"
           },
           {
             "id": "world-01-3",
+            "title": "Pregnant inmate who took police vehicle recaptured in New Mexico",
+            "url": "https://www.bbc.co.uk/news/articles/c6wy9prq22jgo?at_medium=RSS&at_campaign=rss",
+            "date": "30 Nov, 23:15 AEDT",
+            "publishedAt": "2026-11-30T12:15:33.000Z",
+            "summary": "Rebecca Taylor made her escape last week while being taken back to prison from a prenatal appointment.",
+            "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2a82/live/12edd180-ecb4-11f1-a094-5fdc692f3e33.jpg"
+          },
+          {
+            "id": "world-01-4",
             "title": "Kim Jong Un to visit China, says state media",
             "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
-            "date": "30 Nov, 14:37 AEDT",
-            "publishedAt": "2026-11-30T03:37:32.000Z",
+            "date": "30 Nov, 20:53 AEDT",
+            "publishedAt": "2026-11-30T09:53:36.000Z",
             "summary": "This trip would mark Kim's second meeting with Xi this year, following Xi's visit to Pyongyang in June.",
             "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7584/live/2b4ad270-ec62-11f1-9c48-bfd2486db13d.jpg"
           },
           {
-            "id": "world-01-4",
-            "title": "What you need to know about Rodrigo Duterte’s historic ICC trial",
-            "url": "https://www.bbc.co.uk/news/videos/ckz74pv3q38no?at_medium=RSS&at_campaign=rss",
-            "date": "30 Nov, 13:00 AEDT",
-            "publishedAt": "2026-11-30T02:00:50.000Z",
-            "summary": "The BBC's Jonathan Head explains why the former Philippine president is on trial for alleged crimes against humanity before the International Criminal Court.",
-            "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6120/live/2bd554a0-ec61-11f1-a094-5fdc692f3e33.jpg"
-          },
-          {
             "id": "world-01-5",
-            "title": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
-            "url": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss",
-            "date": "30 Nov, 04:36 AEDT",
-            "publishedAt": "2026-11-29T17:36:28.000Z",
-            "summary": "The large influx of migrants over the weekend has been the most difficult of the year, Greece's migration minister says.",
-            "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b5ba/live/2acf5a20-ec10-11f1-91ad-8d4d8e136525.jpg"
+            "title": "Modi revives bill to dramatically redraw India's political map",
+            "url": "https://www.bbc.co.uk/news/articles/c3y0xk5488v9o?at_medium=RSS&at_campaign=rss",
+            "date": "30 Nov, 21:07 AEDT",
+            "publishedAt": "2026-11-30T10:07:27.000Z",
+            "summary": "The government has tabled a revised bill to increase the number of seats in parliament and redraw India's electoral map.",
+            "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/40fb/live/6b798430-eca9-11f1-b49d-d3d9eece4b14.jpg"
           }
         ]
       },
@@ -393,48 +393,48 @@
         "stories": [
           {
             "id": "world-02-1",
-            "title": "Pedro Sánchez Loses Re-Election in Spain to Conservatives",
-            "url": "https://www.nytimes.com/2026/11/29/world/europe/spain-election-sanchez-vox-feijoo.html",
-            "date": "30 Nov, 11:35 AEDT",
-            "publishedAt": "2026-11-30T00:35:26.000Z",
-            "summary": "The loss by Prime Minister Pedro Sánchez on Sunday may let far-right politicians into the Spanish government for the first time in decades.",
-            "image": "https://static01.nyt.com/images/2026/11/29/multimedia/29int-spain-election-ledeall-photo2-pfqk/29int-spain-election-ledeall-photo2-pfqk-mediumSquareAt3X.jpg"
+            "title": "Amid Israel-Hezbollah Conflict, How Life Goes On in Lebanon",
+            "url": "https://www.nytimes.com/2026/11/30/world/middleeast/beyond-resilience-beirut-lebanon.html",
+            "date": "30 Nov, 22:12 AEDT",
+            "publishedAt": "2026-11-30T11:12:41.000Z",
+            "summary": "The country’s people are known for enduring through hardship and turmoil, but many are exhausted by the suffering and dread of daily life after another year of…",
+            "image": "https://static01.nyt.com/images/2026/11/04/multimedia/04Lebanon-resilience-01-tgzb/04Lebanon-resilience-01-tgzb-mediumSquareAt3X.jpg"
           },
           {
             "id": "world-02-2",
-            "title": "What to Know About Rodrigo Duterte’s Trial at the I.C.C.",
-            "url": "https://www.nytimes.com/2026/11/29/world/asia/rodrigo-duterte-drug-war-icc-trial.html",
-            "date": "30 Nov, 07:30 AEDT",
-            "publishedAt": "2026-11-29T20:30:06.000Z",
-            "summary": "Rodrigo Duterte faces charges of crimes against humanity at an international court for his brutal crackdown on drugs in the Philippines. But he remains popular…",
-            "image": "https://static01.nyt.com/images/2026/11/30/multimedia/30int-icc-duterte-wtk-01-jcph/30int-icc-duterte-wtk-01-jcph-mediumSquareAt3X.jpg"
+            "title": "Are We Closer Than We Think to World War III?",
+            "url": "https://www.nytimes.com/2026/11/30/world/europe/world-war-3-iran-ukraine-nuclear-trump.html",
+            "date": "30 Nov, 21:00 AEDT",
+            "publishedAt": "2026-11-30T10:00:32.000Z",
+            "summary": "In a world increasingly at war, the danger is rising that regional conflicts could merge, pitting great powers directly against one another.",
+            "image": "https://static01.nyt.com/images/2026/11/24/multimedia/00int-ideas-ww3-02-ptbf/00int-ideas-ww3-02-ptbf-mediumSquareAt3X.jpg"
           },
           {
             "id": "world-02-3",
-            "title": "Record Gold Prices Are Fueling Deadly Disease Outbreaks",
-            "url": "https://www.nytimes.com/2026/11/29/world/asia/gold-prices-mining-disease-tuberculosis-malaria-ebola.html",
-            "date": "30 Nov, 06:23 AEDT",
-            "publishedAt": "2026-11-29T19:23:39.000Z",
-            "summary": "Illegal mining has boomed to meet a record-breaking demand for the precious metal. The mines have become incubators of some of the world’s deadliest diseases.",
-            "image": "https://static01.nyt.com/images/2026/11/18/multimedia/29int-gold-disease-promo1/29int-gold-disease-promo1-mediumSquareAt3X-v2.jpg"
+            "title": "Spain’s Far Right Weighs Joining Coalition, and Sánchez Quits as Socialist Chief",
+            "url": "https://www.nytimes.com/2026/11/30/world/europe/spain-election-results-vox-feijoo.html",
+            "date": "01 Dec, 01:29 AEDT",
+            "publishedAt": "2026-11-30T14:29:09.000Z",
+            "summary": "Vox, a far-right party, made large gains in the general election, helping to defeat Prime Minister Pedro Sánchez, who resigned as leader of the left-wing…",
+            "image": "https://static01.nyt.com/images/2026/11/30/multimedia/30int-spain-feijoo-bvwp/30int-spain-feijoo-bvwp-mediumSquareAt3X.jpg"
           },
           {
             "id": "world-02-4",
-            "title": "New Restrictions on War Coverage Stir Press Freedom Concerns in Ukraine",
-            "url": "https://www.nytimes.com/2026/11/29/world/europe/ukraine-press-freedom.html",
-            "date": "30 Nov, 24:00 AEDT",
-            "publishedAt": "2026-11-29T13:00:55.000Z",
-            "summary": "Kyiv will bar journalists from reporting details of Russian strikes against critical infrastructure.",
-            "image": "https://static01.nyt.com/images/2026/11/29/multimedia/29int-ukraine-media-zctw/29int-ukraine-media-zctw-mediumSquareAt3X.jpg"
+            "title": "The Strange Story of How Britain’s Greatest Living Explorer Disappeared",
+            "url": "https://www.nytimes.com/2026/11/30/world/europe/ranulph-fiennes-explorer-missing-found-uk.html",
+            "date": "30 Nov, 21:04 AEDT",
+            "publishedAt": "2026-11-30T10:04:01.000Z",
+            "summary": "Unable to reach Ranulph Fiennes, 82, for almost two years, some of his oldest friends decided to speak out.",
+            "image": "https://static01.nyt.com/images/2026/11/30/world/30int-uk-fiennes-missing-promo/30int-uk-fiennes-missing-promo-mediumSquareAt3X.jpg"
           },
           {
             "id": "world-02-5",
-            "title": "No Sign of Unity Deal in Israel as Netanyahu-Eisenkot Talks End",
-            "url": "https://www.nytimes.com/2026/11/29/world/middleeast/unity-government-talks-netanyahu-eisenkot.html",
-            "date": "30 Nov, 05:03 AEDT",
-            "publishedAt": "2026-11-29T18:03:31.000Z",
-            "summary": "Prime Minister Benjamin Netanyahu had said he would be open to sharing power with Gadi Eisenkot, his main rival. But no further talks between them have been…",
-            "image": "https://static01.nyt.com/images/2026/12/20/multimedia/20int-israel-coalition-ktpq/20int-israel-coalition-ktpq-mediumSquareAt3X.jpg"
+            "title": "Former President of France Loses Appeal in Graft Case",
+            "url": "https://www.nytimes.com/2026/11/30/world/europe/sarkozy-paris-conviction-libya.html",
+            "date": "01 Dec, 02:08 AEDT",
+            "publishedAt": "2026-11-30T15:08:31.000Z",
+            "summary": "Nicolas Sarkozy was found guilty of conspiring to seek funding for his 2007 presidential campaign from the government of Col. Muammar el-Qaddafi in Libya.",
+            "image": "https://static01.nyt.com/images/2026/11/30/multimedia/30int-france-sarkozy-01-bqmt/30int-france-sarkozy-01-bqmt-mediumSquareAt3X.jpg"
           }
         ]
       },
@@ -446,47 +446,47 @@
         "stories": [
           {
             "id": "world-03-1",
-            "title": "Robot dogs join the fight against Haitian gangs",
-            "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/robot-dogs-join-the-fight-against-haitian-gangs?traffic_source=rss",
-            "date": "30 Nov, 14:42 AEDT",
-            "publishedAt": "2026-11-30T03:42:48.000Z",
-            "summary": "A robot dog was seen taking part in a raid by El Salvador’s forces in Haiti.",
-            "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1796010122.jpg?resize=1920%2C1080&quality=80"
+            "title": "Lebanon detains Syrian general wanted over 2013 Ghouta chemical attacks",
+            "url": "https://www.aljazeera.com/news/2026/11/30/lebanon-detains-syrian-general-wanted-over-2013-ghouta-chemical-attacks?traffic_source=rss",
+            "date": "01 Dec, 02:35 AEDT",
+            "publishedAt": "2026-11-30T15:35:47.000Z",
+            "summary": "Bassam al-Hassan faces a French arrest warrant for war crimes charges over his alleged role in 2013 attacks.",
+            "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/getty_6b0d96229f-1796052514.jpg?resize=1920%2C1440"
           },
           {
             "id": "world-03-2",
-            "title": "Israel to seek death penalty for Palestinian in first case under new law",
-            "url": "https://www.aljazeera.com/news/2026/11/30/israel-to-seek-death-penalty-for-palestinian-in-first-case-under-new-law?traffic_source=rss",
-            "date": "30 Nov, 13:04 AEDT",
-            "publishedAt": "2026-11-30T02:04:11.000Z",
-            "summary": "Israel military intends to indict Qadri Samara, accused of killing a settler in occupied West Bank, under amended law.",
-            "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/getty_6b0cc4c1ba-1795998913.jpg?resize=1920%2C1440"
+            "title": "Security shake-up in Iran hints at consolidation of power by supreme leader",
+            "url": "https://www.aljazeera.com/news/2026/11/30/security-shake-up-in-iran-hint-at-consolidation-of-power-by-supreme-leader?traffic_source=rss",
+            "date": "01 Dec, 02:22 AEDT",
+            "publishedAt": "2026-11-30T15:22:27.000Z",
+            "summary": "New positions are created within the security council, while the Ministry of Intelligence is heading for an overhaul.",
+            "image": "https://www.aljazeera.com/wp-content/uploads/2026/10/reuters_6ae2f0b7-1793257655.jpg?resize=1920%2C1440"
           },
           {
             "id": "world-03-3",
-            "title": "ICE agent drags man out of shop, sprays people trying to intervene",
-            "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/ice-agent-drags-man-out-of-shop-sprays-people-trying-to-intervene?traffic_source=rss",
-            "date": "30 Nov, 12:55 AEDT",
-            "publishedAt": "2026-11-30T01:55:24.000Z",
-            "summary": "A federal immigration agent was filmed violently dragging a man out of a grocery store in Lamont, California.",
-            "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1796003700.jpg?resize=1920%2C1080&quality=80"
+            "title": "Are Yemen’s warring parties any closer to peace as they trade attacks?",
+            "url": "https://www.aljazeera.com/news/2026/11/30/yemen-warring-parties-closer-peace-trade-strikes?traffic_source=rss",
+            "date": "01 Dec, 02:20 AEDT",
+            "publishedAt": "2026-11-30T15:20:40.000Z",
+            "summary": "Despite a Houthi proposal for a ceasefire with Saudi Arabia, analysts don't see peace on the horizon.",
+            "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/AFP__20261128__D8VY3WE__v1__HighRes__YemenSaudiIranUsIsraelWar-1796043308.jpg?resize=1920%2C1440"
           },
           {
             "id": "world-03-4",
-            "title": "Spain’s Feijoo claims election victory, calls for ‘decisive change’",
-            "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/spains-feijoo-claims-election-victory-calls-for-decisive?traffic_source=rss",
-            "date": "30 Nov, 12:39 AEDT",
-            "publishedAt": "2026-11-30T01:39:59.000Z",
-            "summary": "Spain’s conservative People’s Party leader Alberto Nunez Feijoo declared victory.",
+            "title": "Bulgaria opens attempted murder probe over football violence in Marseille",
+            "url": "https://www.aljazeera.com/sports/2026/11/30/bulgaria-opens-attempted-murder-probe-over-football-violence-in-marseille?traffic_source=rss",
+            "date": "01 Dec, 01:50 AEDT",
+            "publishedAt": "2026-11-30T14:50:50.000Z",
+            "summary": "A dozen Levski Sofia fans were injured after they were attacked in the stands by supporters of the French club.",
             "image": ""
           },
           {
             "id": "world-03-5",
-            "title": "Hundreds of Myanmar nationalists protest UN court’s genocide ruling",
-            "url": "https://www.aljazeera.com/news/2026/11/30/hundreds-of-myanmar-nationalists-protest-un-courts-genocide-ruling?traffic_source=rss",
-            "date": "30 Nov, 11:47 AEDT",
-            "publishedAt": "2026-11-30T00:47:55.000Z",
-            "summary": "Demonstrators led by Buddhist monks accuse the ICJ's ruling on Rohingya genocide of being anti-Buddhist.",
+            "title": "Who is Santiago Abascal, Vox leader who holds the key to Spain’s government",
+            "url": "https://www.aljazeera.com/news/2026/11/30/who-is-santiago-abascal-vox-leader-who-holds-the-key-to-spains-government?traffic_source=rss",
+            "date": "01 Dec, 24:57 AEDT",
+            "publishedAt": "2026-11-30T13:57:58.000Z",
+            "summary": "Abascal espouses an 'ethnic, exclusionary vision' of Spain directed at both internal and external enemies.",
             "image": ""
           }
         ]
@@ -499,48 +499,48 @@
         "stories": [
           {
             "id": "world-05-1",
-            "title": "Cornell sexual assault case puts US fraternity culture and attitudes towards consent under scrutiny",
-            "url": "https://www.channelnewsasia.com/world/cornell-sexual-assault-case-usa-fraternity-culture-scrutiny-6591876",
-            "date": "30 Nov, 14:43 AEDT",
-            "publishedAt": "2026-11-30T03:43:00.000Z",
-            "summary": "The high-profile case has reignited concerns over attitudes towards women within college fraternities and efforts to challenge harmful behaviour among young…",
-            "image": "https://dam.mediacorp.sg/image/upload/s--g4CiVnP4--/fl_relative,g_south_east,l_one-cms:core:watermark:ap_data-1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/APTOPIX_Cornell_Investigation_17399.jpg?itok=xrTi1Zyw"
+            "title": "Pochettino wants transfer say but says signings alone will not fix United woes",
+            "url": "https://www.channelnewsasia.com/sport/pochettino-wants-transfer-say-says-signings-alone-will-not-fix-united-woes-6593466",
+            "date": "01 Dec, 02:43 AEDT",
+            "publishedAt": "2026-11-30T15:43:25.000Z",
+            "summary": "",
+            "image": "https://dam.mediacorp.sg/image/upload/s--x1sz50-x--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-11-30T154325Z_1_LYNXMPEMAT1FC_RTROPTP_3_SOCCER-ENGLAND-MUN-BRE.JPG?itok=mibW9R1h"
           },
           {
             "id": "world-05-2",
-            "title": "China's Shenzhou-23 spacecraft with Pakistani astronaut returns safely",
-            "url": "https://www.channelnewsasia.com/asia/china-shenzhou-23-spacecraft-pakistani-astronaut-returns-safely-6591816",
-            "date": "30 Nov, 14:41 AEDT",
-            "publishedAt": "2026-11-30T03:41:09.000Z",
-            "summary": "Pakistani astronaut Muhammad Zeeshan Ali is the first foreign astronaut to fly on a Chinese space mission.",
-            "image": "https://dam.mediacorp.sg/image/upload/s--Uz4bbDRV--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-11-30T030233Z_1_LYNXMPEMAT086_RTROPTP_3_SPACE-EXPLORATION-CHINA-SHENZHOU.JPG?itok=EXrPIq8F"
+            "title": "Apple taps news publishers to power responses from Siri AI",
+            "url": "https://www.channelnewsasia.com/business/apple-taps-news-publishers-power-responses-siri-ai-6593461",
+            "date": "01 Dec, 02:38 AEDT",
+            "publishedAt": "2026-11-30T15:38:37.000Z",
+            "summary": "",
+            "image": "https://dam.mediacorp.sg/image/upload/s--urrYK4X4--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-11-30T153837Z_1_LYNXMPEMAT1F3_RTROPTP_3_APPLE-OUTAGES.JPG?itok=y0LFpLL0"
           },
           {
             "id": "world-05-3",
-            "title": "GOT7's Mark Tuan announces plans to marry in handwritten letter to fans",
-            "url": "https://www.channelnewsasia.com/entertainment/got7-mark-tuan-marriage-announcement-handwritten-letter-6591831",
-            "date": "30 Nov, 14:35 AEDT",
-            "publishedAt": "2026-11-30T03:35:37.000Z",
-            "summary": "The 33-year-old singer also thanked fans for their support and assured them that he will continue his career as a solo artist and GOT7 member.",
-            "image": "https://dam.mediacorp.sg/image/upload/s--s3_n70UD--/c_crop,h_1125,w_2000,x_0,y_238/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/11/30/mark_tuan_got7_0.png?itok=j3IBx-vg"
+            "title": "Perplexity AI's Comet browser snoops on users who shut off tracking feature, lawsuit claims",
+            "url": "https://www.channelnewsasia.com/business/perplexity-ais-comet-browser-snoops-users-who-shut-tracking-feature-lawsuit-claims-6593431",
+            "date": "01 Dec, 02:28 AEDT",
+            "publishedAt": "2026-11-30T15:28:36.000Z",
+            "summary": "",
+            "image": "https://dam.mediacorp.sg/image/upload/s--XLEpQria--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-11-30T153213Z_3_LYNXMPEMAT1E5_RTROPTP_3_PERPLEXITY-AI-LAWSUIT-PRIVACY.JPG?itok=z7ysAsBJ"
           },
           {
             "id": "world-05-4",
-            "title": "Japan records first rise in births in 11 years",
-            "url": "https://www.channelnewsasia.com/east-asia/japan-records-birth-rise-first-11-years-6591821",
-            "date": "30 Nov, 14:26 AEDT",
-            "publishedAt": "2026-11-30T03:26:21.000Z",
-            "summary": "Tokyo led the increase, recording 41,745 births - a nearly five per cent increase from the same period last year.",
-            "image": "https://dam.mediacorp.sg/image/upload/s--xUEtzAjF--/fl_relative,g_south_east,l_one-cms:core:watermark:ap_data-1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/japan_low_births_57528.jpg?itok=ZUlujote"
+            "title": "UK's Burnham warns AI could outpace human control, calls for global action",
+            "url": "https://www.channelnewsasia.com/business/uks-burnham-warns-ai-could-outpace-human-control-calls-global-action-6592641",
+            "date": "01 Dec, 02:11 AEDT",
+            "publishedAt": "2026-11-30T15:11:05.000Z",
+            "summary": "",
+            "image": "https://dam.mediacorp.sg/image/upload/s--obdy2NRh--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-11-30T110118Z_1_LYNXMPEMAT0UU_RTROPTP_3_SOCCER-FIFA-BURNHAM.JPG?itok=dYFMJiRN"
           },
           {
             "id": "world-05-5",
-            "title": "3 injured in stabbing attack at South Korean middle school",
-            "url": "https://www.channelnewsasia.com/east-asia/stabbing-south-korea-middle-school-6591811",
-            "date": "30 Nov, 14:13 AEDT",
-            "publishedAt": "2026-11-30T03:13:00.000Z",
-            "summary": "The suspect did not appear to be a former student of the school, reports said.&nbsp;",
-            "image": "https://dam.mediacorp.sg/image/upload/s--7aQmV_Be--/c_crop,h_403,w_716,x_16,y_108/fl_relative,g_south_east,l_one-cms:core:watermark:ap_data-1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/south_korea_stabbing_27886.jpg?itok=qIaJroo3"
+            "title": "Anthropic plans announcement around the security of post-quantum encryption, sources say",
+            "url": "https://www.channelnewsasia.com/business/anthropic-plans-announcement-around-security-post-quantum-encryption-sources-say-6593406",
+            "date": "01 Dec, 02:01 AEDT",
+            "publishedAt": "2026-11-30T15:01:04.000Z",
+            "summary": "",
+            "image": "https://dam.mediacorp.sg/image/upload/s--lP5OyWdy--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-11-30T153009Z_1_LYNXMPEMAT1EM_RTROPTP_3_ANTHROPIC-STOCKS-OPTIONS.JPG?itok=b-nNIKvy"
           }
         ]
       },
@@ -552,48 +552,48 @@
         "stories": [
           {
             "id": "world-06-1",
-            "title": "Ebola death toll tops 6,000 in DR Congo’s worst outbreak on record",
-            "url": "https://www.france24.com/en/africa/20261130-ebola-death-toll-tops-6-000-dr-congo-worst-outbreak",
-            "date": "30 Nov, 14:51 AEDT",
-            "publishedAt": "2026-11-30T03:51:47.000Z",
-            "summary": "Ebola has killed 6,025 people in the Democratic Republic of Congo since its worst outbreak began just over six months ago, according to official figures…",
-            "image": "https://s.france24.com/media/display/99084ab2-ec4a-11f1-bc2c-81bc2b1dcd65/w:1024/p:16x9/2026-11-25T155306Z-406201475-RC28UOAQ45NY-RTRMADP-3-HEALTH-EBOLA-CONGO-MORGUE.jpg"
+            "title": "Spain's political survivor Sanchez runs out of road",
+            "url": "https://www.france24.com/en/video/20261130-spain-s-political-survivor-sanchez-runs-out-of-road",
+            "date": "01 Dec, 02:48 AEDT",
+            "publishedAt": "2026-11-30T15:48:14.000Z",
+            "summary": "A shrewd operator who built his career on uncertain wagers, Spain's Socialist leader Pedro Sanchez ran out of political lives after the electorate grew tired…",
+            "image": "https://s.france24.com/media/display/59494662-ecd4-11f1-91b3-1991d4929b54/w:1024/p:16x9/EN-20261130-160834-161041-CS.jpg"
           },
           {
             "id": "world-06-2",
-            "title": "Estonia to shut border with Russia over alleged sabotage plot",
-            "url": "https://www.france24.com/en/europe/20261130-estonia-border-russia-alleged-sabotage-plot",
-            "date": "30 Nov, 14:36 AEDT",
-            "publishedAt": "2026-11-30T03:36:43.000Z",
-            "summary": "Estonia allowed the last travellers to cross into Russia on Monday before closing its border for at least six months after a foiled arson attempt at a drone…",
-            "image": "https://s.france24.com/media/display/13c60f24-e114-11f1-9b5e-29048b396e03/w:1024/p:16x9/AP25285374646326.jpg"
+            "title": "Paris court upholds Sarkozy’s 5-year prison sentence in Libya funding case",
+            "url": "https://www.france24.com/en/video/20261130-paris-court-upholds-sarkozy-s-5-year-prison-sentence-in-libya-funding-case",
+            "date": "01 Dec, 02:46 AEDT",
+            "publishedAt": "2026-11-30T15:46:18.000Z",
+            "summary": "A French appeals court on Monday upheld former president Nicolas Sarkozy's conviction and five-year prison sentence for criminal conspiracy over seeking…",
+            "image": "https://s.france24.com/media/display/3332d2aa-ecd3-11f1-b7ca-7f8fe5b7a3f8/w:1024/p:16x9/EN-20261130-160108-160508-CS.jpg"
           },
           {
             "id": "world-06-3",
-            "title": "Paris court to rule on Nicolas Sarkozy’s appeal in Libyan campaign funding case",
-            "url": "https://www.france24.com/en/france/20261130-paris-court-nicolas-sarkozy-appeal-libyan-campaign-funding-case",
-            "date": "30 Nov, 13:38 AEDT",
-            "publishedAt": "2026-11-30T02:38:26.000Z",
-            "summary": "A Paris court will rule Monday on former French President Nicolas Sarkozy’s appeal in a case over alleged Libyan financing for his 2007 presidential election…",
-            "image": "https://s.france24.com/media/display/f0b54bc6-b8c8-11f1-a266-8f3418d01115/w:1024/p:16x9/2026-09-25T100355Z-492805718-RC2AQNAK1SQV-RTRMADP-3-POPE-FRANCE.jpg"
+            "title": "Last pedestrians cross as Estonia prepares to close border with Russia",
+            "url": "https://www.france24.com/en/video/20261130-last-pedestrians-cross-as-estonia-prepares-to-close-border-with-russia",
+            "date": "01 Dec, 02:44 AEDT",
+            "publishedAt": "2026-11-30T15:44:01.000Z",
+            "summary": "Estonia was on Monday allowing the last people to cross into Russia before it closes its border over an alleged Moscow-orchestrated sabotage attempt. The NATO…",
+            "image": "https://s.france24.com/media/display/9981774a-eccf-11f1-866c-f9cf020caef6/w:1024/p:16x9/EN-20261130-152753-153131-CS.jpg"
           },
           {
             "id": "world-06-4",
-            "title": "North Korean leader Kim Jong Un to visit China, says state media",
-            "url": "https://www.france24.com/en/asia-pacific/20261130-north-korea-leader-kim-jong-un-china",
-            "date": "30 Nov, 13:28 AEDT",
-            "publishedAt": "2026-11-30T02:28:04.000Z",
-            "summary": "North Korean leader Kim Jong Un will visit China at President Xi Jinping’s invitation, state media in both countries said on Monday, without giving a date. The…",
-            "image": "https://s.france24.com/media/display/c14eae5a-cfc9-11f1-9f80-4b25c96ec90e/w:1024/p:16x9/2026-10-24T062102Z-944458173-RC299OAVSF6R-RTRMADP-3-CHINA-NORTHKOREA.jpg"
+            "title": "To mark our 20th anniversary, rediscover these extraordinary stories",
+            "url": "https://www.france24.com/en/video/20261130-to-mark-our-20th-anniversary-rediscover-these-extraordinary-stories",
+            "date": "01 Dec, 02:42 AEDT",
+            "publishedAt": "2026-11-30T15:42:24.000Z",
+            "summary": "France 24 is celebrating its 20th anniversary! 20 years of award-winning reports. 20 years of investigating across the globe. 20 years of bearing witness to…",
+            "image": "https://s.france24.com/media/display/62e8b996-ecd4-11f1-b983-2196f73d5710/w:1024/p:16x9/capture-88a5378c.jpg"
           },
           {
             "id": "world-06-5",
-            "title": "Spain’s right hails ‘sweeping change’ as Sanchez’s eight-year rule ends",
-            "url": "https://www.france24.com/en/europe/20261130-spain-snap-election-right-wing-win-pedro-sanchez",
-            "date": "30 Nov, 13:13 AEDT",
-            "publishedAt": "2026-11-30T02:13:04.000Z",
-            "summary": "Spain’s conservative leader Alberto Nunez Feijoo hailed “sweeping change” on Sunday after his Popular Party and the far right won a clear parliamentary…",
-            "image": "https://s.france24.com/media/display/f65addf4-ec4c-11f1-8eb4-81bc2b1dcd65/w:1024/p:16x9/2026-11-29T223330Z-1288032229-RC2YXOA5PHUD-RTRMADP-3-SPAIN-ELECTION.jpg"
+            "title": "Israel says it will seek death penalty against Palestinian for first time",
+            "url": "https://www.france24.com/en/video/20261130-israel-says-it-will-seek-death-penalty-against-palestinian-for-first-time",
+            "date": "01 Dec, 02:39 AEDT",
+            "publishedAt": "2026-11-30T15:39:03.000Z",
+            "summary": "The Israeli military prosecution informed the family of an Israeli killed by a Palestinian in September that it was seeking the death penalty for the alleged…",
+            "image": "https://s.france24.com/media/display/b75c76d4-eccf-11f1-8a8f-2196f73d5710/w:1024/p:16x9/EN-20261130-153203-153337-CS.jpg"
           }
         ]
       }
@@ -607,48 +607,48 @@
         "stories": [
           {
             "id": "vn-02-1",
-            "title": "Bệnh viện Ung bướu TP.HCM sẽ vươn đến Bà Rịa và Bình Dương: Người bệnh ung thư không phải đi xa điều trị",
-            "url": "https://tuoitre.vn/benh-vien-ung-buou-tphcm-se-vuon-den-ba-ria-va-binh-duong-nguoi-benh-ung-thu-khong-phai-di-xa-dieu-tri-100261123141510419.htm",
-            "date": "30 Nov, 20:38 AEDT",
-            "publishedAt": "2026-11-30T09:38:00.000Z",
-            "summary": "\"Dù sinh sống ở đâu, người dân cũng cần có cơ hội tiếp cận dịch vụ chăm sóc ung thư chất lượng, an toàn và liên tục\", TS.BS Diệp Bảo Tuấn - Giám đốc Bệnh viện…",
-            "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/11/23/74aab0cd-c315-4c16-a878-b39b54cf6823-17954191560671109015977-0-107-944-1617-crop-1795419160274343793628.png"
+            "title": "Đắk Lắk bếp cơm tiếp sức mùa nước lũ và những chuyến xuồng nghĩa tình",
+            "url": "https://tuoitre.vn/dak-lak-bep-com-tiep-suc-mua-nuoc-lu-va-nhung-chuyen-xuong-nghia-tinh-100261130205231421.htm",
+            "date": "01 Dec, 08:28 AEDT",
+            "publishedAt": "2026-11-30T21:28:00.000Z",
+            "summary": "Trong lúc nước lũ dâng nhanh, những phụ nữ thôn Xuân Mỹ nhóm bếp nấu cơm tiếp sức lực lượng trực chốt. Còn các thành viên tổ xung kích lái xuồng đưa người dân…",
+            "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/11/30/1-3675-1796045892806698871787-160-0-960-1280-crop-17960460128531989889716.jpeg"
           },
           {
             "id": "vn-02-2",
-            "title": "Hà Nội phê duyệt điều chỉnh quy hoạch hồ Gươm, nghiên cứu xây công trình biểu tượng",
-            "url": "https://tuoitre.vn/ha-noi-phe-duyet-dieu-chinh-quy-hoach-ho-guom-nghien-cuu-xay-cong-trinh-bieu-tuong-100261130085943975.htm",
-            "date": "30 Nov, 20:30 AEDT",
-            "publishedAt": "2026-11-30T09:30:00.000Z",
-            "summary": "Hà Nội phê duyệt điều chỉnh quy hoạch khu vực hồ Gươm và vùng phụ cận rộng khoảng 66ha, định hướng mở rộng không gian công cộng, xây dựng công trình biểu…",
-            "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/11/30/hhevg-17960037003781192666218-107-0-1706-2560-crop-17960041274861668333849.jpg"
+            "title": "Nhiều thương vụ M&A bất động sản mắc kẹt vì định giá",
+            "url": "https://tuoitre.vn/nhieu-thuong-vu-ma-bat-dong-san-mac-ket-vi-dinh-gia-100261130204943835.htm",
+            "date": "01 Dec, 08:16 AEDT",
+            "publishedAt": "2026-11-30T21:16:00.000Z",
+            "summary": "Hàng loạt vụ mua bán, sáp nhập (M&A) bất động sản năm nay dù được ghi nhận có nhiều chuyển biến tích cực hơn năm ngoái, nhưng phần nhiều vẫn dừng lại ở khâu…",
+            "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/11/30/mua-ban-sap-nhap-17960462134301598122276-147-0-1747-2560-crop-17960486088491740341830.jpg"
           },
           {
             "id": "vn-02-3",
-            "title": "Phát hiện thi thể nam giới, nghi là nam sinh tắm biển Mỹ Khê mất tích",
-            "url": "https://tuoitre.vn/phat-hien-thi-the-nam-gioi-nghi-la-nam-sinh-tam-bien-my-khe-mat-tich-100261130090215301.htm",
-            "date": "30 Nov, 20:27 AEDT",
-            "publishedAt": "2026-11-30T09:27:00.000Z",
-            "summary": "Một thi thể nam giới được người dân phát hiện trôi dạt vào bờ biển xã Khánh Cường (Quảng Ngãi).",
-            "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/11/30/phat-hien-thi-the-nam-gioi-nghi-la-nam-sinh-tam-bien-my-khe-mat-tich-quang-ngai-1-179600395743659857692-162-137-460-613-crop-1796003968205449024988.jpg"
+            "title": "Đến ‘đêm thiêng Ngọa Vân’ đúng thời khắc Phật hoàng Trần Nhân Tông nhập niết bàn",
+            "url": "https://tuoitre.vn/den-dem-thieng-ngoa-van-dung-thoi-khac-phat-hoang-tran-nhan-tong-nhap-niet-ban-100261130203222449.htm",
+            "date": "01 Dec, 08:14 AEDT",
+            "publishedAt": "2026-11-30T21:14:00.000Z",
+            "summary": "Trong lễ tưởng niệm Phật hoàng Trần Nhân Tông nhập niết bàn tối 8-12, chương trình ‘Đêm thiêng Ngọa Vân’ sẽ được tổ chức tại am, chùa Ngọa Vân.",
+            "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/11/30/ngoa-van-1796045188019569598738-36-0-586-880-crop-1796048855391973420155.jpg"
           },
           {
             "id": "vn-02-4",
-            "title": "Cụ bà 87 tuổi không nỡ 'chạy lũ' vì lo cho 8 con chó ở nhà",
-            "url": "https://tuoitre.vn/cu-ba-87-tuoi-khong-no-chay-lu-vi-lo-cho-8-con-cho-o-nha-100261130084747585.htm",
-            "date": "30 Nov, 20:26 AEDT",
-            "publishedAt": "2026-11-30T09:26:00.000Z",
-            "summary": "Giữa đêm mưa lũ, khi lực lượng công an đến vận động sơ tán, cụ bà 87 tuổi vẫn chần chừ chưa muốn rời căn nhà ngập trong vùng trũng. Không phải vì tiếc tài sản…",
-            "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/11/30/cu-ba-khong-no-chay-lu-vi-lo-cho-8-con-cho-o-nha-3-17960028118911055590739-221-0-999-1245-crop-17960030215161386455774.jpg"
+            "title": "Hé lộ gương mặt người phụ nữ sống cách đây 13.600 năm ở Thái Lan",
+            "url": "https://tuoitre.vn/he-lo-guong-mat-nguoi-phu-nu-song-cach-day-13600-nam-o-thai-lan-100261130203440982.htm",
+            "date": "01 Dec, 08:00 AEDT",
+            "publishedAt": "2026-11-30T21:00:00.000Z",
+            "summary": "Gương mặt người phụ nữ sống cách đây 13.600 năm tại Thái Lan đã được phục dựng, nhưng liệu diện mạo ấy có phản ánh chính xác người phụ nữ cổ đại?",
+            "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/11/30/tham10-1536x864-1796045443855728838992-17960484981201301779437-0-27-864-1409-crop-1796048522126834314307.jpg"
           },
           {
             "id": "vn-02-5",
-            "title": "Phan Hải Bằng, người sáng lập nghệ thuật Trúc Chỉ, qua đời",
-            "url": "https://tuoitre.vn/phan-hai-bang-nguoi-sang-lap-nghe-thuat-truc-chi-qua-doi-100261130083838661.htm",
-            "date": "30 Nov, 20:21 AEDT",
-            "publishedAt": "2026-11-30T09:21:00.000Z",
-            "summary": "Họa sĩ Phan Hải Bằng, người sáng lập nghệ thuật Trúc Chỉ, dòng nghệ thuật giấy mang đậm bản sắc văn hóa Việt, vừa đột ngột qua đời tại nhà riêng, hưởng dương…",
-            "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/11/30/phan-hai-bang-edit-17960056330901387478970-588-148-1469-1558-crop-1796005755221619170819.jpeg"
+            "title": "Mất Himass - Tanvuu, Việt Nam vẫn có 3 đại diện dự giải PUBG triệu USD",
+            "url": "https://tuoitre.vn/mat-himass-tanvuu-viet-nam-van-co-3-dai-dien-du-giai-pubg-trieu-usd-100261130174254397.htm",
+            "date": "01 Dec, 07:34 AEDT",
+            "publishedAt": "2026-11-30T20:34:00.000Z",
+            "summary": "Bất chấp những biến động lớn trong hơn 2 tháng qua, PUBG Việt Nam vẫn có 3 đại diện tham dự Giải vô địch thế giới PUBG 2026 (PGC 2026), với tổng tiền thưởng…",
+            "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/11/30/himass-tanvuu-3-17944866581661721679261-0-25-411-683-crop-179603498847439593979.jpg"
           }
         ]
       },
@@ -660,48 +660,48 @@
         "stories": [
           {
             "id": "vn-03-1",
-            "title": "Ngành dệt may Việt Nam có thể hưởng lợi từ biểu tình ở Bangladesh?",
-            "url": "https://www.bbc.com/vietnamese/articles/cr3wg52z2pnyo?at_medium=RSS&at_campaign=rss",
-            "date": "30 Nov, 12:20 AEDT",
-            "publishedAt": "2026-11-30T01:20:01.000Z",
-            "summary": "Phần lớn trong số 254 triệu đô la đơn đặt hàng tại Bangladesh đã được chuyển hướng sang Ấn Độ, trong khi Việt Nam cũng hưởng lợi.",
-            "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9146/live/48ef3040-ebe1-11f1-a094-5fdc692f3e33.jpg"
+            "title": "Vietjet bị buộc trả FWA 250 triệu USD: Tại sao khoản nợ tăng cao và hậu quả nào phát sinh nếu không trả?",
+            "url": "https://www.bbc.com/vietnamese/articles/cmx2ry2l9664o?at_medium=RSS&at_campaign=rss",
+            "date": "01 Dec, 01:03 AEDT",
+            "publishedAt": "2026-11-30T14:03:10.000Z",
+            "summary": "Từ số tiền nợ thuê máy bay ban đầu là 8 triệu, Vietjet hiện có nghĩa vụ thanh toán 250 triệu. Vì sao con số này lại tăng lên gấp hơn 30 lần như vậy?",
+            "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0dd9/live/6e07ecc0-e973-11f1-99b6-a35a62fa4264.jpg"
           },
           {
             "id": "vn-03-2",
-            "title": "Ông Nguyễn Thành Nam đối mặt mức án 5-6 năm tù: vì sao và cho thấy gì?",
-            "url": "https://www.bbc.com/vietnamese/articles/cwjd71pjdj38o?at_medium=RSS&at_campaign=rss",
-            "date": "29 Nov, 17:45 AEDT",
-            "publishedAt": "2026-11-29T06:45:35.000Z",
-            "summary": "Ông Nguyễn Thành Nam và bốn người khác đang bị xét xử trong vụ án làm, tàng trữ, xuất bản cuốn Chuyện với Thanh.",
-            "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/946e/live/4871bf80-ebb8-11f1-99b6-a35a62fa4264.jpg"
+            "title": "Tử tù Hồ Duy Hải, Nguyễn Văn Chưởng thoát án tử hình",
+            "url": "https://www.bbc.com/vietnamese/articles/c65y14p1yzy4o?at_medium=RSS&at_campaign=rss",
+            "date": "30 Nov, 22:39 AEDT",
+            "publishedAt": "2026-11-30T11:39:15.000Z",
+            "summary": "Tử tù Hồ Duy Hải được chuyển hình phạt tử hình thành tù chung thân, sau khi Chánh án Tòa án Nhân dân Tối cao ký quyết định áp dụng thời hiệu thi hành án đối…",
+            "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f5e7/live/42593a70-ecac-11f1-aefe-a973a49fb758.jpg"
           },
           {
             "id": "vn-03-3",
-            "title": "Trung Quốc trỗi dậy ngoạn mục, những tiếng nói thách thức ngày càng bị 'lấn át'",
-            "url": "https://www.bbc.com/vietnamese/articles/cqkgm63dmr82o?at_medium=RSS&at_campaign=rss",
-            "date": "29 Nov, 21:23 AEDT",
-            "publishedAt": "2026-11-29T10:23:55.000Z",
-            "summary": "Tầm ảnh hưởng khổng lồ của Trung Quốc giờ đây còn được củng cố bởi sức mạnh mềm. Các nhà hoạt động và những người bất đồng chính kiến nói rằng tiếng nói của họ…",
-            "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c091/live/9ead0190-ea44-11f1-9fc4-ef897a334b75.jpg"
+            "title": "Tác giả Nguyễn Thành Nam bị tuyên phạt 6 năm tù vì cuốn sách Chuyện với Thanh",
+            "url": "https://www.bbc.com/vietnamese/articles/cmgj3dy62n95o?at_medium=RSS&at_campaign=rss",
+            "date": "30 Nov, 20:28 AEDT",
+            "publishedAt": "2026-11-30T09:28:48.000Z",
+            "summary": "Tác giả Nguyễn Thành Nam bị tuyên 6 năm tù giam, mức tối đa theo đề xuất trước đó của Viện Kiểm sát.",
+            "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/dae3/live/e4f1d5e0-eca1-11f1-99b6-a35a62fa4264.jpg"
           },
           {
             "id": "vn-03-4",
-            "title": "Việt Nam cân nhắc lùi thời hạn vận hành nhà máy điện hạt nhân sau năm 2035",
-            "url": "https://www.bbc.com/vietnamese/articles/cqze7wnd76z6o?at_medium=RSS&at_campaign=rss",
-            "date": "29 Nov, 12:15 AEDT",
-            "publishedAt": "2026-11-29T01:15:55.000Z",
-            "summary": "Những khả năng trì hoãn này làm lu mờ triển vọng phát triển điện hạt nhân của Việt Nam, vốn được thúc đẩy nhằm giảm phụ thuộc vào nhiên liệu hóa thạch nhập…",
-            "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0d78/live/a50f71e0-eb06-11f1-a094-5fdc692f3e33.png"
+            "title": "Trung Quốc tuyên bố không thể ngăn cản 'thống nhất' sau bầu cử Đài Loan",
+            "url": "https://www.bbc.com/vietnamese/articles/ck3wg9x63149o?at_medium=RSS&at_campaign=rss",
+            "date": "30 Nov, 18:22 AEDT",
+            "publishedAt": "2026-11-30T07:22:04.000Z",
+            "summary": "Trung Quốc hôm 29/11 tuyên bố tiến trình \"thống nhất\" với Đài Loan không thể bị ngăn cản, sau cuộc bầu cử địa phương tại hòn đảo này.",
+            "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/623d/live/92af2480-ec70-11f1-a094-5fdc692f3e33.jpg"
           },
           {
             "id": "vn-03-5",
-            "title": "Nợ thuế và bóng ma hoãn xuất cảnh: Vì sao Việt Nam 'cấm đoán tràn lan'?",
-            "url": "https://www.bbc.com/vietnamese/articles/cmregv1n0g7jo?at_medium=RSS&at_campaign=rss",
-            "date": "28 Nov, 19:59 AEDT",
-            "publishedAt": "2026-11-28T08:59:43.000Z",
-            "summary": "Hoãn xuất cảnh đang trở thành một bóng ma lơ lửng treo trên đầu nhiều người khi chính quyền Việt Nam áp dụng như một chế tài để cưỡng chế nộp thuế.",
-            "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e913/live/7f18d980-eaf8-11f1-99a1-253766e7ad8b.png"
+            "title": "'Họ cứ bắn giết': Phiên tòa xét xử cựu Tổng thống Philippines Duterte khơi lại ký ức về cuộc chiến chống ma túy đẫm máu",
+            "url": "https://www.bbc.com/vietnamese/articles/c9rkgj1e3le3o?at_medium=RSS&at_campaign=rss",
+            "date": "30 Nov, 15:19 AEDT",
+            "publishedAt": "2026-11-30T04:19:58.000Z",
+            "summary": "Phiên tòa tại ICC mở ra cơ hội để hàng ngàn nạn nhân trong chiến dịch chống ma túy của Rodrigo Duterte đòi hỏi trách nhiệm giải trình, điều mà họ chưa thể có…",
+            "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6e29/live/615389e0-ea3f-11f1-9fc4-ef897a334b75.jpg"
           }
         ]
       },
@@ -713,48 +713,48 @@
         "stories": [
           {
             "id": "vn-04-1",
-            "title": "Israel đồng ý để lực lượng quốc tế tiến vào Gaza",
-            "url": "https://dantri.com.vn/the-gioi/israel-dong-y-de-luc-luong-quoc-te-tien-vao-gaza-20261130102507093.htm",
-            "date": "30 Nov, 14:34 AEDT",
-            "publishedAt": "2026-11-30T03:34:07.000Z",
-            "summary": "(Dân trí) - Israel đã phê chuẩn một nhóm thuộc Lực lượng Ổn định Quốc tế (ISF) do Mỹ hậu thuẫn tiến vào Dải Gaza, với nhiệm vụ duy nhất là giải giáp nhóm vũ…",
-            "image": "https://cdnphoto.dantri.com.vn/6JrtX1kC-OEeSlwHxb_6Gkxz0Y4=/2026/11/30/gazaafp-edited-1696979718476-1796008632059.png"
+            "title": "Gần 2 tháng chạy đua cứu bé trai sốc nhiễm trùng, suy hô hấp nguy kịch",
+            "url": "https://dantri.com.vn/suc-khoe/gan-2-thang-chay-dua-cuu-be-trai-soc-nhiem-trung-suy-ho-hap-nguy-kich-20261130171814192.htm",
+            "date": "01 Dec, 02:21 AEDT",
+            "publishedAt": "2026-11-30T15:21:00.000Z",
+            "summary": "(Dân trí) - Bé trai 6 tuổi sốc nhiễm trùng, tổn thương phổi nghiêm trọng, nguy cơ tử vong. Bác sĩ Bệnh viện Nhi đồng Thành phố chạy đua gần 2 tháng giành lại…",
+            "image": "https://cdnphoto.dantri.com.vn/D1W_KHgi-y33jzENmCtt6cbjzSE=/2026/11/30/soc-nhiem-khuan-edited-1796033715476.jpg"
           },
           {
             "id": "vn-04-2",
-            "title": "Giải mã \"cỗ máy\" huy động, chiếm đoạt 8.460 tỷ đồng của Shark Thủy",
-            "url": "https://dantri.com.vn/phap-luat/giai-ma-co-may-huy-dong-chiem-doat-8460-ty-dong-cua-shark-thuy-20261130100333837.htm",
-            "date": "30 Nov, 14:32 AEDT",
-            "publishedAt": "2026-11-30T03:32:36.000Z",
-            "summary": "(Dân trí) - Bằng các chiêu trò như nâng khống vốn điều lệ, tạo doanh thu ảo, cam kết mua lại cổ phần với giá cao, Shark Thủy cùng đồng phạm bị cáo buộc chiếm…",
-            "image": "https://cdnphoto.dantri.com.vn/ONoBKl2rdDz00dObo5jtk0cNEaw=/2026/11/30/khoi-to-them-19-nguoi-trong-vu-an-lien-quan-shark-thuy-1758105948149-1793961179136-1796007391521.jpg"
+            "title": "Vì sao thủy đậu ở người lớn dễ diễn biến nặng?",
+            "url": "https://dantri.com.vn/suc-khoe/vi-sao-thuy-dau-o-nguoi-lon-de-dien-bien-nang-20261130200729729.htm",
+            "date": "01 Dec, 02:20 AEDT",
+            "publishedAt": "2026-11-30T15:20:34.000Z",
+            "summary": "(Dân trí) - Người đàn ông 44 tuổi bị viêm phổi, rối loạn đông máu khi mắc thủy đậu. Bác sĩ cảnh báo, virus không chỉ gây tổn thương da mà có thể ảnh hưởng đến…",
+            "image": "https://cdnphoto.dantri.com.vn/S9xMngVjO8ao5WwuPoCTVx_2o4o=/2026/11/30/thuy-dau-edited-cropped-1796043571106.jpg"
           },
           {
             "id": "vn-04-3",
-            "title": "Phiên bản \"Starlink Nga\" có thể thay đổi cục diện chiến sự tại Ukraine?",
-            "url": "https://dantri.com.vn/the-gioi/phien-ban-starlink-nga-co-the-thay-doi-cuc-dien-chien-su-tai-ukraine-20261130102201830.htm",
-            "date": "30 Nov, 14:29 AEDT",
-            "publishedAt": "2026-11-30T03:29:55.000Z",
-            "summary": "(Dân trí) - Hệ thống liên lạc vệ tinh Rassvet đang giúp quân đội Nga có giải pháp thay thế Starlink trên chiến trường Ukraine. Tuy nhiên, khoảng cách về chất…",
-            "image": "https://cdnphoto.dantri.com.vn/eOYQGiP5ye7yaHAeze0sj9Ys6rE=/2026/11/30/starlink-nga-co-the-thay-doi-cuc-dien-tai-ukraine-cropped-1796008419643.jpg"
+            "title": "Hàng trăm sản phẩm công nghệ sắp được trình diễn quanh hồ Gươm",
+            "url": "https://dantri.com.vn/khoa-hoc/hang-tram-san-pham-cong-nghe-sap-duoc-trinh-dien-quanh-ho-guom-20261130181855405.htm",
+            "date": "01 Dec, 02:07 AEDT",
+            "publishedAt": "2026-11-30T15:07:57.000Z",
+            "summary": "(Dân trí) - TECHFEST Việt Nam 2026 dự kiến thu hút 50.000 đến 60.000 lượt người tham dự, với hơn 400 gian hàng tại 7 khu vực quanh hồ Gươm.",
+            "image": "https://cdnphoto.dantri.com.vn/aahqh3X81PZKJFOJThLNSBoeKjc=/2026/11/30/dan-uav-van-chuyen-lien-vien-dau-tien-cat-canh-tren-bau-troi-thu-do-20251225104510610-1796037255447.jpg"
           },
           {
             "id": "vn-04-4",
-            "title": "Thanh niên là lực lượng tiên phong đưa văn hoá hiện diện trong cuộc sống",
-            "url": "https://dantri.com.vn/doi-song/thanh-nien-la-luc-luong-tien-phong-dua-van-hoa-hien-dien-trong-cuoc-song-20261129213749906.htm",
-            "date": "30 Nov, 14:27 AEDT",
-            "publishedAt": "2026-11-30T03:27:12.000Z",
-            "summary": "(Dân trí) - Hưởng ứng Ngày Văn hóa Việt Nam, Đoàn TNCS Hồ Chí Minh Chính phủ tổ chức chiến dịch “Đất nước gấm hoa”, gìn giữ, tiếp nối và lan tỏa những giá trị…",
-            "image": "https://cdnphoto.dantri.com.vn/pzqQmh5Ae5BM0Fmguwejz5-R-pM=/2026/11/29/thanh-nien-la-luc-luong-tien-phong-dua-van-hoa-hien-dien-trong-cuoc-song-5-1795962424126.jpg"
+            "title": "Công an thông tin vụ chất lỏng tràn từ xe container khiến kênh nước đổi màu",
+            "url": "https://dantri.com.vn/thoi-su/cong-an-thong-tin-vu-chat-long-tran-tu-xe-container-khien-kenh-nuoc-doi-mau-20261130215204460.htm",
+            "date": "01 Dec, 02:07 AEDT",
+            "publishedAt": "2026-11-30T15:07:17.000Z",
+            "summary": "(Dân trí) - Chất lỏng màu trắng từ xe container tràn xuống đường, sau đó chảy vào kênh ở xã Kiến Xương thuộc tỉnh Hưng Yên, khiến nước đổi màu. Cơ quan chức…",
+            "image": "https://cdnphoto.dantri.com.vn/2S_9xolVOkTLrIEztz1YHTx_2Wg=/2026/11/30/csgt-hung-yen-boc-mu-cao-su-tren-duong-1796050205119.jpg"
           },
           {
             "id": "vn-04-5",
-            "title": "Tặng bằng khen 3 cô giáo hàng ngày đưa đón bé gái mồ côi mẹ đến trường",
-            "url": "https://dantri.com.vn/giao-duc/tang-bang-khen-3-co-giao-hang-ngay-dua-don-be-gai-mo-coi-me-den-truong-20261130101246684.htm",
-            "date": "30 Nov, 14:25 AEDT",
-            "publishedAt": "2026-11-30T03:25:43.000Z",
-            "summary": "(Dân trí) - Chủ tịch UBND tỉnh Thanh Hóa quyết định tặng bằng khen cho 3 giáo viên Trường Mầm non Hóa Quỳ vì tự nguyện đưa đón một học sinh có hoàn cảnh đặc…",
-            "image": "https://cdnphoto.dantri.com.vn/pZhlYD0_1MQtuEhUuPqPwOIrUE0=/2026/11/30/bang-khen-edited-1796008128007.jpg"
+            "title": "Hyundai phát triển SUV điện cỡ nhỏ, cạnh tranh với Geely EX2 và MG4",
+            "url": "https://dantri.com.vn/o-to-xe-may/hyundai-phat-trien-suv-dien-co-nho-canh-tranh-voi-geely-ex2-va-mg4-20261130141946631.htm",
+            "date": "01 Dec, 02:05 AEDT",
+            "publishedAt": "2026-11-30T15:05:17.000Z",
+            "summary": "(Dân trí) - Tại Triển lãm Ô tô Quảng Châu 2026, Hyundai đã trưng bày mẫu xe ý tưởng (concept) Mercury. Đây được coi là bản xem trước của dòng SUV điện cỡ nhỏ…",
+            "image": "https://cdnphoto.dantri.com.vn/H2ZgfijV_2hdpZb5wZfVJKfoUFo=/2026/11/30/img20261127140105-800x452-cropped-1796022759792.jpg"
           }
         ]
       },
@@ -766,48 +766,48 @@
         "stories": [
           {
             "id": "vn-05-1",
-            "title": "Xác minh 3 thửa đất của Công ty Sài Gòn - Suối Nhum trong vụ Vạn Thịnh Phát",
-            "url": "https://thanhnien.vn/xac-minh-3-thua-dat-cua-cong-ty-sai-gon-suoi-nhum-trong-vu-van-thinh-phat-185261130092740763.htm",
-            "date": "30 Nov, 14:53 AEDT",
-            "publishedAt": "2026-11-30T03:53:00.000Z",
-            "summary": "Cơ quan Thi hành án dân sự tỉnh Lâm Đồng mời nhiều đơn vị liên quan, phối hợp xác minh hiện trạng 3 thửa đất của Công ty CP Du lịch Sài Gòn - Suối Nhum, trong…",
-            "image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/11/30/tnw-img3570-17955146217991542236898-107-0-1707-2560-crop-17960053455201299850017.jpg"
+            "title": "Chị em song sinh Việt kiều Mỹ Thảo My - Thảo Vy cực hay, bóng rổ nữ TP.HCM thắng áp đảo",
+            "url": "https://thanhnien.vn/chi-em-song-sinh-viet-kieu-my-thao-my-thao-vy-cuc-hay-bong-ro-nu-tphcm-thang-ap-dao-185261130223732939.htm",
+            "date": "01 Dec, 02:43 AEDT",
+            "publishedAt": "2026-11-30T15:43:00.000Z",
+            "summary": "Đội bóng rổ nữ TPHCM dễ dàng giành HCV nội dung 5x5 tại Đại hội Thể thao toàn quốc 2026 nhờ tài năng của chị em song sinh Thảo My - Thảo Vy.",
+            "image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/11/30/tnw-179604464554949514889221558536664951488922155853666d682a40af438b2712acd0abf6ad3aec2-17960526476901580277963-5-0-1605-2560-crop-17960528939702073992698.jpg"
           },
           {
             "id": "vn-05-2",
-            "title": "Lý do Messi vẫn có thể giành danh hiệu cầu thủ xuất sắc nhất MLS 2026",
-            "url": "https://thanhnien.vn/ly-do-messi-van-co-the-gianh-danh-hieu-cau-thu-xuat-sac-nhat-mls-2026-185261130104659262.htm",
-            "date": "30 Nov, 14:52 AEDT",
-            "publishedAt": "2026-11-30T03:52:00.000Z",
-            "summary": "Messi không thể bảo vệ ngôi vô địch MLS Cup cùng Inter Miami, nhưng màn trình diễn chói sáng trong mùa giải của danh thủ này vẫn giúp anh sẽ đoạt danh hiệu cầu…",
-            "image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/11/30/messi-1794618956405260850981-46-0-965-1471-crop-1796010355166695374442.jpg"
+            "title": "Nhiều cựu cầu thủ V-League tranh tài giải bóng đá Thanh Hóa miền Nam lần thứ 13",
+            "url": "https://thanhnien.vn/nhieu-cuu-cau-thu-v-league-tranh-tai-giai-bong-da-thanh-hoa-mien-nam-lan-thu-13-185261130193553488.htm",
+            "date": "01 Dec, 02:10 AEDT",
+            "publishedAt": "2026-11-30T15:10:00.000Z",
+            "summary": "Giải bóng đá vô địch Thanh Hóa miền Nam lần thứ 13 - Cúp Hoàng Nông 2026 diễn ra từ ngày 6 đến 27.12 tại TP.HCM với sự tham dự của 12 đội.",
+            "image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/11/30/thf-12-2025-7-17960504692301276024322-44-0-1324-2048-crop-17960509021901009956618.jpg"
           },
           {
             "id": "vn-05-3",
-            "title": "Dành toàn bộ 2,18 tỉ đồng phúng viếng trưởng lão hòa thượng Thích Đức Nghiệp làm từ thiện",
-            "url": "https://thanhnien.vn/danh-toan-bo-218-ti-dong-phung-vieng-truong-lao-hoa-thuong-thich-duc-nghiep-lam-tu-thien-185261130093212175.htm",
-            "date": "30 Nov, 14:52 AEDT",
-            "publishedAt": "2026-11-30T03:52:00.000Z",
-            "summary": "Thực hiện di nguyện của trưởng lão hòa thượng Thích Đức Nghiệp, tông môn tổ đình Vĩnh Nghiêm dành toàn bộ 2,18 tỉ đồng phúng viếng giúp bà con khó khăn đón…",
-            "image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/11/30/tnw-truong-lao-hoa-thuong-thich-duc-nghiep-1796005601734615712968-362-0-1672-2097-crop-17960056881361663329277.jpg"
+            "title": "Kết quả vòng knock-out U.17 World Cup mới nhất: Croatia loại Uruguay, Brazil và Ý cùng thắng đậm",
+            "url": "https://thanhnien.vn/ket-qua-vong-knock-out-u17-world-cup-moi-nhat-croatia-loai-uruguay-brazil-va-y-cung-thang-dam-185261130215744557.htm",
+            "date": "01 Dec, 01:59 AEDT",
+            "publishedAt": "2026-11-30T14:59:00.000Z",
+            "summary": "Tối 30.11, U.17 Brazil và U.17 Ý đều có những trận thắng đậm trước các đối thủ U.17 Mozambique, U.17 Tajikistan ở vòng 32 đội U.17 World Cup. Trong khi đó,…",
+            "image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/11/30/5b5a6853-e262-408f-b069-0b5e47e8569epng-17960498603751957565466-102-203-839-1383-crop-1796050402266172074944.jpg"
           },
           {
             "id": "vn-05-4",
-            "title": "Dự đoán tỷ số Kashiwa Reysol 1-2 CLB CAHN: Quang Hải ghi bàn, tạo 'sốc' trên đất Nhật",
-            "url": "https://thanhnien.vn/du-doan-ty-so-kashiwa-reysol-1-2-clb-cahn-quang-hai-ghi-ban-soc-tren-dat-nhat-185261130102229969.htm",
-            "date": "30 Nov, 14:50 AEDT",
-            "publishedAt": "2026-11-30T03:50:00.000Z",
-            "summary": "Đang đà hưng phấn sau chiến thắng 3-1 trước cựu vương J-League Vissel Kobe, CLB CAHN có thể tạo nên kỳ tích trước Kashiwa Reysol ở lượt trận thứ sáu vòng bảng…",
-            "image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/11/30/cahn-vissel-kobe-2-17955249070612003792383-153-0-1610-2331-crop-17960102798854547613.jpg"
+            "title": "Lần đầu tiên tại Việt Nam: Siêu phẩm nghệ thuật thế giới sắp đến Phú Quốc",
+            "url": "https://thanhnien.vn/lan-dau-tien-tai-viet-nam-sieu-pham-nghe-thuat-the-gioi-sap-den-phu-quoc-18526113021403353.htm",
+            "date": "01 Dec, 01:44 AEDT",
+            "publishedAt": "2026-11-30T14:44:00.000Z",
+            "summary": "Lần đầu tiên tại Việt Nam, Cirque du Soleil - tập đoàn giải trí nổi tiếng thế giới với các show diễn xiếc nghệ thuật đỉnh cao sẽ hợp tác cùng Sun Group đồng…",
+            "image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/11/30/sun-group-11-17960493849991148320340-0-0-1580-2528-crop-17960495986011099202680.jpg"
           },
           {
             "id": "vn-05-5",
-            "title": "Giải Bình Trưng Pickleball Championship 2026: Lan tỏa tinh thần sẻ chia",
-            "url": "https://thanhnien.vn/giai-binh-trung-pickleball-championship-2026-lan-toa-tinh-than-se-chia-185261130104010618.htm",
-            "date": "30 Nov, 14:48 AEDT",
-            "publishedAt": "2026-11-30T03:48:00.000Z",
-            "summary": "Giải Bình Trưng Pickleball Championship 2026 vừa khép lại tại cụm sân NSC, The Global City (phường Bình Trưng, TP.HCM) lan tỏa tinh thần thể thao cùng những…",
-            "image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/11/30/1795832858153345533673006501277434553367300650127746c7c82ed10ed6e4ad4bab412b8b59444-1796009720258148969824-0-59-719-1209-crop-1796009914696824615962.jpg"
+            "title": "Hà Nội lên phương án tái định cư sau vụ nổ khí gas",
+            "url": "https://thanhnien.vn/ha-noi-len-phuong-an-tai-dinh-cu-sau-vu-no-khi-gas-185261130205718086.htm",
+            "date": "01 Dec, 01:27 AEDT",
+            "publishedAt": "2026-11-30T14:27:00.000Z",
+            "summary": "Chủ tịch UBND TP.Hà Nội Vũ Đại Thắng yêu cầu khẩn trương xây dựng quỹ nhà, phương án tái định cư cho các hộ dân phải di dời sau vụ nổ khí gas tại khu tập thể…",
+            "image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/11/30/anh-man-hinh-2026-11-30-luc-205320-1796046834350271699031-32-0-736-1127-crop-1796046882222958716419.png"
           }
         ]
       },
@@ -819,48 +819,48 @@
         "stories": [
           {
             "id": "vn-06-1",
-            "title": "Hà Nội: Hai anh em tiểu học giành 27 huy chương khiêu vũ thể thao trong một năm",
-            "url": "https://kenh14.vn/ha-noi-hai-anh-em-tieu-hoc-gianh-27-huy-chuong-khieu-vu-the-thao-trong-mot-nam-215261130105658726.chn",
-            "date": "30 Nov, 15:00 AEDT",
-            "publishedAt": "2026-11-30T04:00:00.000Z",
-            "summary": "Với 27 huy chương tại 4 giải khiêu vũ thể thao trong năm 2026, hai anh em Lê Quang Huy và Lê Minh Châu, học sinh Trường Tiểu học I-sắc Niu-tơn (Hà Nội), đã ghi…",
-            "image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/11/30/em-be-179601086748750467465-20-0-820-1280-crop-179601099244720113788.jpg"
+            "title": "Đang đi giữa rừng, nhóm phượt phát hiện vật thể lạ sát mép vực, đông người tới khiến chính quyền vào cuộc",
+            "url": "https://kenh14.vn/dang-di-giua-rung-nhom-phuot-phat-hien-vat-the-la-sat-mep-vuc-dong-nguoi-toi-khien-chinh-quyen-vao-cuoc-215261130225231705.chn",
+            "date": "01 Dec, 02:52 AEDT",
+            "publishedAt": "2026-11-30T15:52:00.000Z",
+            "summary": "Một vật thể lạ giữa rừng từng khiến nhiều người tò mò tìm tới, nhưng càng đến gần, câu chuyện phía sau càng cho thấy nơi này không đơn giản như những bức ảnh…",
+            "image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/11/30/avatar1796053885508-17960538858621107090342.jpg"
           },
           {
             "id": "vn-06-2",
-            "title": "Mẫu iPhone giữ giá đến kỳ lạ tại Việt Nam",
-            "url": "https://kenh14.vn/mau-iphone-giu-gia-den-ky-la-tai-viet-nam-215261130103837054.chn",
-            "date": "30 Nov, 15:00 AEDT",
-            "publishedAt": "2026-11-30T04:00:00.000Z",
-            "summary": "3 năm sau khi ra mắt, giá bán của mẫu iPhone này hiện chỉ thấp hơn khoảng 1 triệu so với thời điểm chính thức lên kệ.",
-            "image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/11/30/avatar1796009739282-1796009740511111882025.jpg"
+            "title": "Bình thường chẳng có dấu hiệu gì, người đàn ông 47 tuổi bất ngờ đột tử : Chuyên gia chỉ rõ 3 thói quen \"bức tử\" trái tim trong mùa lạnh",
+            "url": "https://kenh14.vn/binh-thuong-chang-co-dau-hieu-gi-nguoi-dan-ong-47-tuoi-bat-ngo-dot-tu-chuyen-gia-chi-ro-3-thoi-quen-buc-tu-trai-tim-trong-mua-lanh-215261130213442342.chn",
+            "date": "01 Dec, 02:45 AEDT",
+            "publishedAt": "2026-11-30T15:45:00.000Z",
+            "summary": "Mắc phải 3 sai lầm phổ biến dưới đây vào mùa đông có thể đẩy hệ tim mạch vào tình trạng quá tải, thậm chí dẫn đến đột tử.",
+            "image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/11/30/avatar1796049258019-1796049259766261763100.jpg"
           },
           {
             "id": "vn-06-3",
-            "title": "Cuộc sống hôn nhân của nữ tỷ phú Madam Pang và người chồng đại tá",
-            "url": "https://kenh14.vn/cuoc-song-hon-nhan-cua-nu-ty-phu-madam-pang-va-nguoi-chong-dai-ta-215261130102255269.chn",
-            "date": "30 Nov, 15:00 AEDT",
-            "publishedAt": "2026-11-30T04:00:00.000Z",
-            "summary": "Chuyện hôn nhân bình lặng của chủ tịch LĐBĐ Thái Lan Madam Pang.",
-            "image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/11/30/1-50-1796008909194507529770-0-0-806-1290-crop-17960089186411935842112.png"
+            "title": "Nửa showbiz đổ bộ thảm đỏ Con Mắt Thứ Ba: Xoài Non - Gile phát đường ngọt lịm, DJ Mie đẹp như tiên",
+            "url": "https://kenh14.vn/nua-showbiz-do-bo-tham-do-con-mat-thu-ba-xoai-non-gile-phat-duong-ngot-lim-dj-mie-dep-nhu-tien-215261130224006711.chn",
+            "date": "01 Dec, 02:39 AEDT",
+            "publishedAt": "2026-11-30T15:39:00.000Z",
+            "summary": "Thảm đỏ Con Mắt Thứ Ba đang thu hút sự chú ý của đông đảo truyền thông và khán giả.",
+            "image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/11/30/avatar1796052792739-17960528001831170057907.gif"
           },
           {
             "id": "vn-06-4",
-            "title": "Rộ tin Trung Quốc remake Nữ Hoàng Nước Mắt: Réo tên cặp sao hot 2026, có bằng Kim Ji Won - Kim Soo Hyun?",
-            "url": "https://kenh14.vn/ro-tin-trung-quoc-remake-nu-hoang-nuoc-mat-reo-ten-cap-sao-hot-2026-co-bang-kim-ji-won-kim-soo-hyun-215261130100036582.chn",
-            "date": "30 Nov, 15:00 AEDT",
-            "publishedAt": "2026-11-30T04:00:00.000Z",
-            "summary": "Thông tin Nữ Hoàng Nước Mắt có thể sẽ sản xuất bản Trung Quốc đang thu hút sự chú ý.",
-            "image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/11/30/avatar1796007341706-1796007343406617969686-21-0-540-830-crop-1796007419114729278416.gif"
+            "title": "Ở tuổi 37 mới học lái máy bay, nữ phi công Trung Quốc được công nhận là người phụ nữ châu Á đầu tiên bay một mình vòng quanh thế giới",
+            "url": "https://kenh14.vn/o-tuoi-37-moi-hoc-lai-may-bay-nu-phi-cong-trung-quoc-duoc-cong-nhan-la-nguoi-phu-nu-chau-a-dau-tien-bay-mot-minh-vong-quanh-the-gioi-215261130215752981.chn",
+            "date": "01 Dec, 02:39 AEDT",
+            "publishedAt": "2026-11-30T15:39:00.000Z",
+            "summary": "Nữ phi công Wang Zheng được thăng chức cơ trưởng tại American Airlines, 10 năm sau khi gây tiếng vang với chuyến bay một mình vòng quanh thế giới. Đây là bước…",
+            "image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/11/30/avatar1796050557106-1796050557704230143892.png"
           },
           {
             "id": "vn-06-5",
-            "title": "Trẻ 2 tuổi nguy kịch sau cú ngã tại nhà",
-            "url": "https://kenh14.vn/tre-2-tuoi-nguy-kich-sau-cu-nga-tai-nha-2152611301053554.chn",
-            "date": "30 Nov, 14:53 AEDT",
-            "publishedAt": "2026-11-30T03:53:00.000Z",
-            "summary": "Sau cú ngã tại nhà, trẻ 2 tuổi ban đầu vẫn vui chơi bình thường nhưng sau đó xuất hiện các dấu hiệu quấy khóc, đau đầu, nôn nhiều và rơi vào tình trạng nguy…",
-            "image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/11/30/avatar1796010756015-1796010757381984028694.png"
+            "title": "Tất cả người dân từng giao dịch chuyển khoản với nội dung sau, đề nghị liên hệ công an để phối hợp giải quyết",
+            "url": "https://kenh14.vn/tat-ca-nguoi-dan-tung-giao-dich-chuyen-khoan-voi-noi-dung-sau-de-nghi-lien-he-cong-an-de-phoi-hop-giai-quyet-215261130220841227.chn",
+            "date": "01 Dec, 02:22 AEDT",
+            "publishedAt": "2026-11-30T15:22:00.000Z",
+            "summary": "Những ai từng cho đối tượng Lê Văn Như Ý vay tiền, giao dịch tiền hoặc tài sản dưới hình thức đáo hạn ngân hàng hoặc có liên quan đến các khế ước nhận nợ, hợp…",
+            "image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/11/30/avatar1796051216360-1796051217322366767378.jpg"
           }
         ]
       }
@@ -874,6 +874,15 @@
         "stories": [
           {
             "id": "sport-01-1",
+            "title": "Nathan Lyon to play on following Test axing",
+            "url": "https://www.abc.net.au/news/2026-11-30/nathan-lyon-australia-test-cricket-new-zealand/107444224",
+            "date": "30 Nov, 18:28 AEDT",
+            "publishedAt": "2026-11-30T07:28:52.000Z",
+            "summary": "After missing his first Test squad in 15 years, Nathan Lyon is keen to play for New South Wales in the Sheffield Shield in an effort to save his international…",
+            "image": "https://live-production.wcms.abc-cdn.net.au/fad7f2ab180e900b447c9f29ff15c6ea?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=71&width=862&height=485"
+          },
+          {
+            "id": "sport-01-2",
             "title": "Papua New Guinea Chiefs land yet another NRL star",
             "url": "https://www.abc.net.au/news/2026-11-30/xavier-willison-signs-with-png-chiefs/107442916",
             "date": "30 Nov, 14:30 AEDT",
@@ -882,7 +891,7 @@
             "image": "https://live-production.wcms.abc-cdn.net.au/eb0a65c51c34d88a87b4db4fc8511f7a?impolicy=wcms_crop_resize&cropH=1066&cropW=1895&xPos=260&yPos=393&width=862&height=485"
           },
           {
-            "id": "sport-01-2",
+            "id": "sport-01-3",
             "title": "US boxing star Charlo labels long-awaited Tszyu fight 'washed and dead'",
             "url": "https://www.abc.net.au/news/2026-11-30/boxing-jermell-charlo-tim-tszyu-fight-chance-washed-dead/107442076",
             "date": "30 Nov, 11:41 AEDT",
@@ -891,7 +900,7 @@
             "image": "https://live-production.wcms.abc-cdn.net.au/be4c60b73382f6a5f36c93d7edc738a4?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=73&width=862&height=485"
           },
           {
-            "id": "sport-01-3",
+            "id": "sport-01-4",
             "title": "Aussie world champs claim bronze after shock loss to Japan at Dubai 7s",
             "url": "https://www.abc.net.au/news/2026-11-30/rugby-sevens-dubai-world-series-australia-third-japan/107441634",
             "date": "30 Nov, 09:37 AEDT",
@@ -900,22 +909,13 @@
             "image": "https://live-production.wcms.abc-cdn.net.au/a8d79f7f325ec8a27b7a1cddc8bd770d?impolicy=wcms_crop_resize&cropH=2302&cropW=4092&xPos=0&yPos=135&width=862&height=485"
           },
           {
-            "id": "sport-01-4",
+            "id": "sport-01-5",
             "title": "Manchester City to lodge VAR complaint after 'blatant' missed penalty",
             "url": "https://www.abc.net.au/news/2026-11-30/football-man-city-vs-arsenal-var-drama-premier-league/107441278",
             "date": "30 Nov, 07:53 AEDT",
             "publishedAt": "2026-11-29T20:53:49.000Z",
             "summary": "Manchester City is denied a game-winning penalty in the dying seconds after VAR rules against an apparent handball from Arsenal.",
             "image": "https://live-production.wcms.abc-cdn.net.au/29dd1e78561e4ef29dc1802656be699d?impolicy=wcms_crop_resize&cropH=1688&cropW=3000&xPos=0&yPos=10&width=862&height=485"
-          },
-          {
-            "id": "sport-01-5",
-            "title": "'Jinxed' Russell suffers more bad luck as Antonelli offers to let him win",
-            "url": "https://www.abc.net.au/news/2026-11-30/george-russell-loses-to-kimi-antonelli-in-qatar/107441060",
-            "date": "30 Nov, 07:21 AEDT",
-            "publishedAt": "2026-11-29T20:21:33.000Z",
-            "summary": "George Russell's disappointing 2026 F1 season is encapsulated by the Qatar Grand Prix, where bad luck left him watching his teammate win another race.",
-            "image": "https://live-production.wcms.abc-cdn.net.au/e7389969efd4fca812fa3f552f9cc936?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=260&width=862&height=485"
           }
         ]
       },
@@ -927,48 +927,48 @@
         "stories": [
           {
             "id": "sport-02-1",
-            "title": "Italy thwart Alcaraz and Spain to win Davis Cup",
-            "url": "https://www.skysports.com/tennis/news/12040/13618156/davis-cup-tennis-carlos-alcaraz-and-spain-defeated-by-lorenzo-musetti-and-italy-in-front-of-joyous-bologna-supporters",
-            "date": "30 Nov, 07:06 AEDT",
-            "publishedAt": "2026-11-29T20:06:00.000Z",
-            "summary": "Italy won the Davis Cup for the fourth year in a row as they battled to victory over Carlos Alcaraz and Spain in front of a jubilant crowd in Bologna.",
-            "image": "https://e1.365dm.com/26/11/1920x1080/skysports-italy-davis-cup_7420188.jpg?20261129220556"
+            "title": "Man Utd to boost transfer funds in January to avoid relegation fight",
+            "url": "https://www.skysports.com/football/news/12040/13618357/man-utd-transfer-news-united-to-release-funds-in-january-to-help-avoid-relegation-battle-after-disastrous-start-to-season",
+            "date": "30 Nov, 23:24 AEDT",
+            "publishedAt": "2026-11-30T12:24:00.000Z",
+            "summary": "Manchester United are ready to intensify their January transfer plans and make more money available to strengthen the squad - in a determined effort to stave…",
+            "image": "https://e0.365dm.com/26/11/1920x1080/skysports-mauricio-pochettino_7420496.jpg?20261130123440"
           },
           {
             "id": "sport-02-2",
-            "title": "Players Championship Finals: Schindler becomes first German to win major",
-            "url": "https://www.skysports.com/darts/news/12040/13618161/players-championship-finals-martin-schindler-beats-kevin-doets-11-8-to-become-first-german-to-win-a-major-pdc-title",
-            "date": "29 Nov, 09:45 AEDT",
-            "publishedAt": "2026-11-28T22:45:00.000Z",
-            "summary": "Martin Schindler became the first German player to win a major PDC darts title as he beat Kevin Doets 11-8 to win the Players Championship Finals in Minehead.",
-            "image": "https://e0.365dm.com/26/11/1920x1080/skysports-martin-schindler_7420229.jpg?20261129233503"
+            "title": "Gary Neville: How Man Utd can improve and what they need in January",
+            "url": "https://www.skysports.com/football/news/12040/13618305/gary-neville-how-man-utd-can-improve-under-mauricio-pochettino-struggling-defence-and-january-transfer-window",
+            "date": "30 Nov, 22:20 AEDT",
+            "publishedAt": "2026-11-30T11:20:00.000Z",
+            "summary": "Gary Neville has shared his insights on how Manchester United can improve under Mauricio Pochettino and has urged the club to sign defenders in January.",
+            "image": "https://e0.365dm.com/26/11/1920x1080/skysports-football-manchester-united_7420107.jpg?20261129201912"
           },
           {
             "id": "sport-02-3",
-            "title": "'Why risk it?' - Hamilton defends Ferrari call to hold position",
-            "url": "https://www.skysports.com/f1/news/12040/13617919/lewis-hamilton-says-ferrari-made-right-call-on-holding-position-with-charles-leclerc-late-on-in-qatar-grand-prix",
-            "date": "30 Nov, 08:00 AEDT",
-            "publishedAt": "2026-11-29T21:00:00.000Z",
-            "summary": "Lewis Hamilton says Ferrari made \"the smartest decision\" to freeze the position of their cars for the final laps of the Qatar Grand Prix given recent incidents…",
-            "image": "https://e0.365dm.com/26/11/1920x1080/skysports-lewis-hamilton-charles-leclerc_7420132.jpg?20261129205313"
+            "title": "Abu Dhabi GP: UK schedule and how to watch on Sky Sports",
+            "url": "https://www.skysports.com/f1/news/12040/13617188/abu-dhabi-gp-2026-dates-schedule-weather-uk-start-time-and-how-to-watch-or-stream-f1-race-live-on-sky-sports",
+            "date": "30 Nov, 22:00 AEDT",
+            "publishedAt": "2026-11-30T11:00:00.000Z",
+            "summary": "The 2026 season comes to a close at the Yas Marina Circuit this weekend with the Abu Dhabi Grand Prix serving as your final fix of Formula 1 racing action…",
+            "image": "https://e0.365dm.com/26/09/1920x1080/skysports-abu-dhabi-gp-yas-marina-circuit_7360552.jpg?20260924182855"
           },
           {
             "id": "sport-02-4",
-            "title": "Celtic 'not good enough' as O'Neill left fuming by penalty call in Hearts defeat",
-            "url": "https://www.skysports.com/football/news/12040/13618137/martin-oneill-fuming-by-penalty-decision-in-celtics-3-1-loss-vs-hearts-but-neil-lennon-insists-hoops-not-good-enough",
-            "date": "30 Nov, 06:45 AEDT",
-            "publishedAt": "2026-11-29T19:45:00.000Z",
-            "summary": "\"Bottom line is they weren't good enough.\"",
-            "image": "https://e0.365dm.com/26/11/1920x1080/skysports-martin-oneill-celtic_7419950.jpg?20261129181944"
+            "title": "Man Utd are in a relegation battle but can they adjust to that reality?",
+            "url": "https://www.skysports.com/football/news/12040/13618326/man-utd-are-in-a-relegation-battle-under-mauricio-pochettino-but-are-not-playing-like-a-team-who-realise-it-time-to-adapt",
+            "date": "01 Dec, 02:00 AEDT",
+            "publishedAt": "2026-11-30T15:00:00.000Z",
+            "summary": "Manchester United are not too good to go down. But they are playing the football of a team who believe they are. That could be a problem if they are unable to…",
+            "image": "https://e1.365dm.com/26/11/1920x1080/skysports-lisandro-martinez_7420453.jpg?20261130114230"
           },
           {
             "id": "sport-02-5",
-            "title": "Russell: I didn't want to be 'gifted' Qatar GP win from Antonelli",
-            "url": "https://www.skysports.com/f1/news/12040/13617922/george-russell-says-he-did-not-want-to-be-gifted-qatar-grand-prix-victory-from-kimi-antonelli-after-sustaining-massive-damage",
-            "date": "30 Nov, 08:15 AEDT",
-            "publishedAt": "2026-11-29T21:15:00.000Z",
-            "summary": "George Russell says he didn't want victory at the Qatar Grand Prix to be \"gifted\" to him despite Kimi Antonelli offering to give up the win.",
-            "image": "https://e0.365dm.com/26/11/1920x1080/skysports-f1-george-russell_7420135.jpg?20261129205731"
+            "title": "'Not a natural position!' - Ref Watch verdict on Gyokeres handball",
+            "url": "https://www.skysports.com/watch/video/13618325/viktor-gyokeres-handball-how-did-man-city-not-get-a-penalty-for-handball-from-swedish-striker",
+            "date": "30 Nov, 22:16 AEDT",
+            "publishedAt": "2026-11-30T11:16:00.000Z",
+            "summary": "The Ref Watch panel analyse the incident at the Emirates where Viktor Gyokeres handled Josko Gvardiol's late effort.",
+            "image": "https://e0.365dm.com/26/11/1920x1080/skysports-gyokeres-ref-watch_7420444.jpg?20261130112602"
           }
         ]
       },
@@ -984,44 +984,44 @@
             "url": "https://www.bbc.co.uk/sport/football/articles/c9m2j7nxg8kmo?at_medium=RSS&at_campaign=rss",
             "date": "30 Nov, 07:44 AEDT",
             "publishedAt": "2026-11-29T20:44:18.000Z",
-            "summary": "Manchester City will make an official complaint about a number of key decisions in the loss to Arsenal. Were they right?",
+            "summary": "Manchester City will make an official complaint about a number of key decisions in their draw at Arsenal. Were they right?",
             "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a50/live/98d665a0-ec37-11f1-be29-e31c0c0834eb.jpg"
           },
           {
             "id": "sport-03-2",
-            "title": "Arsenal not at their best - but do they have realistic title rivals?",
-            "url": "https://www.bbc.co.uk/sport/football/articles/cmq8l3xvp0vdo?at_medium=RSS&at_campaign=rss",
-            "date": "30 Nov, 07:30 AEDT",
-            "publishedAt": "2026-11-29T20:30:23.000Z",
-            "summary": "BBC Sport looks at if there is still a title race following Arsenal's draw with Manchester City.",
-            "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4f00/live/da0591e0-ec46-11f1-b4d5-fd2141098ff6.jpg"
+            "title": "Sandpapergate: Can ball-tracking stats tell us what happened and when?",
+            "url": "https://www.bbc.co.uk/sport/cricket/articles/cx5y1e4v68l5o?at_medium=RSS&at_campaign=rss",
+            "date": "30 Nov, 17:28 AEDT",
+            "publishedAt": "2026-11-30T06:28:29.000Z",
+            "summary": "As accusations and denials swirl, BBC Sport looks at ball-tracking data in the search for clues over what went on during Australia's ball-tampering scandal.",
+            "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9b03/live/3f79f630-ea65-11f1-ad88-915444d789fa.jpg"
           },
           {
             "id": "sport-03-3",
-            "title": "Arsenal and Man City play out controversy-filled draw",
-            "url": "https://www.bbc.co.uk/sport/football/videos/cwlym43dxnj7o?at_medium=RSS&at_campaign=rss",
-            "date": "30 Nov, 07:00 AEDT",
-            "publishedAt": "2026-11-29T20:00:10.000Z",
-            "summary": "Jurrien Timber grabs a late equaliser for Arsenal as they share the spoils with Man City in match featuring VAR involvement in several key decisions.",
-            "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/39b9/live/0fd39010-ec2e-11f1-a094-5fdc692f3e33.jpg"
+            "title": "Flop or fly? How did Nations Championship fare in debut year?",
+            "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cw8dvrq9q032o?at_medium=RSS&at_campaign=rss",
+            "date": "30 Nov, 18:52 AEDT",
+            "publishedAt": "2026-11-30T07:52:13.000Z",
+            "summary": "The Nations Championship's first year was marked by a new structure and a fantastic final.",
+            "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b691/live/b8df3350-ec45-11f1-ba15-df0a292b8db2.jpg"
           },
           {
             "id": "sport-03-4",
-            "title": "Russell's bad luck continues as Ferrari suffer 'painful' end to season",
-            "url": "https://www.bbc.co.uk/sport/formula1/articles/cwe85zdmgzjeo?at_medium=RSS&at_campaign=rss",
-            "date": "30 Nov, 08:39 AEDT",
-            "publishedAt": "2026-11-29T21:39:57.000Z",
-            "summary": "Fate, destiny - whatever you want to call it - intervened again for George Russell just when it looked like things might finally go this way at a grand prix.",
-            "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2de4/live/6bb3e2a0-ec3c-11f1-be29-e31c0c0834eb.jpg"
+            "title": "Jordie Barrett named world player of the year",
+            "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c81dv0xnpl7wo?at_medium=RSS&at_campaign=rss",
+            "date": "30 Nov, 22:03 AEDT",
+            "publishedAt": "2026-11-30T11:03:16.000Z",
+            "summary": "New Zealand centre Jordie Barrett is named World Rugby's men's 15s player of the year.",
+            "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a31d/live/f0ad5490-ecab-11f1-aefe-a973a49fb758.png"
           },
           {
             "id": "sport-03-5",
-            "title": "France beat Springboks to win Nations Championship in all-time classic",
-            "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c6zxvkg8zxggo?at_medium=RSS&at_campaign=rss",
-            "date": "30 Nov, 06:20 AEDT",
-            "publishedAt": "2026-11-29T19:20:51.000Z",
-            "summary": "France beat South Africa in an all-time classic to claim the inaugural Nations Championship title at Twickenham.",
-            "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9497/live/1d503a00-ec28-11f1-8a8c-2ba7b93aad4a.jpg"
+            "title": "Attempted murder investigation into Marseille violence",
+            "url": "https://www.bbc.co.uk/sport/football/articles/cmlydkkg344ko?at_medium=RSS&at_campaign=rss",
+            "date": "01 Dec, 01:48 AEDT",
+            "publishedAt": "2026-11-30T14:48:06.000Z",
+            "summary": "Bulgarian prosecutors open an attempted murder investigation after violence at a Europa League match between Levski Sofia and Marseille in France.",
+            "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/51d6/live/99091de0-ecc5-11f1-b324-798a232d0975.jpg"
           }
         ]
       },
@@ -1033,48 +1033,48 @@
         "stories": [
           {
             "id": "sport-05-1",
-            "title": "Padres revamp roster with Seiya Suzuki, Michael King, Ty France, Shane Bieber and Bryan Abreu, per reports",
-            "url": "https://www.cbssports.com/mlb/news/padres-seiya-suzuki-michael-king-bryan-abreu-free-agency-contract/",
-            "date": "30 Nov, 14:17 AEDT",
-            "publishedAt": "2026-11-30T03:17:22.000Z",
-            "summary": "The Padres took several of the top remaining free agents off the board in a Sunday night flurry",
-            "image": "https://sportshub.cbsistatic.com/i/2026/11/05/dc78ec46-ac3f-4e28-b81a-652152ed52cb/suzuki-getty.png"
+            "title": "Week 12 NFL betting promos: Get nearly $4,000 in bonuses from betting apps, sportsbooks for Panthers-Bucs MNF",
+            "url": "https://www.cbssports.com/betting/news/week-12-nfl-betting-promos-get-nearly-4000-in-bonuses-from-betting-apps-sportsbooks-panthers-bucs-mnf/",
+            "date": "01 Dec, 02:46 AEDT",
+            "publishedAt": "2026-11-30T15:46:37.000Z",
+            "summary": "Top Week 12 NFL betting apps include DraftKings, FanDuel, BetMGM, bet365, Caesars, Fanatics Sportsbook and Hard Rock Bet",
+            "image": "https://sportshub.cbsistatic.com/i/2026/11/09/430cabbe-557d-46f3-b1f8-04127be6bf04/bryce-young-carolina-panthers-imagn-images-iiii.jpg"
           },
           {
             "id": "sport-05-2",
-            "title": "2026-27 MLB free agent tracker: Yankees add Luis Arraez; Padres splurge with Seiya Suzuki, Michael King",
-            "url": "https://www.cbssports.com/mlb/news/mlb-free-agent-tracker-2026-27/",
-            "date": "30 Nov, 14:16 AEDT",
-            "publishedAt": "2026-11-30T03:16:39.000Z",
-            "summary": "Where will the best players in free agency wind up? Follow along as we keep track of all the moves from an unusual offseason",
-            "image": "https://sportshub.cbsistatic.com/i/2026/11/22/9523f06c-5211-42e7-bc4b-339132386b75/skubal-getty-3.png"
+            "title": "MLB CBA negotiations timeline: Where everything stands just two days before likely lockout",
+            "url": "https://www.cbssports.com/mlb/news/mlb-cba-negotiations-timeline-2026/",
+            "date": "01 Dec, 02:42 AEDT",
+            "publishedAt": "2026-11-30T15:42:51.000Z",
+            "summary": "With a potential work stoppage looming in baseball, we're keeping tabs on all the major steps in negotiations",
+            "image": "https://sportshub.cbsistatic.com/i/2026/06/19/4465432d-41bf-4ca8-bdde-cfd9724ed55a/manfred-tatis-getty.png"
           },
           {
             "id": "sport-05-3",
-            "title": "Akron to hire Ohio high school coach Tim Tyrell: Ex-Ohio State coach Jim Tressel expected to serve as advisor",
-            "url": "https://www.cbssports.com/college-football/news/akron-hires-tim-tyrell-football-coach-jim-tressel-advisor/",
-            "date": "30 Nov, 14:04 AEDT",
-            "publishedAt": "2026-11-30T03:04:06.000Z",
-            "summary": "The Zips are going in an unorthodox direction after nine straight losing seasons",
-            "image": "https://sportshub.cbsistatic.com/i/2026/11/30/de5b4caf-08a9-40b1-936b-8d36d713b5bf/akron.png"
+            "title": "Lakers vs. Rockets prediction, odds, time: 2026 NBA picks for Monday, Nov. 30 from proven model",
+            "url": "https://www.cbssports.com/betting/news/lakers-rockets-prediction-odds-time-2026-nba-picks-monday-november-30/",
+            "date": "01 Dec, 02:41 AEDT",
+            "publishedAt": "2026-11-30T15:41:26.000Z",
+            "summary": "SportsLine's model reveals its Los Angeles Lakers vs. Houston Rockets NBA best bets on Monday night",
+            "image": "https://sportshub.cbsistatic.com/i/2026/11/17/12b514d8-a146-43ad-8034-16e4c8e6ee98/luka-doncic-los-angeles-lakers-imagn-images-1.jpg"
           },
           {
             "id": "sport-05-4",
-            "title": "49ers' Kyle Juszczyk says Nick Emmanwori 'crossed the line' with comments about his wife",
-            "url": "https://www.cbssports.com/nfl/news/49ers-seahawks-kyle-juszczyk-nick-emmanwori-comments-wife/",
-            "date": "30 Nov, 13:43 AEDT",
-            "publishedAt": "2026-11-30T02:43:25.000Z",
-            "summary": "Juszczyk alleged that Emmanwori made vulgar remarks about his wife during a postgame confrontation",
-            "image": "https://sportshub.cbsistatic.com/i/2026/11/30/e077c108-00c7-4d4e-8251-3e2e1a6d8665/kyle.jpg"
+            "title": "Use FanDuel promo code to get $250 bonus bets for Panthers vs. Buccaneers, NFL Week 12 Monday Night Football",
+            "url": "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-250-bonus-bets-panthers-vs-buccaneers-nfl-week-12-monday-night-football/",
+            "date": "01 Dec, 02:38 AEDT",
+            "publishedAt": "2026-11-30T15:38:22.000Z",
+            "summary": "Sign up to wager on Monday Night Football games with the latest FanDuel promo code to get your bonus bets",
+            "image": "https://sportshub.cbsistatic.com/i/2026/11/22/2c19d49c-2186-4fb5-ad6f-22aabdcdd8b7/fanduel-thanksgiving-promo.png"
           },
           {
             "id": "sport-05-5",
-            "title": "NFL Week 12 overreactions: Joe Milton, Anthony Richardson to start in 2027? Sam Darnold should be benched?",
-            "url": "https://www.cbssports.com/nfl/news/nfl-week-12-overreactions-joe-milton-anthony-richardson-broncos-playoffs/",
-            "date": "30 Nov, 13:37 AEDT",
-            "publishedAt": "2026-11-30T02:37:54.000Z",
-            "summary": "With a record 57 starting quarterbacks already used this season, Joe Milton, Anthony Richardson Sr. and several emerging stars headline this week's biggest NFL…",
-            "image": "https://sportshub.cbsistatic.com/i/2026/11/29/f1908a30-a754-415b-b5e8-a1b065b750bd/anthony-richardson-colts.jpg"
+            "title": "Alabama's hollow resume deafening ahead of penultimate CFP rankings: What that means for Iowa, USC",
+            "url": "https://www.cbssports.com/college-football/news/alabama-college-football-playoff-resume-bubble-rankings-iowa-usc/",
+            "date": "01 Dec, 02:32 AEDT",
+            "publishedAt": "2026-11-30T15:32:26.000Z",
+            "summary": "Kalen DeBoer and the Crimson Tide should be sweating before Tuesday night's penultimate CFP top-25",
+            "image": "https://sportshub.cbsistatic.com/i/2026/11/29/5f5f8daf-2d82-4bf6-9f6e-5cabd66a5ab0/bama.png"
           }
         ]
       },
@@ -1086,48 +1086,48 @@
         "stories": [
           {
             "id": "sport-06-1",
-            "title": "50th annual 'Turkey Bowl' brings old friends back to Bucks County",
-            "url": "https://sports.yahoo.com/high-school-sports/articles/50th-annual-turkey-bowl-brings-033842170.html",
-            "date": "30 Nov, 14:53 AEDT",
-            "publishedAt": "2026-11-30T03:53:37.000Z",
-            "summary": "In 1977, a group of 8th-grade students played a football game and kept coming back to play every year since.",
-            "image": "https://s.yimg.com/lo/mysterio/api/f281aeccf601015de90bd7a6d78d0276cd591cb7e7f2849bcd66915ee5b9fb0a/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwpvi_articles_441%2Fba327bc6c9d6015b96ffa382d3bb7ec5.jpg"
+            "title": "Houston Olympic gold medalist and Texas Longhorn swimmer Doug Gjertsen dies at 59",
+            "url": "https://sports.yahoo.com/olympics/articles/houston-olympic-gold-medalist-texas-155626807.html",
+            "date": "01 Dec, 02:56 AEDT",
+            "publishedAt": "2026-11-30T15:56:26.000Z",
+            "summary": "Houston Olympic gold medalist and former Texas Longhorn swimmer Doug Gjertsen has died at 59 after a battle with cancer.",
+            "image": "https://media.zenfs.com/en/houston_chronicle_hearst_715/9bfc65a6f2aeb2c429f6e81c0dbee0e3.jpg"
           },
           {
             "id": "sport-06-2",
-            "title": "Bryan Abreu poised to leave Houston Astros for 3-year, $37.5M deal with San Diego Padres, per reports",
-            "url": "https://sports.yahoo.com/mlb/articles/bryan-abreu-poised-leave-houston-035308185.html",
-            "date": "30 Nov, 14:53 AEDT",
-            "publishedAt": "2026-11-30T03:53:08.000Z",
-            "summary": "Reliever Bryan Abreu reportedly is in agreement with the Padres on a $37.5 million deal, ending his time with the Astros.",
-            "image": "https://media.zenfs.com/en/houston_chronicle_hearst_715/ed4c47c25dfb1c887c9ef5fc91c54a64.jpg"
+            "title": "Drake men's basketball falls in Snake River Invitational finale",
+            "url": "https://sports.yahoo.com/mens-college-basketball/articles/drake-mens-basketball-falls-snake-155146896.html",
+            "date": "01 Dec, 02:51 AEDT",
+            "publishedAt": "2026-11-30T15:51:46.000Z",
+            "summary": "Drake men's basketball falls in Snake River Invitational finale",
+            "image": "https://s.yimg.com/lo/mysterio/api/ad7cbd323d20a0b253ae75d0333c31e7ea9036668875b2ea7a1e203930adb99a/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe-des-moines-register%2Fe8186fd8e5a7b76180b8deae256492ac.jpg"
           },
           {
             "id": "sport-06-3",
-            "title": "‘Circus is staying in town’: College football world reacts to Colorado reportedly sticking with Deion Sanders",
-            "url": "https://sports.yahoo.com/college-football/articles/circus-staying-town-college-football-035238432.html",
-            "date": "30 Nov, 14:52 AEDT",
-            "publishedAt": "2026-11-30T03:52:38.000Z",
-            "summary": "For weeks, it looked like Deion Sanders’ time in Boulder could be coming to an end. Colorado was headed for another losing season, and the rumors about Coach…",
-            "image": "https://media.zenfs.com/en/the_comeback_288/388921958624f3800dba5442c6e17d69.jpg"
+            "title": "Deshaun Watson carted off with ‘significant’ knee injury as Browns lose 16-13 to the Raiders to slip to 6-5",
+            "url": "https://sports.yahoo.com/nfl/articles/deshaun-watson-carted-off-significant-052617350.html",
+            "date": "01 Dec, 02:50 AEDT",
+            "publishedAt": "2026-11-30T15:50:34.000Z",
+            "summary": "The Browns playoff chances took a hit with the loss Sunday night to Las Vegas.",
+            "image": "https://media.zenfs.com/en/cleveland_com_articles_529/fb943f297b92b7c6c8b2983c77a6150b.jpg"
           },
           {
             "id": "sport-06-4",
-            "title": "Sam Darnold mistake-prone in Week 12 vs. 49ers",
-            "url": "https://sports.yahoo.com/nfl/articles/sam-darnold-mistake-prone-week-035233301.html",
-            "date": "30 Nov, 14:52 AEDT",
-            "publishedAt": "2026-11-30T03:52:33.000Z",
-            "summary": "Seattle Seahawks quarterback Sam Darnold completed 19 of 27 passes for 211 yards, two touchdowns and two interceptions in Week 12",
-            "image": "https://s.yimg.com/lo/mysterio/api/9d9c631d5172296d1bb14c80e1fa22866f9aeeb4434034761742bfa3c5de174d/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_sports_articles_558%2F59d89e932b462509879fb3985849d4e8.jpg"
+            "title": "Mauricio Pochettino warns Man Utd that even the best players in the world will not perform unless the basics are fixed first",
+            "url": "https://sports.yahoo.com/soccer/articles/mauricio-pochettino-warns-man-utd-155020378.html",
+            "date": "01 Dec, 02:50 AEDT",
+            "publishedAt": "2026-11-30T15:50:20.000Z",
+            "summary": "Mauricio Pochettino has insisted he must have a say in Manchester United's transfer decisions ahead of crucial talks with the club's hierarchy over the January…",
+            "image": "https://media.zenfs.com/en/goal_com_505/d0f7928f434778c0d9bc8e8a6244f09b.jpg"
           },
           {
             "id": "sport-06-5",
-            "title": "Alec Burleson Extension Benefits Himself and Cardinals",
-            "url": "https://sports.yahoo.com/mlb/articles/alec-burleson-extension-benefits-himself-035151220.html",
-            "date": "30 Nov, 14:51 AEDT",
-            "publishedAt": "2026-11-30T03:51:51.000Z",
-            "summary": "Major League Baseball's RBI king will remain with the St. Louis Cardinals for the next four seasons. First baseman Alec Burleson has agreed to a four-year…",
-            "image": "https://media.zenfs.com/en/last_word_on_sports_293/45d0a4f1ebb090e652918f9ef2384edb.jpg"
+            "title": "Kirk Cousins gifted cake after Falcons game. Where did it come from?",
+            "url": "https://sports.yahoo.com/nfl/articles/kirk-cousins-gifted-cake-falcons-155017613.html",
+            "date": "01 Dec, 02:50 AEDT",
+            "publishedAt": "2026-11-30T15:50:17.000Z",
+            "summary": "Former Falcons QB Kirk Cousins was gifted a pound cake from a Gainesville baker following the game against the Falcons in Minnesota.",
+            "image": "https://s.yimg.com/lo/mysterio/api/c47c0c98854164ce0e1c4de7e6c4bc2c383a8e342c399463381556ce7bbd0646/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_news_641%2Fb75d550dd0e651750ea15ee89260e77c.jpg"
           }
         ]
       }
@@ -4114,31 +4114,76 @@
         "id": "wire-boxing-1",
         "org": "boxing",
         "source": "Bad Left Hook",
+        "title": "‘There will be no fight’: CSI shut down the idea of Floyd Mayweather vs Ryan Garcia",
+        "url": "https://www.badlefthook.com/boxing-news/120627/csi-shut-down-the-idea-of-floyd-mayweather-vs-ryan-garcia-boxing-news-2026",
+        "image": "https://platform.badlefthook.com/wp-content/uploads/sites/18/2026/11/gettyimages-2290760324.jpg?quality=90&strip=all&crop=0,0,100,100",
+        "publishedAt": "2026-11-30T15:39:31.000Z"
+      },
+      {
+        "id": "wire-boxing-2",
+        "org": "boxing",
+        "source": "Bad Left Hook",
+        "title": "The Order Promotions officially bin Floyd Mayweather vs Matty Floyd exhibition fight",
+        "url": "https://www.badlefthook.com/boxing-news/120623/the-order-promotions-officially-bin-floyd-mayweather-vs-matty-floyd-exhibition-fight-boxing-news-2026",
+        "image": "https://platform.badlefthook.com/wp-content/uploads/sites/18/2026/11/gettyimages-2300242340.jpg?quality=90&strip=all&crop=0,0,100,100",
+        "publishedAt": "2026-11-30T15:22:12.000Z"
+      },
+      {
+        "id": "wire-ufc-1",
+        "org": "ufc",
+        "source": "MMA Fighting",
+        "title": "Santiago Luna calls ‘bullsh*t’ on Ilia Topuria claiming his brother was injured in their fight: ‘You’re just lying’",
+        "url": "https://www.mmafighting.com/ufc/523902/santiago-luna-calls-bullsht-on-ilia-topuria-claiming-his-brother-was-injured-in-their-fight-youre-just-lying",
+        "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/11/gettyimages-2306232822.jpg?quality=90&strip=all&crop=0,0,100,100",
+        "publishedAt": "2026-11-30T15:02:41.000Z"
+      },
+      {
+        "id": "wire-ufc-2",
+        "org": "ufc",
+        "source": "MMA Fighting",
+        "title": "Andrei Arlovski brought to tears after inspiring people to find hope following his own battle with cancer",
+        "url": "https://www.mmafighting.com/boxing/523899/andrei-arlovski-brought-to-tears-after-inspiring-people-to-find-hope-following-his-own-battle-with-cancer",
+        "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/11/gettyimages-2159866250.jpg?quality=90&strip=all&crop=0,0,100,100",
+        "publishedAt": "2026-11-30T13:58:10.000Z"
+      },
+      {
+        "id": "wire-ufc-3",
+        "org": "ufc",
+        "source": "MMA Fighting",
+        "title": "Morning Report | Josh Thomson calls for more condensed cards like UFC White House: ‘14-16 fights kills me’",
+        "url": "https://www.mmafighting.com/ufc/523911/morning-report-josh-thomson-calls-for-more-condensed-cards-like-ufc-white-house-14-16-fights-kills-me",
+        "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/11/gettyimages-2281632950.jpg?quality=90&strip=all&crop=0,0,100,100",
+        "publishedAt": "2026-11-30T12:52:45.000Z"
+      },
+      {
+        "id": "wire-boxing-1",
+        "org": "boxing",
+        "source": "Sky Sports Boxing",
+        "title": "Shields promoter concerned Price talks 'haven’t moved forward'",
+        "url": "https://www.skysports.com/boxing/news/12183/13618356/claressa-shields-promoter-dmitry-salita-concerned-talks-for-lauren-price-fight-havent-moved-forward-in-while",
+        "image": "https://e0.365dm.com/26/08/1920x1080/skysports-claressa-shields_7323645.jpg?20260816215629",
+        "publishedAt": "2026-11-30T12:26:00.000Z"
+      },
+      {
+        "id": "wire-boxing-2",
+        "org": "boxing",
+        "source": "Sky Sports Boxing",
+        "title": "All you need to know: McKenna world title bill from 4pm on Friday",
+        "url": "https://www.skysports.com/boxing/news/12183/13617907/aaron-mckenna-vs-jevgenijs-aleksejevs-fight-time-venue-undercard-and-how-to-watch-or-stream-live-on-sky-sports",
+        "image": "https://e0.365dm.com/26/11/1920x1080/skysports-boxing-announcement_7403615.jpg?20261111080504",
+        "publishedAt": "2026-11-30T06:00:00.000Z"
+      },
+      {
+        "id": "wire-boxing-3",
+        "org": "boxing",
+        "source": "Bad Left Hook",
         "title": "David Benavidez vs Michal Cieslak, Vergil Ortiz, Adam Azim, Walker-Rocha, and more: Boxing schedule and previews for December 1-6, 2026",
         "url": "https://www.badlefthook.com/boxing-schedule/120615/how-to-watch-david-benavidez-cieslak-vergil-ortiz-azim-walker-rocha-streaming-tv-schedule-boxing-news-2026",
         "image": "https://platform.badlefthook.com/wp-content/uploads/sites/18/2026/11/gettyimages-2302639376.jpg?quality=90&strip=all&crop=0,0,100,100",
         "publishedAt": "2026-11-29T19:37:41.000Z"
       },
       {
-        "id": "wire-ufc-3",
-        "org": "ufc",
-        "source": "MMA Fighting",
-        "title": "Justin Gaethje: Ilia Topuria ‘has no chance’ of getting UFC championship rematch next",
-        "url": "https://www.mmafighting.com/ufc/523921/justin-gaethje-ilia-topuria-has-no-chance-of-getting-ufc-championship-rematch-next",
-        "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/09/gettyimages-2281641099.jpg?quality=90&strip=all&crop=0,0,100,100",
-        "publishedAt": "2026-11-29T19:29:27.000Z"
-      },
-      {
-        "id": "wire-ufc-2",
-        "org": "ufc",
-        "source": "MMA Fighting",
-        "title": "Tallison Teixeira urges Mick Maynard not to ‘go crazy again’ after UFC Qatar win",
-        "url": "https://www.mmafighting.com/ufc/523328/tallison-teixeira-urges-mick-maynard-not-to-go-crazy-again-after-ufc-qatar-win",
-        "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/11/gettyimages-2306228044.jpg?quality=90&strip=all&crop=0,0,100,100",
-        "publishedAt": "2026-11-29T15:48:18.000Z"
-      },
-      {
-        "id": "wire-ufc-1",
+        "id": "wire-ufc-4",
         "org": "ufc",
         "source": "MMA Fighting",
         "title": "Tyson Fury vs. Anthony Joshua full fight card announced",
@@ -4147,7 +4192,7 @@
         "publishedAt": "2026-11-29T15:45:31.000Z"
       },
       {
-        "id": "wire-boxing-1",
+        "id": "wire-boxing-3",
         "org": "boxing",
         "source": "Sky Sports Boxing",
         "title": "Targeting Benavidez? WBC open to Usyk cruiserweight title petition",
@@ -4156,25 +4201,7 @@
         "publishedAt": "2026-11-29T13:53:00.000Z"
       },
       {
-        "id": "wire-boxing-3",
-        "org": "boxing",
-        "source": "Sky Sports Boxing",
-        "title": "Kabayel retains WBC heavyweight title in BIZARRE finish!",
-        "url": "https://www.skysports.com/watch/video/13617886/agit-kabayel-wins-wbc-world-heavyweight-title-in-bizzare-finish",
-        "image": "https://e0.365dm.com/26/11/1920x1080/skysports-boxing-dazn_7419380.jpg?20261129094911",
-        "publishedAt": "2026-11-29T08:50:00.000Z"
-      },
-      {
-        "id": "wire-ufc-4",
-        "org": "ufc",
-        "source": "MMA Fighting",
-        "title": "Video: Alex Pereira spars with former opponent Sean Strickland to get ready for UFC 335",
-        "url": "https://www.mmafighting.com/ufc/523781/video-alex-pereira-spars-with-former-opponent-sean-strickland-to-get-ready-for-ufc-335",
-        "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/11/gettyimages-1406451710.jpg?quality=90&strip=all&crop=0,0,100,100",
-        "publishedAt": "2026-11-29T04:56:48.000Z"
-      },
-      {
-        "id": "wire-boxing-2",
+        "id": "wire-boxing-4",
         "org": "boxing",
         "source": "Sky Sports Boxing",
         "title": "Kabayel eyes Fury-AJ winner after WBC heavyweight title defence",
@@ -4183,49 +4210,22 @@
         "publishedAt": "2026-11-28T23:00:00.000Z"
       },
       {
-        "id": "wire-boxing-2",
+        "id": "wire-boxing-4",
         "org": "boxing",
         "source": "Bad Left Hook",
         "title": "Agit Kabayel vs Nelson Hysa: Live results, round by round, how to watch",
         "url": "https://www.badlefthook.com/live-boxing-updates/120577/agit-kabayel-vs-nelson-hysa-live-results-round-by-round-how-watch-dazn-boxing-news-2026",
         "image": "https://platform.badlefthook.com/wp-content/uploads/sites/18/2026/11/gettyimages-2306578606.jpg?quality=90&strip=all&crop=0,0,100,100",
         "publishedAt": "2026-11-28T22:32:44.000Z"
-      },
-      {
-        "id": "wire-boxing-4",
-        "org": "boxing",
-        "source": "Sky Sports Boxing",
-        "title": "Explosive Fury vs Klitschko canvas row revisited",
-        "url": "https://www.skysports.com/boxing/news/12183/13616847/tyson-fury-vs-wladimir-klitschko-revisit-the-furious-canvas-row-that-changed-the-course-of-the-heavyweight-division",
-        "image": "https://e2.365dm.com/26/11/1920x1080/skysports-tyson-fury-wladimir-klitschko_7417138.jpg?20261126143637",
-        "publishedAt": "2026-11-28T07:00:00.000Z"
-      },
-      {
-        "id": "wire-boxing-3",
-        "org": "boxing",
-        "source": "Bad Left Hook",
-        "title": "‘It’s a tricky one’: Tim Tszyu talks upcoming title fight with Erislandy Lara",
-        "url": "https://www.badlefthook.com/boxing-news/120572/tim-tszyu-talks-upcoming-title-fight-with-erislandy-lara-boxing-news-2026",
-        "image": "https://platform.badlefthook.com/wp-content/uploads/sites/18/2026/11/gettyimages-2304200799.jpg?quality=90&strip=all&crop=0,0,100,100",
-        "publishedAt": "2026-11-28T00:42:10.000Z"
-      },
-      {
-        "id": "wire-boxing-4",
-        "org": "boxing",
-        "source": "Bad Left Hook",
-        "title": "‘It’s a bit of a non-story’: Eddie Hearn shuts down reports of Tyson Fury having schizophrenia",
-        "url": "https://www.badlefthook.com/boxing-news/120569/eddie-hearn-downplays-reports-of-tyson-fury-having-schizophrenia-boxing-news-2026",
-        "image": "https://platform.badlefthook.com/wp-content/uploads/sites/18/2026/11/gettyimages-2301812905.jpg?quality=90&strip=all&crop=0,0,100,100",
-        "publishedAt": "2026-11-27T22:22:48.000Z"
       }
     ],
     "fighterPortraits": {
       "Tyson Fury": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Tyson_Fury_at_Place_Bell%2C_Laval_Quebec%2C_Canada_-_Dec_16_2017_%28cropped%29.jpg/330px-Tyson_Fury_at_Place_Bell%2C_Laval_Quebec%2C_Canada_-_Dec_16_2017_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "Joseph Parker": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Joseph_Parker_2016.jpg/330px-Joseph_Parker_2016.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "Dmitry Bivol": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Dmitry_Bivol_in_2023.jpg/330px-Dmitry_Bivol_in_2023.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "David Benavidez": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/David_Benavidez_2024.png/330px-David_Benavidez_2024.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "Anthony Joshua": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Anthony_Joshua_Press_Conference_%28cropped%29.jpg/330px-Anthony_Joshua_Press_Conference_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "Daniel Dubois": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Daniel_Dubois_walkout_%28cropped%29.jpg/330px-Daniel_Dubois_walkout_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "Dmitry Bivol": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Dmitry_Bivol_in_2023.jpg/330px-Dmitry_Bivol_in_2023.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      "Joseph Parker": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Joseph_Parker_2016.jpg/330px-Joseph_Parker_2016.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     }
   }
 }
