@@ -3,7 +3,7 @@
  * Runs every 30 minutes via .github/workflows/hourly-refresh.yml
  *
  * Fetches:
- * 1. 24 live RSS/Atom news feeds (AU, World, VN, Sport) WITH article thumbnails/photos & timestamps
+ * 1. 25 live RSS/Atom news feeds (AU, World, VN, Sport) WITH article thumbnails/photos & timestamps
  * 2. Live European Football scores, fixtures & competition standings + club crests (ESPN API)
  * 3. Live UFC events, results, fighter headshots, flags & records (ESPN MMA API)
  * 4. Live Combat Sports Photo Wire (ESPN UFC News + Sky Sports Boxing + BadLeftHook + MMA Fighting)
@@ -38,7 +38,8 @@ const FEEDS = {
     { rank: '03', outlet: 'BBC News Tiếng Việt', siteUrl: 'https://www.bbc.com/vietnamese', domain: 'bbc.com/vietnamese', rss: 'https://feeds.bbci.co.uk/vietnamese/rss.xml' },
     { rank: '04', outlet: 'Dân Trí', siteUrl: 'https://dantri.com.vn/', domain: 'dantri.com.vn', rss: 'https://dantri.com.vn/rss/home.rss' },
     { rank: '05', outlet: 'Thanh Niên', siteUrl: 'https://thanhnien.vn/', domain: 'thanhnien.vn', rss: 'https://thanhnien.vn/rss/home.rss' },
-    { rank: '06', outlet: 'Kênh14', siteUrl: 'https://kenh14.vn/', domain: 'kenh14.vn', rss: 'https://kenh14.vn/rss/home.rss' }
+    { rank: '06', outlet: 'Kênh14', siteUrl: 'https://kenh14.vn/', domain: 'kenh14.vn', rss: 'https://kenh14.vn/rss/home.rss' },
+           { rank: '07', outlet: 'Tinhte.vn', siteUrl: 'https://tinhte.vn/', domain: 'tinhte.vn', rss: 'https://tinhte.vn/rss' }
   ],
   sport: [
     { rank: '01', outlet: 'ABC Sport AU', siteUrl: 'https://www.abc.net.au/news/sport', domain: 'abc.net.au/sport', rss: 'https://www.abc.net.au/news/feed/45924/rss.xml' },
