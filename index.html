@@ -11,7 +11,7 @@
   <meta name="theme-color" content="#050814" />
   <link rel="apple-touch-icon" sizes="180x180" href="./icons/apple-touch-icon.png" />
   <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png" />
-  <title>Live News — Global &amp; Local Matrix</title>
+  <title>Live News — Global &amp; Local Matrix</title><script>try{if(window.navigator.standalone===true||(window.matchMedia&&window.matchMedia('(display-mode: standalone)').matches))document.documentElement.classList.add('pwa-standalone');}catch(e){}</script>
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
   <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
   <script>
@@ -68,7 +68,7 @@
       padding-left: env(safe-area-inset-left, 0px);
       padding-right: env(safe-area-inset-right, 0px);
     }
-    .safe-main {
+    @media all and (display-mode: standalone) { header.safe-header { position: static !important; padding-top: max(calc(env(safe-area-inset-top, 0px) + 1.5rem), 76px); } } @media all and (display-mode: standalone) and (min-width: 768px) { header.safe-header { padding-top: max(calc(env(safe-area-inset-top, 0px) + 1.25rem), 40px); } } html.pwa-standalone header.safe-header { position: static !important; padding-top: max(calc(env(safe-area-inset-top, 0px) + 1.5rem), 76px); } @media (min-width: 768px) { html.pwa-standalone header.safe-header { padding-top: max(calc(env(safe-area-inset-top, 0px) + 1.25rem), 40px); } } .safe-main {
       padding-left: calc(env(safe-area-inset-left, 0px) + 0.875rem);
       padding-right: calc(env(safe-area-inset-right, 0px) + 0.875rem);
     }
