@@ -1,4 +1,4 @@
-const CACHE_NAME = 'nhk-pulse-v10';
+const CACHE_NAME = 'nhk-pulse-v11';
 const CORE_ASSETS = [
   './',
   './index.html',
