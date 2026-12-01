@@ -214,7 +214,7 @@
 <body class="text-slate-100 font-sans antialiased min-h-screen overflow-x-hidden selection:bg-cyan-500/30 selection:text-cyan-100">
 
   <!-- Top Sticky Futuristic Command Header (iOS Safe-Area Aware) -->
-  <header class="safe-header sticky top-0 z-40 border-b border-slate-800/80 bg-void/92 backdrop-blur-xl">
+  <header class="safe-header sticky top-0 z-40 border-b border-slate-800 bg-void">
     <div class="max-w-7xl mx-auto px-3.5 sm:px-6 py-2.5 sm:py-3">
       <div class="flex flex-wrap items-center justify-between gap-2.5 sm:gap-3">
         <!-- Brand & Live Status -->
@@ -239,7 +239,7 @@
                 <span id="brandBadgeText">Live News Matrix</span>
               </span>
             </div>
-            <p class="text-[11px] sm:text-xs text-slate-400 font-mono truncate" id="liveClockDisplay">
+            <p class="text-[11px] sm:text-xs text-slate-400 font-mono leading-snug sm:truncate" id="liveClockDisplay">
               Sydney NSW • Syncing live clock...
             </p>
           </div>
@@ -2220,7 +2220,7 @@
           hour12: false
         }).format(current);
         const el = document.getElementById('liveClockDisplay');
-        if (el) el.textContent = `Sydney NSW • ${aedt} ${tz} (${utc} UTC)`;
+        if (el) { if (window.innerWidth < 640) { const mob = new Intl.DateTimeFormat('en-AU', { timeZone: 'Australia/Sydney', day: '2-digit', month: 'short', hour: '2-digit', minute: '2-digit', second: '2-digit', hour12: false }).format(current); el.textContent = `Sydney • ${mob} ${tz}`; } else { el.textContent = `Sydney NSW • ${aedt} ${tz} (${utc} UTC)`; } }
 
         // News (every 15 min)
         state.auNewsSecLeft -= 1;
@@ -3851,7 +3851,7 @@
       }
     }
 
-    function applyAppModeBranding() {   const outer = document.getElementById('brandIconOuter');   const icon = document.getElementById('brandIcon');   const title = document.getElementById('brandTitle');   const badge = document.getElementById('brandBadge');   const dot = document.getElementById('brandBadgeDot');   const badgeText = document.getElementById('brandBadgeText');   const search = document.getElementById('globalSearch'); const hubLink = document.getElementById('hubBackLink'); if (hubLink) { const isGhPages = window.location.hostname === 'nhk-158.github.io'; hubLink.href = isGhPages ? 'https://nhk-158.github.io/' : 'https://nhk.khanhnguy158.workers.dev/'; }   if (APP_MODE === 'football') {     document.title = 'European Football — Live Scores & Standings';     if (outer) outer.className = 'w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-gradient-to-br from-emerald-400 via-teal-500 to-cyan-600 p-[1px] shrink-0 shadow-lg shadow-emerald-500/20';     if (icon) { icon.setAttribute('data-lucide', 'trophy'); icon.className = 'w-5 h-5 text-emerald-400'; }     if (title) title.innerHTML = 'EUROPEAN <span class="text-emerald-400">FOOTBALL</span>';     if (badgeText) badgeText.textContent = 'EPL · UCL · Top 5 Leagues';     if (search) search.placeholder = 'Filter clubs, fixtures, standings...'; const ftr = document.getElementById('footerLiveStamp'); if (ftr) ftr.textContent = 'EUROPEAN FOOTBALL • Live Scores & Standings in Sydney NSW time.';   } else if (APP_MODE === 'combat') {     document.title = 'UFC & Boxing — Fight Center';     if (outer) outer.className = 'w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-gradient-to-br from-rose-500 via-red-500 to-amber-500 p-[1px] shrink-0 shadow-lg shadow-rose-500/20';     if (icon) { icon.setAttribute('data-lucide', 'flame'); icon.className = 'w-5 h-5 text-rose-400'; }     if (title) title.innerHTML = 'UFC &amp; <span class="text-rose-400">BOXING</span>';     if (badge) badge.className = 'hidden sm:inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full text-[10px] font-mono uppercase tracking-widest bg-rose-500/10 text-rose-300 border border-rose-500/30';     if (dot) dot.className = 'w-1.5 h-1.5 rounded-full bg-rose-400 pulse-dot';     if (badgeText) badgeText.textContent = 'Fight Center · Live Wire';     if (search) search.placeholder = 'Filter fighters, UFC, boxing events...'; const ftr2 = document.getElementById('footerLiveStamp'); if (ftr2) ftr2.textContent = 'UFC & BOXING • Fight Center in Sydney NSW time.';   } } function renderAll() {
+    function applyAppModeBranding() {   const outer = document.getElementById('brandIconOuter');   const icon = document.getElementById('brandIcon');   const title = document.getElementById('brandTitle');   const badge = document.getElementById('brandBadge');   const dot = document.getElementById('brandBadgeDot');   const badgeText = document.getElementById('brandBadgeText');   const search = document.getElementById('globalSearch'); const hubLink = document.getElementById('hubBackLink'); if (hubLink) { const isGhPages = window.location.hostname === 'nhk-158.github.io'; const isNewsProxy = window.location.pathname.startsWith('/news'); hubLink.href = isGhPages ? 'https://nhk-158.github.io/' : (isNewsProxy ? '/' : 'https://nhk.khanhnguy158.workers.dev/'); }   if (APP_MODE === 'football') {     document.title = 'European Football — Live Scores & Standings';     if (outer) outer.className = 'w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-gradient-to-br from-emerald-400 via-teal-500 to-cyan-600 p-[1px] shrink-0 shadow-lg shadow-emerald-500/20';     if (icon) { icon.setAttribute('data-lucide', 'trophy'); icon.className = 'w-5 h-5 text-emerald-400'; }     if (title) title.innerHTML = 'EUROPEAN <span class="text-emerald-400">FOOTBALL</span>';     if (badgeText) badgeText.textContent = 'EPL · UCL · Top 5 Leagues';     if (search) search.placeholder = 'Filter clubs, fixtures, standings...'; const ftr = document.getElementById('footerLiveStamp'); if (ftr) ftr.textContent = 'EUROPEAN FOOTBALL • Live Scores & Standings in Sydney NSW time.';   } else if (APP_MODE === 'combat') {     document.title = 'UFC & Boxing — Fight Center';     if (outer) outer.className = 'w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-gradient-to-br from-rose-500 via-red-500 to-amber-500 p-[1px] shrink-0 shadow-lg shadow-rose-500/20';     if (icon) { icon.setAttribute('data-lucide', 'flame'); icon.className = 'w-5 h-5 text-rose-400'; }     if (title) title.innerHTML = 'UFC &amp; <span class="text-rose-400">BOXING</span>';     if (badge) badge.className = 'hidden sm:inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full text-[10px] font-mono uppercase tracking-widest bg-rose-500/10 text-rose-300 border border-rose-500/30';     if (dot) dot.className = 'w-1.5 h-1.5 rounded-full bg-rose-400 pulse-dot';     if (badgeText) badgeText.textContent = 'Fight Center · Live Wire';     if (search) search.placeholder = 'Filter fighters, UFC, boxing events...'; const ftr2 = document.getElementById('footerLiveStamp'); if (ftr2) ftr2.textContent = 'UFC & BOXING • Fight Center in Sydney NSW time.';   } } function renderAll() {
       renderSectionVisibility();
       renderSearchBanner();
       renderNews();
