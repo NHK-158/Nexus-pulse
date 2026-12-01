@@ -6,12 +6,12 @@
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
-  <meta name="apple-mobile-web-app-title" content="NHK Pulse" />
+  <meta name="apple-mobile-web-app-title" content="Live News" />
   <link rel="manifest" href="./manifest.json" />
   <meta name="theme-color" content="#050814" />
   <link rel="apple-touch-icon" sizes="180x180" href="./icons/apple-touch-icon.png" />
   <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png" />
-  <title>NHK Pulse — Live News Matrix</title>
+  <title>Live News — Global &amp; Local Matrix</title>
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
   <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
   <script>
@@ -219,27 +219,27 @@
       <div class="flex flex-wrap items-center justify-between gap-2.5 sm:gap-3">
         <!-- Brand & Live Status -->
         <div class="flex items-center gap-2.5 sm:gap-3 min-w-0">
-          <a href="https://nhk-158.github.io/" title="Back to KhanhNguy HUB" class="inline-flex items-center gap-1.5 rounded-xl border border-slate-700/80 bg-slate-900/90 px-2.5 py-2 text-xs font-mono text-slate-200 hover:border-cyan-400/60 hover:text-white transition shrink-0">
+          <a href="https://nhk-158.github.io/" title="Back to Dave HUB" class="inline-flex items-center gap-1.5 rounded-xl border border-slate-700/80 bg-slate-900/90 px-2.5 py-2 text-xs font-mono text-slate-200 hover:border-cyan-400/60 hover:text-white transition shrink-0">
             <i data-lucide="arrow-left" class="w-3.5 h-3.5 text-cyan-400"></i>
             <span class="sm:hidden">Hub</span>
-            <span class="hidden sm:inline">KhanhNguy HUB</span>
+            <span class="hidden sm:inline">Dave HUB</span>
           </a>
-          <div id="brandIconOuter" class="w-10 h-10 rounded-xl bg-gradient-to-br from-cyan-400 via-sky-500 to-violet-600 p-[1px] shrink-0 shadow-lg shadow-cyan-500/20">
+          <div id="brandIconOuter" class="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-gradient-to-br from-cyan-400 via-sky-500 to-violet-600 p-[1px] shrink-0 shadow-lg shadow-cyan-500/20">
             <div id="brandIconBox" class="w-full h-full rounded-[11px] bg-slate-950 flex items-center justify-center text-cyan-400">
               <i id="brandIcon" data-lucide="newspaper" class="w-5 h-5 text-cyan-400"></i>
             </div>
           </div>
           <div class="min-w-0">
             <div class="flex items-center gap-2">
-              <h1 id="brandTitle" class="text-base sm:text-lg font-bold tracking-wider text-white truncate">
-                NHK <span class="text-cyan-400">PULSE</span>
+              <h1 id="brandTitle" class="text-sm sm:text-lg font-bold tracking-wider text-white truncate">
+                LIVE <span class="text-cyan-400">NEWS</span>
               </h1>
               <span id="brandBadge" class="hidden sm:inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full text-[10px] font-mono uppercase tracking-widest bg-emerald-500/10 text-emerald-300 border border-emerald-500/30">
                 <span id="brandBadgeDot" class="w-1.5 h-1.5 rounded-full bg-emerald-400 pulse-dot"></span>
                 <span id="brandBadgeText">Live News Matrix</span>
               </span>
             </div>
-            <p class="text-xs text-slate-400 font-mono truncate" id="liveClockDisplay">
+            <p class="text-[11px] sm:text-xs text-slate-400 font-mono truncate" id="liveClockDisplay">
               Sydney NSW • Syncing live clock...
             </p>
           </div>
@@ -290,7 +290,7 @@
           <i data-lucide="trophy" class="w-3.5 h-3.5"></i> European Football
         </button>
         <button type="button" data-section="combat" class="nav-pill px-3.5 py-1.5 rounded-lg text-xs font-semibold tracking-wide transition whitespace-nowrap flex items-center gap-1.5">
-          <i data-lucide="flame" class="w-3.5 h-3.5"></i> UFC & World Boxing
+          <i data-lucide="flame" class="w-3.5 h-3.5"></i> UFC &amp; Boxing
         </button>
       </nav>
     </div>
@@ -323,10 +323,10 @@
 
         <!-- Category Tabs -->
         <div class="flex flex-wrap items-center gap-1.5" id="newsTabs">
-          <button type="button" data-news-cat="au" class="news-tab px-3 py-1.5 rounded-xl text-xs font-semibold transition">🇦🇺 Australian (6 × 5)</button>
-          <button type="button" data-news-cat="world" class="news-tab px-3 py-1.5 rounded-xl text-xs font-semibold transition">🌍 Worldwide (6 × 5)</button>
-          <button type="button" data-news-cat="vn" class="news-tab px-3 py-1.5 rounded-xl text-xs font-semibold transition">🇻🇳 Vietnamese (7 × 5)</button>
-          <button type="button" data-news-cat="sport" class="news-tab px-3 py-1.5 rounded-xl text-xs font-semibold transition">🏆 Sport News (6 × 5)</button>
+          <button type="button" data-news-cat="au" class="news-tab px-3 py-1.5 rounded-xl text-xs font-semibold transition">🇦🇺 Australian (6 × 10)</button>
+          <button type="button" data-news-cat="world" class="news-tab px-3 py-1.5 rounded-xl text-xs font-semibold transition">🌍 Worldwide (6 × 10)</button>
+          <button type="button" data-news-cat="vn" class="news-tab px-3 py-1.5 rounded-xl text-xs font-semibold transition">🇻🇳 Vietnamese (7 × 10)</button>
+          <button type="button" data-news-cat="sport" class="news-tab px-3 py-1.5 rounded-xl text-xs font-semibold transition">🏆 Sport News (6 × 10)</button>
         </div>
       </div>
 
@@ -361,7 +361,7 @@
       </div>
 
       <!-- Editorial Visual Hero Strip (Top 3 Visual Lead Stories) -->
-      <div id="newsHeroStrip" class="grid grid-cols-1 md:grid-cols-3 gap-4"></div>
+      <div id="newsHeroStrip" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
 
       <!-- 6-Outlet Magazine Grid with Lead Photos + Right Thumbnails -->
       <div id="newsGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4"></div>
@@ -388,7 +388,7 @@
         </div>
 
         <!-- Panel Layout Mode Toggle -->
-        <div class="inline-flex rounded-xl bg-slate-900/90 border border-slate-700/80 p-0.5 text-xs font-mono" id="footballModeToggle">
+        <div class="inline-flex flex-wrap sm:flex-nowrap w-full sm:w-auto rounded-xl bg-slate-900/90 border border-slate-700/80 p-0.5 text-[11px] sm:text-xs font-mono" id="footballModeToggle">
           <button type="button" data-fb-mode="both" class="fb-mode-btn px-2.5 py-1.5 rounded-lg transition">Split Panels</button>
           <button type="button" data-fb-mode="matches" class="fb-mode-btn px-2.5 py-1.5 rounded-lg transition">Matches Panel</button>
           <button type="button" data-fb-mode="standings" class="fb-mode-btn px-2.5 py-1.5 rounded-lg transition">Top 20 Table</button>
@@ -413,7 +413,7 @@
       </div>
 
       <!-- League Filter Pills -->
-      <div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-1" id="footballLeagueTabs">
+      <div class="flex flex-wrap items-center gap-1.5" id="footballLeagueTabs">
         <button type="button" data-league="epl" class="league-tab px-3 py-1.5 rounded-xl text-xs font-semibold whitespace-nowrap transition">🏴 Premier League</button>
         <button type="button" data-league="laliga" class="league-tab px-3 py-1.5 rounded-xl text-xs font-semibold whitespace-nowrap transition">🇪🇸 La Liga</button>
         <button type="button" data-league="bundesliga" class="league-tab px-3 py-1.5 rounded-xl text-xs font-semibold whitespace-nowrap transition">🇩🇪 Bundesliga</button>
@@ -435,11 +435,11 @@
           <span class="w-2 h-6 rounded-full bg-gradient-to-b from-rose-500 to-amber-500"></span>
           <div>
             <div class="flex flex-wrap items-center gap-2">
-              <h2 class="text-lg sm:text-xl font-bold tracking-tight text-white">UFC & World Boxing Fight Center</h2>
+              <h2 class="text-lg sm:text-xl font-bold tracking-tight text-white">UFC &amp; Boxing Fight Center</h2>
               <span class="px-2 py-0.5 rounded-md text-[10px] font-mono uppercase tracking-widest bg-rose-500/15 text-rose-300 border border-rose-500/40">Fighter Portraits & Event Photos</span>
               <span class="px-2 py-0.5 rounded-md text-[10px] font-mono uppercase tracking-widest bg-cyan-500/15 text-cyan-200 border border-cyan-500/40">Sydney NSW (AEDT)</span>
             </div>
-            <p class="text-xs text-slate-400">Live UFC & World Boxing face-off cards with fighter photos, records, live results & breaking fight-night photography</p>
+            <p class="text-xs text-slate-400">Live UFC &amp; Boxing face-off cards with fighter photos, records, live results & breaking fight-night photography</p>
           </div>
         </div>
 
@@ -447,7 +447,7 @@
           <div class="inline-flex rounded-xl bg-slate-900/90 border border-slate-700/80 p-0.5 text-xs font-mono" id="combatOrgToggle">
             <button type="button" data-combat-org="all" class="combat-org-btn px-3 py-1.5 rounded-lg transition">All</button>
             <button type="button" data-combat-org="ufc" class="combat-org-btn px-3 py-1.5 rounded-lg transition">UFC</button>
-            <button type="button" data-combat-org="boxing" class="combat-org-btn px-3 py-1.5 rounded-lg transition">World Boxing</button>
+            <button type="button" data-combat-org="boxing" class="combat-org-btn px-3 py-1.5 rounded-lg transition">Boxing</button>
           </div>
           <div class="inline-flex rounded-xl bg-slate-900/90 border border-slate-700/80 p-0.5 text-xs font-mono" id="combatModeToggle">
             <button type="button" data-combat-mode="both" class="combat-mode-btn px-3 py-1.5 rounded-lg transition">All</button>
@@ -461,7 +461,7 @@
       <div class="glass-card rounded-xl px-4 py-2.5 flex flex-wrap items-center justify-between gap-2 border-rose-500/30">
         <div class="flex flex-wrap items-center gap-2 text-xs text-slate-300">
           <span class="w-2 h-2 rounded-full bg-rose-400 pulse-dot"></span>
-          <span>Live UFC Scoreboard, Fighter Headshots & World Boxing Wire via <strong class="text-white">ESPN MMA • Sky Boxing • Bad Left Hook</strong></span>
+          <span>Live UFC Scoreboard, Fighter Headshots &amp; Boxing Wire via <strong class="text-white">ESPN MMA • Sky Boxing • Bad Left Hook</strong></span>
           <span class="text-[11px] font-mono text-rose-300" id="combatLastSynced">• Syncing fight center...</span>
         </div>
         <div class="flex items-center gap-2">
@@ -485,13 +485,13 @@
 
   <!-- Footer -->
   <footer class="max-w-7xl mx-auto px-4 sm:px-6 py-6 mt-8 border-t border-slate-800/70 text-xs text-slate-500 flex flex-wrap items-center justify-between gap-2">
-    <div id="footerLiveStamp">NHK PULSE • Live News Matrix in Sydney NSW time.</div>
+    <div id="footerLiveStamp">LIVE NEWS • Global &amp; Local Matrix in Sydney NSW time.</div>
     <div class="font-mono text-[11px] text-slate-400">Auto-refreshes live in browser &amp; every 30 min via GitHub Actions.</div>
   </footer>
 
   <!-- Slide-Over Saved Briefings Drawer -->
   <div id="bookmarkDrawerBackdrop" class="hidden fixed inset-0 z-50 bg-black/70 backdrop-blur-sm flex justify-end">
-    <div class="drawer-slide w-full max-w-md bg-slate-950 border-l border-slate-800 h-full flex flex-col shadow-2xl">
+    <div class="drawer-slide w-full max-w-md bg-slate-950 border-l border-slate-800 h-[100dvh] pt-[env(safe-area-inset-top,0px)] pb-[env(safe-area-inset-bottom,0px)] flex flex-col shadow-2xl">
       <div class="p-4 border-b border-slate-800 flex items-center justify-between">
         <div class="flex items-center gap-2">
           <i data-lucide="bookmark" class="w-4 h-4 text-cyan-400"></i>
@@ -2979,7 +2979,7 @@
         if (seenHeroTitles.has(key)) continue;
         seenHeroTitles.add(key);
         topHeroes.push(cand);
-        if (topHeroes.length >= 3) break;
+        if (topHeroes.length >= 6) break;
       }
 
       if (heroStrip) {
@@ -2989,7 +2989,7 @@
           const age = formatRelativeAge(story.publishedAt) || story.date;
           const fresh = isFreshStory(story.publishedAt);
           return `
-            <article style="animation-delay:${hIdx * 45}ms" class="animate-reveal group relative rounded-2xl overflow-hidden border border-slate-800/90 hover:border-violet-400/55 bg-slate-950 shadow-xl transition min-h-[215px] flex flex-col justify-end">
+            <article style="animation-delay:${hIdx * 45}ms" class="animate-reveal group relative rounded-2xl overflow-hidden border border-slate-800/90 hover:border-violet-400/55 bg-gradient-to-br from-violet-950/80 via-slate-950 to-cyan-950/70 shadow-xl transition min-h-[190px] sm:min-h-[215px] flex flex-col justify-end">
               ${story.image ? `
                 <img
                   src="${escapeHtml(story.image)}"
@@ -3809,7 +3809,7 @@
 
       container.innerHTML = parts.length
         ? parts.join('')
-        : `<div class="glass-card rounded-2xl p-8 text-center text-sm text-slate-400">No UFC or World Boxing main events match "${escapeHtml(state.searchQuery)}".</div>`;
+        : `<div class="glass-card rounded-2xl p-8 text-center text-sm text-slate-400">No UFC or Boxing main events match "${escapeHtml(state.searchQuery)}".</div>`;
     }
 
     function renderBookmarkBadge() {
@@ -3851,7 +3851,7 @@
       }
     }
 
-    function applyAppModeBranding() {   const outer = document.getElementById('brandIconOuter');   const icon = document.getElementById('brandIcon');   const title = document.getElementById('brandTitle');   const badge = document.getElementById('brandBadge');   const dot = document.getElementById('brandBadgeDot');   const badgeText = document.getElementById('brandBadgeText');   const search = document.getElementById('globalSearch');   if (APP_MODE === 'football') {     document.title = 'European Football — Live Scores & Standings';     if (outer) outer.className = 'w-10 h-10 rounded-xl bg-gradient-to-br from-emerald-400 via-teal-500 to-cyan-600 p-[1px] shrink-0 shadow-lg shadow-emerald-500/20';     if (icon) { icon.setAttribute('data-lucide', 'trophy'); icon.className = 'w-5 h-5 text-emerald-400'; }     if (title) title.innerHTML = 'EUROPEAN <span class="text-emerald-400">FOOTBALL</span>';     if (badgeText) badgeText.textContent = 'EPL · UCL · Top 5 Leagues';     if (search) search.placeholder = 'Filter clubs, fixtures, standings...'; const ftr = document.getElementById('footerLiveStamp'); if (ftr) ftr.textContent = 'EUROPEAN FOOTBALL • Live Scores & Standings in Sydney NSW time.';   } else if (APP_MODE === 'combat') {     document.title = 'UFC & World Boxing — Fight Center';     if (outer) outer.className = 'w-10 h-10 rounded-xl bg-gradient-to-br from-rose-500 via-red-500 to-amber-500 p-[1px] shrink-0 shadow-lg shadow-rose-500/20';     if (icon) { icon.setAttribute('data-lucide', 'flame'); icon.className = 'w-5 h-5 text-rose-400'; }     if (title) title.innerHTML = 'UFC &amp; <span class="text-rose-400">WORLD BOXING</span>';     if (badge) badge.className = 'hidden sm:inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full text-[10px] font-mono uppercase tracking-widest bg-rose-500/10 text-rose-300 border border-rose-500/30';     if (dot) dot.className = 'w-1.5 h-1.5 rounded-full bg-rose-400 pulse-dot';     if (badgeText) badgeText.textContent = 'Fight Center · Live Wire';     if (search) search.placeholder = 'Filter fighters, UFC, boxing events...'; const ftr2 = document.getElementById('footerLiveStamp'); if (ftr2) ftr2.textContent = 'UFC & WORLD BOXING • Fight Center in Sydney NSW time.';   } } function renderAll() {
+    function applyAppModeBranding() {   const outer = document.getElementById('brandIconOuter');   const icon = document.getElementById('brandIcon');   const title = document.getElementById('brandTitle');   const badge = document.getElementById('brandBadge');   const dot = document.getElementById('brandBadgeDot');   const badgeText = document.getElementById('brandBadgeText');   const search = document.getElementById('globalSearch');   if (APP_MODE === 'football') {     document.title = 'European Football — Live Scores & Standings';     if (outer) outer.className = 'w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-gradient-to-br from-emerald-400 via-teal-500 to-cyan-600 p-[1px] shrink-0 shadow-lg shadow-emerald-500/20';     if (icon) { icon.setAttribute('data-lucide', 'trophy'); icon.className = 'w-5 h-5 text-emerald-400'; }     if (title) title.innerHTML = 'EUROPEAN <span class="text-emerald-400">FOOTBALL</span>';     if (badgeText) badgeText.textContent = 'EPL · UCL · Top 5 Leagues';     if (search) search.placeholder = 'Filter clubs, fixtures, standings...'; const ftr = document.getElementById('footerLiveStamp'); if (ftr) ftr.textContent = 'EUROPEAN FOOTBALL • Live Scores & Standings in Sydney NSW time.';   } else if (APP_MODE === 'combat') {     document.title = 'UFC & Boxing — Fight Center';     if (outer) outer.className = 'w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-gradient-to-br from-rose-500 via-red-500 to-amber-500 p-[1px] shrink-0 shadow-lg shadow-rose-500/20';     if (icon) { icon.setAttribute('data-lucide', 'flame'); icon.className = 'w-5 h-5 text-rose-400'; }     if (title) title.innerHTML = 'UFC &amp; <span class="text-rose-400">BOXING</span>';     if (badge) badge.className = 'hidden sm:inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full text-[10px] font-mono uppercase tracking-widest bg-rose-500/10 text-rose-300 border border-rose-500/30';     if (dot) dot.className = 'w-1.5 h-1.5 rounded-full bg-rose-400 pulse-dot';     if (badgeText) badgeText.textContent = 'Fight Center · Live Wire';     if (search) search.placeholder = 'Filter fighters, UFC, boxing events...'; const ftr2 = document.getElementById('footerLiveStamp'); if (ftr2) ftr2.textContent = 'UFC & BOXING • Fight Center in Sydney NSW time.';   } } function renderAll() {
       renderSectionVisibility();
       renderSearchBanner();
       renderNews();
