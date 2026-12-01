@@ -1,7 +1,7 @@
 {
-  "name": "NHK Pulse — Live News, Football & Fight Center",
-  "short_name": "NHK Pulse",
-  "description": "Live Australian, Worldwide, Vietnamese & Sport photo newsrooms, real-time European Football scores & tables, and UFC & World Boxing fight calendar in Sydney time.",
+  "name": "Live News — Global & Local Matrix",
+  "short_name": "Live News",
+  "description": "Live Australian, Worldwide, Vietnamese & Sport photo newsrooms, real-time European Football scores & tables, and UFC & Boxing fight calendar in Sydney time.",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
