@@ -162,7 +162,7 @@ function formatSydneyDate(dateObj) {
   }).format(dateObj) + ' ' + getSydneyTzLabel(dateObj);
 }
 
-function parseFeedItems(xml, prefix, limit = 5) {
+function parseFeedItems(xml, prefix, limit = 10) {
   const items = [];
   const isAtom = !/<item[\s>]/i.test(xml) && /<entry[\s>]/i.test(xml);
   const regex = isAtom ? /<entry[^>]*>([\s\S]*?)<\/entry>/gi : /<item[^>]*>([\s\S]*?)<\/item>/gi;
@@ -222,11 +222,11 @@ async function fetchNewsCategory(cat) {
       const res = await fetchWithTimeout(src.rss, 10000);
       if (!res.ok) return null;
       const xml = await res.text();
-      const stories = parseFeedItems(xml, `${cat}-${src.rank}`, 5);
+      const stories = parseFeedItems(xml, `${cat}-${src.rank}`, 10);
       if (!stories.length) return null;
 
       // Fill missing lead/thumbnail images via og:image (fast parallel cap)
-      const missing = stories.filter(s => !s.image).slice(0, 3);
+      const missing = stories.filter(s => !s.image).slice(0, 5);
       if (missing.length) {
         await Promise.all(missing.map(async s => {
           s.image = await fetchOgImage(s.url);
