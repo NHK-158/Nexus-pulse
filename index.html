@@ -11,7 +11,7 @@
   <meta name="theme-color" content="#050814" />
   <link rel="apple-touch-icon" sizes="180x180" href="./icons/apple-touch-icon.png" />
   <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png" />
-  <title>NHK Pulse — Live News, European Football &amp; UFC/Boxing</title>
+  <title>NHK Pulse — Live News Matrix</title>
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
   <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
   <script>
@@ -219,24 +219,24 @@
       <div class="flex flex-wrap items-center justify-between gap-2.5 sm:gap-3">
         <!-- Brand & Live Status -->
         <div class="flex items-center gap-2.5 sm:gap-3 min-w-0">
-          <a href="https://nhk-158.github.io/" title="Back to NHK Hub" class="inline-flex items-center gap-1.5 rounded-xl border border-slate-700/80 bg-slate-900/90 px-2.5 py-2 text-xs font-mono text-slate-200 hover:border-cyan-400/60 hover:text-white transition shrink-0">
+          <a href="https://nhk-158.github.io/" title="Back to KhanhNguy HUB" class="inline-flex items-center gap-1.5 rounded-xl border border-slate-700/80 bg-slate-900/90 px-2.5 py-2 text-xs font-mono text-slate-200 hover:border-cyan-400/60 hover:text-white transition shrink-0">
             <i data-lucide="arrow-left" class="w-3.5 h-3.5 text-cyan-400"></i>
             <span class="sm:hidden">Hub</span>
-            <span class="hidden sm:inline">NHK Hub</span>
+            <span class="hidden sm:inline">KhanhNguy HUB</span>
           </a>
-          <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-cyan-400 via-sky-500 to-violet-600 p-[1px] shrink-0 shadow-lg shadow-cyan-500/20">
-            <div class="w-full h-full rounded-[11px] bg-slate-950 flex items-center justify-center">
-              <i data-lucide="newspaper" class="w-5 h-5 text-cyan-400"></i>
+          <div id="brandIconOuter" class="w-10 h-10 rounded-xl bg-gradient-to-br from-cyan-400 via-sky-500 to-violet-600 p-[1px] shrink-0 shadow-lg shadow-cyan-500/20">
+            <div id="brandIconBox" class="w-full h-full rounded-[11px] bg-slate-950 flex items-center justify-center text-cyan-400">
+              <i id="brandIcon" data-lucide="newspaper" class="w-5 h-5 text-cyan-400"></i>
             </div>
           </div>
           <div class="min-w-0">
             <div class="flex items-center gap-2">
-              <h1 class="text-base sm:text-lg font-bold tracking-wider text-white truncate">
+              <h1 id="brandTitle" class="text-base sm:text-lg font-bold tracking-wider text-white truncate">
                 NHK <span class="text-cyan-400">PULSE</span>
               </h1>
-              <span class="hidden sm:inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full text-[10px] font-mono uppercase tracking-widest bg-emerald-500/10 text-emerald-300 border border-emerald-500/30">
-                <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 pulse-dot"></span>
-                News • Football • Combat
+              <span id="brandBadge" class="hidden sm:inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full text-[10px] font-mono uppercase tracking-widest bg-emerald-500/10 text-emerald-300 border border-emerald-500/30">
+                <span id="brandBadgeDot" class="w-1.5 h-1.5 rounded-full bg-emerald-400 pulse-dot"></span>
+                <span id="brandBadgeText">Live News Matrix</span>
               </span>
             </div>
             <p class="text-xs text-slate-400 font-mono truncate" id="liveClockDisplay">
@@ -252,7 +252,7 @@
             <input
               id="globalSearch"
               type="text"
-              placeholder="Filter news, teams, fighters..."
+              placeholder="Filter news, outlets, topics..."
               aria-label="Filter dashboard content"
               class="w-full pl-9 pr-8 py-2 text-xs sm:text-sm rounded-xl bg-slate-900/90 border border-slate-700/70 text-slate-100 placeholder-slate-500 focus:outline-none focus:border-cyan-400/70 focus:ring-1 focus:ring-cyan-400/40 transition"
             />
@@ -279,7 +279,7 @@
       </div>
 
       <!-- Primary Section Switcher -->
-      <nav aria-label="Primary dashboard sections" class="mt-3 flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-0.5" id="sectionNav">
+      <nav aria-label="Primary dashboard sections" class="hidden mt-3 flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-0.5" id="sectionNav">
         <button type="button" data-section="overview" class="nav-pill px-3.5 py-1.5 rounded-lg text-xs font-semibold tracking-wide transition whitespace-nowrap flex items-center gap-1.5">
           <i data-lucide="layout-grid" class="w-3.5 h-3.5"></i> Pulse Overview
         </button>
@@ -485,7 +485,7 @@
 
   <!-- Footer -->
   <footer class="max-w-7xl mx-auto px-4 sm:px-6 py-6 mt-8 border-t border-slate-800/70 text-xs text-slate-500 flex flex-wrap items-center justify-between gap-2">
-    <div id="footerLiveStamp">NHK PULSE • Live News Matrix, European Football &amp; UFC/World Boxing in Sydney NSW time.</div>
+    <div id="footerLiveStamp">NHK PULSE • Live News Matrix in Sydney NSW time.</div>
     <div class="font-mono text-[11px] text-slate-400">Auto-refreshes live in browser &amp; every 30 min via GitHub Actions.</div>
   </footer>
 
@@ -1957,8 +1957,8 @@
       95: ['Thunderstorm', 'cloud-lightning'], 96: ['Storm + Hail', 'cloud-lightning'], 99: ['Severe Storm', 'cloud-lightning']
     };
 
-    const state = {
-      activeSection: 'overview',
+    const _viewParam = new URLSearchParams(window.location.search).get('view'); const APP_MODE = (_viewParam === 'football' || _viewParam === 'combat') ? _viewParam : 'news'; const state = {
+      activeSection: APP_MODE,
       tempUnit: 'C',
       newsCategory: 'au',
       vnLangMode: 'bilingual',
@@ -2226,7 +2226,7 @@
         state.auNewsSecLeft -= 1;
         if (state.auNewsSecLeft <= 0) {
           state.auNewsSecLeft = 900;
-          syncNewsLive(true);
+          if (APP_MODE === 'news') syncNewsLive(true);
         }
         const nCd = document.getElementById('auNewsCountdown');
         if (nCd) nCd.textContent = `Auto-sync: ${formatMMSS(state.auNewsSecLeft)}`;
@@ -2235,7 +2235,7 @@
         state.footballSecLeft -= 1;
         if (state.footballSecLeft <= 0) {
           state.footballSecLeft = state.footballHasLive ? 60 : 300;
-          syncFootballLive(true);
+          if (APP_MODE === 'football') syncFootballLive(true);
         }
         const fCd = document.getElementById('footballCountdown');
         if (fCd) fCd.textContent = `${state.footballHasLive ? 'LIVE poll' : 'Live sync'}: ${formatMMSS(state.footballSecLeft)}`;
@@ -2244,7 +2244,7 @@
         state.combatSecLeft -= 1;
         if (state.combatSecLeft <= 0) {
           state.combatSecLeft = state.combatHasLive ? 120 : 300;
-          syncCombatLive(true);
+          if (APP_MODE === 'combat') syncCombatLive(true);
         }
         const cCd = document.getElementById('combatCountdown');
         if (cCd) cCd.textContent = `${state.combatHasLive ? 'LIVE poll' : 'Live sync'}: ${formatMMSS(state.combatSecLeft)}`;
@@ -2804,7 +2804,7 @@
       sections.forEach(s => {
         const el = document.getElementById(`sec-${s}`);
         if (!el) return;
-        const show = state.activeSection === 'overview' || state.activeSection === s;
+        const show = s === APP_MODE;
         el.classList.toggle('hidden', !show);
       });
 
@@ -3847,11 +3847,11 @@
       banner.classList.toggle('hidden', !q);
       clearBtn.classList.toggle('hidden', !q);
       if (q) {
-        document.getElementById('searchBannerText').textContent = `Showing live filtered results for "${q}" across all modules`;
+        document.getElementById('searchBannerText').textContent = `Showing live filtered results for "${q}"`;
       }
     }
 
-    function renderAll() {
+    function applyAppModeBranding() {   const outer = document.getElementById('brandIconOuter');   const icon = document.getElementById('brandIcon');   const title = document.getElementById('brandTitle');   const badge = document.getElementById('brandBadge');   const dot = document.getElementById('brandBadgeDot');   const badgeText = document.getElementById('brandBadgeText');   const search = document.getElementById('globalSearch');   if (APP_MODE === 'football') {     document.title = 'European Football — Live Scores & Standings';     if (outer) outer.className = 'w-10 h-10 rounded-xl bg-gradient-to-br from-emerald-400 via-teal-500 to-cyan-600 p-[1px] shrink-0 shadow-lg shadow-emerald-500/20';     if (icon) { icon.setAttribute('data-lucide', 'trophy'); icon.className = 'w-5 h-5 text-emerald-400'; }     if (title) title.innerHTML = 'EUROPEAN <span class="text-emerald-400">FOOTBALL</span>';     if (badgeText) badgeText.textContent = 'EPL · UCL · Top 5 Leagues';     if (search) search.placeholder = 'Filter clubs, fixtures, standings...'; const ftr = document.getElementById('footerLiveStamp'); if (ftr) ftr.textContent = 'EUROPEAN FOOTBALL • Live Scores & Standings in Sydney NSW time.';   } else if (APP_MODE === 'combat') {     document.title = 'UFC & World Boxing — Fight Center';     if (outer) outer.className = 'w-10 h-10 rounded-xl bg-gradient-to-br from-rose-500 via-red-500 to-amber-500 p-[1px] shrink-0 shadow-lg shadow-rose-500/20';     if (icon) { icon.setAttribute('data-lucide', 'flame'); icon.className = 'w-5 h-5 text-rose-400'; }     if (title) title.innerHTML = 'UFC &amp; <span class="text-rose-400">WORLD BOXING</span>';     if (badge) badge.className = 'hidden sm:inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full text-[10px] font-mono uppercase tracking-widest bg-rose-500/10 text-rose-300 border border-rose-500/30';     if (dot) dot.className = 'w-1.5 h-1.5 rounded-full bg-rose-400 pulse-dot';     if (badgeText) badgeText.textContent = 'Fight Center · Live Wire';     if (search) search.placeholder = 'Filter fighters, UFC, boxing events...'; const ftr2 = document.getElementById('footerLiveStamp'); if (ftr2) ftr2.textContent = 'UFC & WORLD BOXING • Fight Center in Sydney NSW time.';   } } function renderAll() {
       renderSectionVisibility();
       renderSearchBanner();
       renderNews();
@@ -3873,11 +3873,11 @@
         });
       }
 
-      // Initial render + immediate parallel live hydration across News, Football & Combat
+      applyAppModeBranding();
       renderAll();
       hydrateLiveFeed(false).then(() => {
-        syncFootballLive(true);
-        syncCombatLive(true);
+        if (APP_MODE === 'football') syncFootballLive(true);
+        if (APP_MODE === 'combat') syncCombatLive(true);
       });
 
       // Automatically refresh when returning to the app/tab after >2 minutes
@@ -3885,8 +3885,8 @@
         if (document.visibilityState === 'visible' && Date.now() - state.lastVisibleSyncMs > 120000) {
           state.lastVisibleSyncMs = Date.now();
           hydrateLiveFeed(false);
-          syncFootballLive(true);
-          syncCombatLive(true);
+          if (APP_MODE === 'football') syncFootballLive(true);
+          if (APP_MODE === 'combat') syncCombatLive(true);
         }
       });
 
