@@ -1,0 +1,6 @@
+.git
+.github
+README.md
+refresh-feeds.mjs
+wrangler.jsonc
+.assetsignore
