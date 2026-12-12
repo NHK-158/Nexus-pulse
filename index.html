@@ -1684,83 +1684,18 @@
       }
     ];
 
-    // Upcoming Main Events unified with Sydney NSW (AEDT, UTC+11) day keys + live UFC hydration
+    // Upcoming Main Events unified with Sydney NSW (AEDT, UTC+11) day keys + live UFC & Boxing hydration
     let COMBAT_UPCOMING = [
       {
-        id: 'ufc-u1',
-        org: 'ufc',
-        isoDate: '2026-12-05T15:00:00Z',
-        sydneyDayKey: '2026-12-06',
-        sydneyDayLabel: 'Sunday, 6 Dec 2026',
-        sydneyTag: 'FIGHT DAY DOUBLE-HEADER',
-        sydneySortTime: '05:00',
-        sydneyTime: 'Sydney NSW: Prelims 2:00 AM • Main Card 5:00 AM AEDT',
-        localTime: 'Sat 5 Dec • 1:00 PM EST (Riyadh)',
-        event: 'UFC Fight Night: Riyadh',
-        venue: 'The Venue (anb Arena), Riyadh, Saudi Arabia',
-        fighterA: 'Israel Adesanya',
-        fighterB: 'Shara Magomedov',
-        fighterAImg: 'https://a.espncdn.com/i/headshots/mma/players/full/4285679.png',
-        fighterBImg: 'https://a.espncdn.com/i/headshots/mma/players/full/4421784.png',
-        fighterARecord: '24-6-0',
-        fighterBRecord: '17-1-0',
-        division: 'Middleweight Main Event',
-        isTitle: false,
-        source: 'UFC.com',
-        url: 'https://www.ufc.com/news/ufc-returns-to-saudi-arabia-middleweight-showdown-between-israel-adesanya-shara-magomedov'
-      },
-      {
-        id: 'box-u2',
-        org: 'boxing',
-        isoDate: '2026-12-06T01:00:00Z',
-        sydneyDayKey: '2026-12-06',
-        sydneyDayLabel: 'Sunday, 6 Dec 2026',
-        sydneyTag: 'FIGHT DAY DOUBLE-HEADER',
-        sydneySortTime: '12:00',
-        sydneyTime: 'Sydney NSW: PPV Main Card 12:00 PM • Ring walk ~3:00 PM AEDT',
-        localTime: 'Sat 5 Dec • 8:00 PM EST (Glendale, AZ)',
-        event: 'Cruiserweight 3-Belt Unification',
-        venue: 'Desert Diamond Arena, Glendale, AZ, USA',
-        fighterA: 'David Benavidez',
-        fighterB: 'Michał Cieślak',
-        fighterARecord: '30-0 (24 KOs)',
-        fighterBRecord: '28-2 (22 KOs)',
-        division: 'WBA, WBC & WBO Cruiserweight World Titles',
-        isTitle: true,
-        source: 'BoxingScene',
-        url: 'https://www.boxingscene.com/events/david-benavidez-vs-micha-cieslak'
-      },
-      {
-        id: 'box-u3',
-        org: 'boxing',
-        isoDate: '2026-12-12T01:00:00Z',
-        sydneyDayKey: '2026-12-12',
-        sydneyDayLabel: 'Saturday, 12 Dec 2026',
-        sydneyTag: 'SYDNEY LUNCHTIME MEGA-FIGHT',
-        sydneySortTime: '12:00',
-        sydneyTime: 'Sydney NSW: Ring walks 12:00 PM • Opening bell 12:30 PM AEDT',
-        localTime: 'Sat 12 Dec 1:00 AM GMT / Fri 11 Dec 8:00 PM EST',
-        event: 'Battle of Britain — Heavyweight',
-        venue: 'Principality Stadium, Cardiff, Wales, UK',
-        fighterA: 'Tyson Fury',
-        fighterB: 'Anthony Joshua',
-        fighterARecord: '34-2-1 (24 KOs)',
-        fighterBRecord: '28-4 (25 KOs)',
-        division: "Vacant WBA 'Super' Heavyweight World Title",
-        isTitle: true,
-        source: 'Sky Sports / BoxingScene',
-        url: 'https://www.boxingscene.com/events/tyson-fury-anthony-joshua'
-      },
-      {
-        id: 'box-u4',
+        id: 'box-bivol-smith-2026',
         org: 'boxing',
         isoDate: '2026-12-12T16:00:00Z',
         sydneyDayKey: '2026-12-13',
         sydneyDayLabel: 'Sunday, 13 Dec 2026',
         sydneyTag: 'FIGHT DAY DOUBLE-HEADER',
         sydneySortTime: '03:00',
-        sydneyTime: 'Sydney NSW: Official TBA • Est. ring walk ~3:00 AM AEDT',
-        localTime: 'Sat 12 Dec • Official TBA (Yekaterinburg)',
+        sydneyTime: 'Sydney NSW: Est. ring walk ~3:00 AM AEDT',
+        localTime: 'Sat 12 Dec • Yekaterinburg (DAZN)',
         event: 'Light Heavyweight 3-Belt Title Bout',
         venue: 'UMMC Arena, Yekaterinburg, Russia',
         fighterA: 'Dmitry Bivol',
@@ -1769,11 +1704,11 @@
         fighterBRecord: '31-2 (22 KOs)',
         division: 'WBA, IBF & WBO Light Heavyweight World Titles',
         isTitle: true,
-        source: 'DAZN / BoxingScene',
-        url: 'https://www.boxingscene.com/events/dmitry-bivol-callum-smith'
+        source: 'DAZN / Sky Sports',
+        url: 'https://www.skysports.com/boxing'
       },
       {
-        id: 'ufc-u2',
+        id: 'ufc-600061401',
         org: 'ufc',
         isoDate: '2026-12-12T22:00:00Z',
         sydneyDayKey: '2026-12-13',
@@ -1781,8 +1716,8 @@
         sydneyTag: 'FIGHT DAY DOUBLE-HEADER',
         sydneySortTime: '13:00',
         sydneyTime: 'Sydney NSW: Prelims 11:00 AM • Main Card 1:00 PM AEDT',
-        localTime: 'Sat 12 Dec • 9:00 PM EST (Las Vegas)',
-        event: 'UFC 335',
+        localTime: 'Sat 12 Dec • 6:00 PM PST (Las Vegas)',
+        event: 'UFC 335: Oliveira vs. Lopes',
         venue: 'T-Mobile Arena, Las Vegas, NV, USA',
         fighterA: 'Charles Oliveira',
         fighterB: 'Diego Lopes',
@@ -1794,14 +1729,14 @@
         url: 'https://www.ufc.com/event/ufc-335'
       },
       {
-        id: 'box-u5',
+        id: 'box-dubois-parker-2027',
         org: 'boxing',
         isoDate: '2027-01-30T22:30:00Z',
         sydneyDayKey: '2027-01-31',
         sydneyDayLabel: 'Sunday, 31 Jan 2027',
-        sydneyTag: 'FIGHT DAY DOUBLE-HEADER',
+        sydneyTag: 'HEAVYWEIGHT TITLE BOUT',
         sydneySortTime: '09:30',
-        sydneyTime: 'Sydney NSW: Official TBA • Est. ring walk ~9:30 AM AEDT',
+        sydneyTime: 'Sydney NSW: Est. ring walk ~9:30 AM AEDT',
         localTime: 'Sat 30 Jan • Est. 10:30 PM GMT (Manchester)',
         event: 'WBO Heavyweight World Championship',
         venue: 'Co-op Live, Manchester, England, UK',
@@ -1811,13 +1746,49 @@
         fighterBRecord: '36-3 (24 KOs)',
         division: 'WBO Heavyweight World Title',
         isTitle: true,
-        source: 'DAZN / Heavyweight Boxing',
-        url: 'https://www.heavyweightboxing.com/schedule'
+        source: 'DAZN / Sky Sports',
+        url: 'https://www.skysports.com/boxing'
       }
     ];
 
-    // Recent Main Event Results — updated with live UFC results + latest verified World Boxing results
+    // Recent Main Event Results — updated with live UFC results + live-synced World Boxing results
     let COMBAT_RESULTS = [
+      {
+        id: 'box-joshua-fury-2026',
+        org: 'boxing',
+        isoDate: '2026-12-12T01:00:00Z',
+        event: 'Battle of Britain — Heavyweight',
+        sydneyDate: 'Sat, 12 Dec 2026 (Sydney AEDT)',
+        localDate: 'Fri 11 Dec / Sat 12 Dec (Cardiff, Wales)',
+        fighterA: 'Anthony Joshua',
+        fighterB: 'Tyson Fury',
+        fighterARecord: '29-4 (25 KOs)',
+        fighterBRecord: '34-3-1 (24 KOs)',
+        winner: 'Anthony Joshua',
+        division: "Vacant WBA 'Super' Heavyweight World Title (Won)",
+        isTitle: true,
+        method: 'Majority Decision (116–112, 116–112, 114–114) • Rd 12',
+        source: 'ESPN / Sky Sports',
+        url: 'https://www.skysports.com/boxing'
+      },
+      {
+        id: 'box-benavidez-cieslak-2026',
+        org: 'boxing',
+        isoDate: '2026-12-06T01:00:00Z',
+        event: 'Cruiserweight 3-Belt Unification',
+        sydneyDate: 'Sun, 6 Dec 2026 (Sydney AEDT)',
+        localDate: 'Sat, 5 Dec 2026 (Glendale, AZ)',
+        fighterA: 'David Benavidez',
+        fighterB: 'Michał Cieślak',
+        fighterARecord: '33-0 (27 KOs)',
+        fighterBRecord: '28-3 (22 KOs)',
+        winner: 'David Benavidez',
+        division: 'WBA, WBC & WBO Cruiserweight World Titles (Unified)',
+        isTitle: true,
+        method: 'TKO • Rd 3 (2:19)',
+        source: 'PBC / ESPN Boxing',
+        url: 'https://www.espn.com/boxing/'
+      },
       {
         id: 'box-r0',
         org: 'boxing',
@@ -2374,11 +2345,20 @@
       if (typeof lucide !== 'undefined') lucide.createIcons();
     }
 
-    function mergeUfcCombatData(ufcUpcoming = [], ufcResults = []) {
-      const boxingUpcoming = COMBAT_UPCOMING.filter(e => e.org !== 'ufc');
-      const boxingResults = COMBAT_RESULTS.filter(e => e.org !== 'ufc');
+    function combatFightKey(ev) {
+      const a = (ev.fighterA || '').toLowerCase().replace(/[^a-z]/g, '');
+      const b = (ev.fighterB || '').toLowerCase().replace(/[^a-z]/g, '');
+      return [a, b].sort().join('|');
+    }
 
-      const normUfcUp = ufcUpcoming.map(ev => {
+    function mergeUfcCombatData(ufcUpcoming = null, ufcResults = null, boxingUpcoming = null, boxingResults = null) {
+      const nowMs = Date.now();
+      const existingBoxingUp = COMBAT_UPCOMING.filter(e => e.org !== 'ufc');
+      const existingBoxingRes = COMBAT_RESULTS.filter(e => e.org !== 'ufc');
+      const existingUfcUp = COMBAT_UPCOMING.filter(e => e.org === 'ufc');
+      const existingUfcRes = COMBAT_RESULTS.filter(e => e.org === 'ufc');
+
+      const normUfcUp = Array.isArray(ufcUpcoming) ? ufcUpcoming.map(ev => {
         const meta = sydneyDayMeta(ev.isoDate);
         return {
           ...ev,
@@ -2386,22 +2366,47 @@
           sydneyTag: ev.state === 'in' ? 'LIVE NOW' : (ev.isTitle ? 'UFC TITLE EVENT' : 'UFC MAIN EVENT'),
           localTime: ev.venue || 'Official UFC Card'
         };
-      });
-      const normUfcRes = ufcResults.map(ev => {
+      }) : existingUfcUp;
+
+      const normUfcRes = Array.isArray(ufcResults) ? ufcResults.map(ev => {
         const meta = sydneyDayMeta(ev.isoDate);
         return {
           ...ev,
           sydneyDate: meta.sydneyDate,
           localDate: ev.venue || 'Official UFC Result'
         };
-      });
+      }) : existingUfcRes;
 
-      if (normUfcUp.length) {
-        COMBAT_UPCOMING = [...normUfcUp, ...boxingUpcoming];
+      const finalBoxUp = Array.isArray(boxingUpcoming) ? boxingUpcoming : existingBoxingUp;
+      const finalBoxRes = Array.isArray(boxingResults) && boxingResults.length ? boxingResults : existingBoxingRes;
+
+      // Deduplicate and sort Results (newest first)
+      const resMap = new Map();
+      [...normUfcRes, ...finalBoxRes].forEach(ev => {
+        const key = `${ev.org}:${ev.id || combatFightKey(ev)}`;
+        if (!resMap.has(key)) resMap.set(key, ev);
+      });
+      COMBAT_RESULTS = Array.from(resMap.values()).sort((a, b) => (b.isoDate || '').localeCompare(a.isoDate || ''));
+
+      const finishedIds = new Set(COMBAT_RESULTS.map(e => e.id).filter(Boolean));
+      const finishedKeys = new Set(COMBAT_RESULTS.map(combatFightKey));
+
+      // Filter Upcoming: drop finished fights and stale bouts (>6h past start unless live)
+      const nextUpcoming = [];
+      for (const ev of [...normUfcUp, ...finalBoxUp]) {
+        if (ev.state === 'post') continue;
+        if (ev.id && finishedIds.has(ev.id)) continue;
+        if (finishedKeys.has(combatFightKey(ev))) continue;
+        const evMs = Date.parse(ev.isoDate || '');
+        if (!isNaN(evMs) && nowMs > evMs + 6 * 3600000 && ev.state !== 'in') continue;
+        const isInWindow = !isNaN(evMs) && nowMs >= evMs - 30 * 60000 && nowMs <= evMs + 6 * 3600000;
+        nextUpcoming.push({
+          ...ev,
+          state: ev.state === 'in' || isInWindow ? 'in' : 'pre',
+          liveClock: ev.liveClock || (isInWindow ? 'FIGHT NIGHT LIVE' : '')
+        });
       }
-      if (normUfcRes.length) {
-        COMBAT_RESULTS = [...normUfcRes, ...boxingResults].sort((a, b) => (b.isoDate || '').localeCompare(a.isoDate || ''));
-      }
+      COMBAT_UPCOMING = nextUpcoming.sort((a, b) => (a.isoDate || '').localeCompare(b.isoDate || ''));
       state.combatHasLive = COMBAT_UPCOMING.some(e => e.state === 'in');
     }
 
@@ -2428,7 +2433,12 @@
           if (Array.isArray(live.combat.photoWire) && live.combat.photoWire.length) {
             COMBAT_PHOTO_WIRE = live.combat.photoWire;
           }
-          mergeUfcCombatData(live.combat.ufcUpcoming || [], live.combat.ufcResults || []);
+          mergeUfcCombatData(
+            live.combat.ufcUpcoming || [],
+            live.combat.ufcResults || [],
+            Array.isArray(live.combat.boxingUpcoming) ? live.combat.boxingUpcoming : null,
+            Array.isArray(live.combat.boxingResults) ? live.combat.boxingResults : null
+          );
         }
 
         state.newsLastFeedIso = live.updatedAtIso || new Date().toISOString();
@@ -2571,10 +2581,29 @@
         const start = fmt(new Date(now.getTime() - 45 * 86400000));
         const end = fmt(new Date(now.getTime() + 90 * 86400000));
 
-        const [ufcRes, ufcNewsRes] = await Promise.all([
+        const [ufcRes, ufcNewsRes, feedRes] = await Promise.all([
           fetch(`https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=${start}-${end}`, { cache: 'no-store' }),
-          fetch('https://site.api.espn.com/apis/site/v2/sports/mma/ufc/news?limit=6', { cache: 'no-store' })
+          fetch('https://site.api.espn.com/apis/site/v2/sports/mma/ufc/news?limit=6', { cache: 'no-store' }),
+          fetch('./data/live-feed.json?t=' + Date.now(), { cache: 'no-store' }).catch(() => null)
         ]);
+
+        let feedBoxUp = null;
+        let feedBoxRes = null;
+        if (feedRes && feedRes.ok) {
+          try {
+            const liveFeed = await feedRes.json();
+            if (liveFeed.combat) {
+              if (liveFeed.combat.fighterPortraits) {
+                FIGHTER_PORTRAITS = { ...FIGHTER_PORTRAITS, ...liveFeed.combat.fighterPortraits };
+              }
+              if (Array.isArray(liveFeed.combat.photoWire) && liveFeed.combat.photoWire.length) {
+                COMBAT_PHOTO_WIRE = liveFeed.combat.photoWire;
+              }
+              if (Array.isArray(liveFeed.combat.boxingUpcoming)) feedBoxUp = liveFeed.combat.boxingUpcoming;
+              if (Array.isArray(liveFeed.combat.boxingResults)) feedBoxRes = liveFeed.combat.boxingResults;
+            }
+          } catch (e) {}
+        }
 
         if (ufcRes.ok) {
           const data = await ufcRes.json();
@@ -2590,7 +2619,11 @@
             const athA = fA.athlete || {}, athB = fB.athlete || {};
             const idA = fA.id || athA.id || '', idB = fB.id || athB.id || '';
             const st = main.status || ev.status || {};
-            const stateStr = st.type?.state || 'pre';
+            const evSt = ev.status || {};
+            const isPost = st.type?.state === 'post' || st.type?.completed === true ||
+              evSt.type?.state === 'post' || evSt.type?.completed === true;
+            const isLive = !isPost && (st.type?.state === 'in' || evSt.type?.state === 'in');
+            const stateStr = isPost ? 'post' : (isLive ? 'in' : 'pre');
             const v = main.venue || ev.venues?.[0] || {};
             const fullVenue = [v.fullName, v.address?.city, v.address?.country].filter(Boolean).join(', ') || 'Venue TBA';
             const div = main.type?.abbreviation || 'Main Event';
@@ -2618,8 +2651,19 @@
             };
             if (stateStr === 'post') {
               const winner = fA.winner ? base.fighterA : fB.winner ? base.fighterB : 'Draw / NC';
-              const det = (main.details || []).map(d => d.type?.text || '').join(' ');
-              const mType = /kotko|ko|tko/i.test(det) ? 'KO / TKO' : /sub/i.test(det) ? 'Submission' : 'Decision';
+              const det = [
+                ...(main.details || []).map(d => d.type?.text || ''),
+                st.type?.detail || '',
+                st.type?.description || '',
+                evSt.type?.detail || ''
+              ].join(' ');
+              let mType = 'Decision';
+              if (/kotko|\bko\b|\btko\b|knockout/i.test(det)) mType = 'KO / TKO';
+              else if (/sub/i.test(det)) mType = 'Submission';
+              else if (/split/i.test(det)) mType = 'Split Decision';
+              else if (/majority/i.test(det)) mType = 'Majority Decision';
+              else if (/unanimous/i.test(det)) mType = 'Unanimous Decision';
+              else if (/draw/i.test(det)) mType = 'Draw';
               const rd = st.period ? `Rd ${st.period}${st.displayClock ? ` (${st.displayClock})` : ''}` : '';
               ufcDone.push({ ...base, winner, method: [mType, rd].filter(Boolean).join(' • ') });
             } else {
@@ -2628,7 +2672,9 @@
           }
           ufcUp.sort((a, b) => a.isoDate.localeCompare(b.isoDate));
           ufcDone.sort((a, b) => b.isoDate.localeCompare(a.isoDate));
-          mergeUfcCombatData(ufcUp, ufcDone);
+          mergeUfcCombatData(ufcUp, ufcDone, feedBoxUp, feedBoxRes);
+        } else if (feedBoxUp || feedBoxRes) {
+          mergeUfcCombatData(null, null, feedBoxUp, feedBoxRes);
         }
 
         if (ufcNewsRes.ok) {
@@ -3621,8 +3667,8 @@
             </div>
 
             <div class="p-4 space-y-2.5">
-              <div class="rounded-xl bg-emerald-500/12 border border-emerald-500/35 px-3 py-2 text-xs font-mono text-emerald-200">
-                <span class="font-bold text-emerald-300">🏆 ${escapeHtml(item.winner)}</span> — ${escapeHtml(item.method)}
+              <div class="rounded-xl ${item.winner === 'Result Pending' ? 'bg-amber-500/12 border-amber-500/35 text-amber-200' : 'bg-emerald-500/12 border-emerald-500/35 text-emerald-200'} border px-3 py-2 text-xs font-mono">
+                <span class="font-bold ${item.winner === 'Result Pending' ? 'text-amber-300' : 'text-emerald-300'}">${item.winner === 'Result Pending' ? '⏳' : '🏆'} ${escapeHtml(item.winner)}</span> — ${escapeHtml(item.method)}
               </div>
               <div class="flex items-center justify-between gap-2 text-[11px] font-mono text-slate-400">
                 <span class="text-cyan-200 flex items-center gap-1.5 truncate">
