@@ -1,11 +1,11 @@
 {
-  "updatedAtIso": "2026-12-25T17:20:15.994Z",
-  "updatedAtAedt": "26 Dec, 04:20 AEDT",
+  "updatedAtIso": "2026-12-25T22:06:43.358Z",
+  "updatedAtAedt": "26 Dec, 09:06 AEDT",
   "weather": {
-    "tempC": 14.9,
-    "feelsC": 14,
-    "humidity": 88,
-    "windKmh": 12.3,
+    "tempC": 18.1,
+    "feelsC": 18.9,
+    "humidity": 75,
+    "windKmh": 2.2,
     "condition": "Light Drizzle",
     "obsMinC": 15,
     "obsMaxC": 26,
@@ -18,16 +18,16 @@
         "rain": "96%",
         "rainNum": 96,
         "uv": "9",
-        "cond": "Heavy Showers",
+        "cond": "Showers",
         "icon": "cloud-rain"
       },
       {
         "day": "Sun, 27 Dec",
         "minC": 16,
-        "maxC": 29,
+        "maxC": 30,
         "rain": "42%",
         "rainNum": 42,
-        "uv": "7",
+        "uv": "9",
         "cond": "Light Drizzle",
         "icon": "cloud-drizzle"
       },
@@ -44,22 +44,22 @@
       {
         "day": "Tue, 29 Dec",
         "minC": 18,
-        "maxC": 33,
+        "maxC": 32,
         "rain": "2%",
         "rainNum": 2,
         "uv": "10",
-        "cond": "Mostly Clear",
+        "cond": "Clear Sky",
         "icon": "sun"
       },
       {
         "day": "Wed, 30 Dec",
         "minC": 19,
-        "maxC": 37,
+        "maxC": 40,
         "rain": "57%",
         "rainNum": 57,
         "uv": "9",
-        "cond": "Light Drizzle",
-        "icon": "cloud-drizzle"
+        "cond": "Mostly Clear",
+        "icon": "sun"
       }
     ]
   },
@@ -73,6 +73,69 @@
         "stories": [
           {
             "id": "au-01-1",
+            "title": "Captain Pat Cummins insists hunger remains for battling Aussies ahead of Boxing Day Test",
+            "url": "https://7news.com.au/sport/cricket/captain-pat-cummins-insists-hunger-remains-for-battling-aussies-ahead-of-boxing-day-test-c-23341543",
+            "date": "26 Dec, 08:51 AEDT",
+            "publishedAt": "2026-12-25T21:51:41.000Z",
+            "summary": "‘There is huge drive in the group for heaps of reasons.’",
+            "image": "https://images.7news.com.au/publication/C-23341543/48cef40637a5b5fee51d8d9bc2fb4ea980a527d1-16x9-x0y0w1280h720.jpg"
+          },
+          {
+            "id": "au-01-2",
+            "title": "Aussie T20 captain Mitch Marsh explains key reason behind lucrative Pakistan Super League deal",
+            "url": "https://7news.com.au/sport/cricket/aussie-t20-captain-mitch-marsh-explains-key-reason-behind-lucrative-pakistan-super-league-deal-c-23341525",
+            "date": "26 Dec, 08:39 AEDT",
+            "publishedAt": "2026-12-25T21:39:10.000Z",
+            "summary": "The 35-year-old signed a blockbuster $13m contract to be the highest-paid player in history.",
+            "image": "https://images.7news.com.au/publication/C-23341525/50c00c01d5ff094018c6adac623b328246dd1b34-16x9-x0y2w1280h720.jpg"
+          },
+          {
+            "id": "au-01-3",
+            "title": "Luxury Escapes drops ‘biggest sale of the year’ with 70 per cent off places like Japan and Thailand",
+            "url": "https://7news.com.au/7you/travel/luxury-escapes-drops-biggest-sale-of-the-year-with-70-per-cent-off-places-like-japan-and-thailand-c-23334146",
+            "date": "26 Dec, 08:27 AEDT",
+            "publishedAt": "2026-12-25T21:27:45.000Z",
+            "summary": "Had Tokyo on the list forever? Now, with the ‘Best Of’ sale, you can get a trip there for a record-breaking price.",
+            "image": "https://images.7news.com.au/publication/C-23334146/6e3ccbf54431b3c50470168f7d4893271f48e848-16x9-x0y0w1280h720.jpg"
+          },
+          {
+            "id": "au-01-4",
+            "title": "Champion sprinter and Enhanced Games runner Clarence Munyai dies aged 28",
+            "url": "https://7news.com.au/sport/athletics/champion-sprinter-and-enhanced-games-runner-clarence-munyai-dies-aged-28-c-23341517",
+            "date": "26 Dec, 08:26 AEDT",
+            "publishedAt": "2026-12-25T21:26:51.000Z",
+            "summary": "Tributes are pouring in for the national record holder and two-time Olympian.",
+            "image": "https://images.7news.com.au/publication/C-23341517/ebd84e7bba8546e2691ba230219d4c1a660fe4a4-16x9-x0y2w1280h720.jpg"
+          },
+          {
+            "id": "au-01-5",
+            "title": "Bruce Willis in heartbreaking update as wife Emma Heming Willis makes plea for national dementia registry",
+            "url": "https://7news.com.au/entertainment/celebrity/bruce-willis-in-heartbreaking-update-as-wife-emma-heming-willis-makes-plea-for-national-dementia-registry-c-23341515",
+            "date": "26 Dec, 08:16 AEDT",
+            "publishedAt": "2026-12-25T21:16:14.000Z",
+            "summary": "The Die Hard star stepped away from acting in 2022 as his neurological health declined.",
+            "image": "https://images.7news.com.au/publication/C-23341515/d84b74603654db3b0cd542490878a046b7029c09-16x9-x0y0w1280h720.png"
+          },
+          {
+            "id": "au-01-6",
+            "title": "Wet and wild weather throws Sydney to Hobart wide open",
+            "url": "https://7news.com.au/sport/sailing/wet-and-wild-weather-throws-sydney-to-hobart-wide-open-c-23341439",
+            "date": "26 Dec, 08:05 AEDT",
+            "publishedAt": "2026-12-25T21:05:09.000Z",
+            "summary": "An Olympic champion is looming as a key weapon for one of the favourites.",
+            "image": "https://images.7news.com.au/publication/C-23341439/021872b3b5be529471eab33febc2168bf1afc2d0-16x9-x0y0w1280h720.jpg"
+          },
+          {
+            "id": "au-01-7",
+            "title": "Top five reviews of 2026",
+            "url": "https://7news.com.au/motoring/top-five-reviews-of-2026-c-23341497",
+            "date": "26 Dec, 08:02 AEDT",
+            "publishedAt": "2026-12-25T21:02:25.000Z",
+            "summary": "The CarExpert team published almost 400 new-car reviews in 2026. Here are our five most-read road tests this year.",
+            "image": "https://images.7news.com.au/publication/C-23341497/00d3231acc281c35cc055c1ea800791a12c79a4b-16x9-x0y107w2048h1152.jpg"
+          },
+          {
+            "id": "au-01-8",
             "title": "King Charles warns of artificial intelligence dangers in historic Christmas address at private country residence",
             "url": "https://7news.com.au/entertainment/royal-family/king-charles-warns-of-artificial-intelligence-dangers-in-historic-christmas-address-at-private-country-residence-c-23340941",
             "date": "26 Dec, 02:02 AEDT",
@@ -81,7 +144,7 @@
             "image": "https://images.7news.com.au/publication/C-23340941/5b9d6fec332c4d950a64923f971100b75fd6ca27-16x9-x0y0w1280h720.png"
           },
           {
-            "id": "au-01-2",
+            "id": "au-01-9",
             "title": "Finland shoots down suspected Russian missile in historic first since WWII",
             "url": "https://7news.com.au/news/conflict/finland-shoots-down-suspected-russian-missile-in-historic-first-since-wwii-c-23341160",
             "date": "25 Dec, 23:21 AEDT",
@@ -90,76 +153,13 @@
             "image": "https://images.7news.com.au/publication/C-23341160/114e52ecdd1bb8deb8d82c2f34415dddce296e29-16x9-x0y75w800h450.jpg"
           },
           {
-            "id": "au-01-3",
+            "id": "au-01-10",
             "title": "Growing revolt as massive artificial intelligence data centres take over Australian suburbs",
             "url": "https://7news.com.au/technology/growing-revolt-as-massive-artificial-intelligence-data-centres-take-over-australian-suburbs-c-23340989",
             "date": "25 Dec, 22:27 AEDT",
             "publishedAt": "2026-12-25T11:27:12.000Z",
             "summary": "More than 350 data centres are now throughout the nation, the majority clustered inland from the eastern seaboard.",
             "image": "https://images.7news.com.au/publication/C-23340989/9af8577b7451f77602fd9d34ce887fb1c9f98cbb-16x9-x0y0w1280h720.jpg"
-          },
-          {
-            "id": "au-01-4",
-            "title": "Surprising reason young Aussies are turning their backs on alcohol",
-            "url": "https://7news.com.au/lifestyle/surprising-reason-young-aussies-are-turning-their-backs-on-alcohol-c-23340981",
-            "date": "25 Dec, 21:41 AEDT",
-            "publishedAt": "2026-12-25T10:41:45.000Z",
-            "summary": "It might be the season for celebrations, but new research reveals younger Australians are saying no to alcohol in record numbers.",
-            "image": "https://images.7news.com.au/publication/C-23340981/e5fd901f840582cda62bd34c88cb300894c08357-16x9-x0y0w1920h1080.png"
-          },
-          {
-            "id": "au-01-5",
-            "title": "Two teens charged over alleged armed home invasion while occupants slept in Morwell, Victoria",
-            "url": "https://7news.com.au/news/crime/two-teens-charged-over-alleged-armed-home-invasion-while-occupants-slept-in-morwell-victoria-c-23341047",
-            "date": "25 Dec, 20:26 AEDT",
-            "publishedAt": "2026-12-25T09:26:59.000Z",
-            "summary": "The alleged incident unfolded about 6am, with police continuing to investigate a series of nearby car break-ins.",
-            "image": "https://images.7news.com.au/publication/C-23341047/28db3c3e178a472fe192c1b32bf721617263e11e-16x9-x0y75w800h450.jpg"
-          },
-          {
-            "id": "au-01-6",
-            "title": "Australian researchers develop powder to help children manage type 1 diabetes",
-            "url": "https://7news.com.au/lifestyle/health-wellbeing/australian-researchers-develop-powder-to-help-children-manage-type-1-diabetes-c-23340976",
-            "date": "25 Dec, 19:46 AEDT",
-            "publishedAt": "2026-12-25T08:46:24.000Z",
-            "summary": "For Dipti Goel, watching her children struggle with type 1 diabetes is heartbreaking, but a new treatment being developed in Melbourne is offering hope.",
-            "image": "https://images.7news.com.au/publication/C-23340976/fb0f109bc6c8d2d1d3a2e3346c2d110c543aea8a-16x9-x87y0w1746h982.jpg"
-          },
-          {
-            "id": "au-01-7",
-            "title": "Sam Neill’s final film role revealed in new trailer months after his death",
-            "url": "https://7news.com.au/entertainment/sam-neills-final-film-role-revealed-in-new-trailer-months-after-his-death-c-23340993",
-            "date": "25 Dec, 19:20 AEDT",
-            "publishedAt": "2026-12-25T08:20:24.000Z",
-            "summary": "The Jurassic Park star died aged 78 in July.",
-            "image": "https://images.7news.com.au/publication/C-23340993/584cc357d7bc7056ccc29bd7706165ca01f3e58d-16x9-x0y75w800h450.jpg"
-          },
-          {
-            "id": "au-01-8",
-            "title": "Passengers watch in horror as fire breaks out on flight to Jakarta from Juanda",
-            "url": "https://7news.com.au/travel/air-aviation/passengers-watch-in-horror-as-fire-breaks-out-on-flight-to-jakarta-from-juanda-c-23340957",
-            "date": "25 Dec, 19:05 AEDT",
-            "publishedAt": "2026-12-25T08:05:47.000Z",
-            "summary": "Terrifying footage shows passengers covering their mouths as smoke fills the cabin, with crew scrambling to extinguish the flames.",
-            "image": "https://images.7news.com.au/publication/C-23340957/f408868b049eb4d672c96a80f69497e76857c3c2-16x9-x0y0w1280h720.png"
-          },
-          {
-            "id": "au-01-9",
-            "title": "Police locate man who disappeared from Mandurah on Christmas morning",
-            "url": "https://7news.com.au/news/wa/darren-george-morgan-police-desperately-search-for-man-who-disappeared-from-mandurah-on-christmas-morning-c-23340960",
-            "date": "25 Dec, 19:04 AEDT",
-            "publishedAt": "2026-12-25T08:04:28.000Z",
-            "summary": "Police have located a 55-year-old man who disappeared from Mandurah on Christmas morning.",
-            "image": "https://images.7news.com.au/publication/C-23340960/f3a4611fdbd013786dc46cceb5c0a294f14f1408-16x9-x0y37w504h284.jpg"
-          },
-          {
-            "id": "au-01-10",
-            "title": "Harry Potter and the Philosopher’s Stone HBO TV series remake captures the magic of wizarding world",
-            "url": "https://7news.com.au/entertainment/harry-potter-and-the-philosophers-stone-hbo-tv-series-remake-captures-the-magic-of-wizarding-world-c-23338292",
-            "date": "25 Dec, 19:01 AEDT",
-            "publishedAt": "2026-12-25T08:01:00.000Z",
-            "summary": "Millions and millions have been spent, the excitement has been building, as has the controversy. Finally, the new Harry Potter series is here. This is our…",
-            "image": "https://images.7news.com.au/publication/C-23338292/5e65860edfc249bb86880b4567f4190b09503e10-16x9-x0y1w3000h1688.jpg"
           }
         ]
       },
@@ -171,93 +171,93 @@
         "stories": [
           {
             "id": "au-02-1",
-            "title": "Downed object was likely Russian cruise missile, Finnish president says",
+            "title": "Finland says it shot down ‘likely’ Russian cruise missile, reports new airspace violation",
             "url": "https://www.smh.com.au/world/europe/downed-object-was-likely-russian-cruise-missile-finnish-president-says-20261226-p61osq.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
-            "date": "26 Dec, 03:27 AEDT",
-            "publishedAt": "2026-12-25T16:27:45.000Z",
-            "summary": "Alexander Stubb said the incident was “very serious and exceptional” but that there was no reason to believe it was a “deliberate directed act against Finland,…",
+            "date": "26 Dec, 09:02 AEDT",
+            "publishedAt": "2026-12-25T22:02:30.000Z",
+            "summary": "President Alexander Stubb said the incident was “very serious and exceptional” but that there was no reason to believe it was a “deliberate directed act…",
             "image": "https://static.ffx.io/images/$zoom_0.4075%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/b9bb0e31e209216d764caba17c297335a177ac79"
           },
           {
             "id": "au-02-2",
-            "title": "King warns against tech ‘eclipse’ of humanity in Christmas message",
-            "url": "https://www.smh.com.au/world/europe/queen-camilla-to-miss-christmas-church-service-due-to-illness-20261225-p61osk.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
-            "date": "26 Dec, 02:31 AEDT",
-            "publishedAt": "2026-12-25T15:31:09.000Z",
-            "summary": "Earlier, Charles led other members of the royal family in a festive Christmas Day church service, but Queen Camilla was absent due to flu.",
-            "image": "https://static.ffx.io/images/$zoom_0.5515625%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_88/t_crop_custom/q_86%2Cf_auto/9c73b212ea8e00f289bb08932dbb803762bd285f171b084972fd62faf26a14e7"
+            "title": "King Charles warns of AI rise in Christmas message",
+            "url": "https://www.smh.com.au/national/king-charles-warns-of-ai-rise-in-christmas-message-20261226-p61osy.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+            "date": "26 Dec, 08:02 AEDT",
+            "publishedAt": "2026-12-25T21:02:43.000Z",
+            "summary": "King Charles has delivered his Christmas message, issuing a powerful warning about the rise of artificial intelligence.",
+            "image": "https://static.ffx.io/images/$width_800%2C$height_450/t_crop_fill/q_86%2Cf_jpg/dfe75b7eeff06f699eaf9b8ceb4283b3b615eab4"
           },
           {
             "id": "au-02-3",
-            "title": "Test your general knowledge with the Good Weekend kid’s quiz",
-            "url": "https://www.smh.com.au/national/test-your-general-knowledge-with-the-good-weekend-kid-s-quiz-20261225-p61khc.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
-            "date": "25 Dec, 23:59 AEDT",
-            "publishedAt": "2026-12-25T12:59:00.000Z",
-            "summary": "Trivia buffs: can you get a perfect score in the interactive superquiz?",
-            "image": "https://static.ffx.io/images/$zoom_1%2C$multiply_0.3720%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/17dd72aee13e8e2638695481b5ea1f02aea58a2eb7d8372ac555d4b57aac1ccb"
+            "title": "Clean-up underway after wild NSW Christmas weather",
+            "url": "https://www.smh.com.au/national/clean-up-underway-after-wild-nsw-christmas-weather-20261226-p61osw.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+            "date": "26 Dec, 07:56 AEDT",
+            "publishedAt": "2026-12-25T20:56:25.000Z",
+            "summary": "A major clean-up is underway across NSW after wild weather lashed the state.",
+            "image": "https://static.ffx.io/images/$width_800%2C$height_450/t_crop_fill/q_86%2Cf_jpg/5b60204555b988707f608e8169e7a21aae08b057"
           },
           {
             "id": "au-02-4",
-            "title": "Pharmacy prescribing, AI management: The new courses at Sydney’s universities in 2027",
-            "url": "https://www.smh.com.au/national/nsw/pharmacy-prescribing-ai-management-the-new-courses-at-sydney-s-universities-in-2027-20261225-p61i1q.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
-            "date": "25 Dec, 19:30 AEDT",
-            "publishedAt": "2026-12-25T08:30:00.000Z",
-            "summary": "The seismic impact of AI and the tightening of student numbers have forced universities to revamp course offerings for next year.",
-            "image": "https://static.ffx.io/images/$zoom_0.496114417989418%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_31%2C$y_774/t_crop_custom/q_86%2Cf_auto/11b523a610d845735483b6c8e7f5025f6f5dc7968552399a87fb71b436a9752f"
+            "title": "Australians to spend record amount in Boxing Day sales",
+            "url": "https://www.smh.com.au/national/australians-to-spend-record-amount-in-boxing-day-sales-20261226-p61osx.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+            "date": "26 Dec, 07:56 AEDT",
+            "publishedAt": "2026-12-25T20:56:25.000Z",
+            "summary": "Australians are set to spend a record-breaking amount during the Boxing Day sales, amid an ongoing wave of cyberattacks.",
+            "image": "https://static.ffx.io/images/$width_800%2C$height_450/t_crop_fill/q_86%2Cf_jpg/90db5044d8a30cbbaef761d22043fd508a2f0c36"
           },
           {
             "id": "au-02-5",
-            "title": "Fragile ceasefire between Russia and Ukraine appears to hold",
-            "url": "https://www.smh.com.au/world/fragile-ceasefire-between-russia-and-ukraine-appears-to-hold-20261225-p61osj.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
-            "date": "25 Dec, 19:03 AEDT",
-            "publishedAt": "2026-12-25T08:03:18.000Z",
-            "summary": "Ukrainian President Volodymyr Zelensky has proposed a two-week continuous ceasefire between Russia and Ukraine as a two-day Christmas ceasefire appears to be…",
-            "image": "https://static.ffx.io/images/$width_800%2C$height_450/t_crop_fill/q_86%2Cf_jpg/07b60026aca31e03034a7324b0a170b7212fb04d"
+            "title": "Boxing Day storms could trigger evacuations, further floods after wild Christmas weather",
+            "url": "https://www.smh.com.au/national/nsw/one-shower-after-another-sydney-braces-for-sodden-christmas-as-winds-lash-coastline-20261225-p61or0.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+            "date": "26 Dec, 07:32 AEDT",
+            "publishedAt": "2026-12-25T20:32:23.000Z",
+            "summary": "The wild weather could wreak further havoc on Boxing Day, as emergency crews warned South Coast residents might have to flee their homes.",
+            "image": "https://static.ffx.io/images/$zoom_0.26475%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_110/t_crop_custom/q_86%2Cf_auto/c983654205162da724d3700cea827919b66db513"
           },
           {
             "id": "au-02-6",
-            "title": "Sydney hit by wild Christmas Day weather",
-            "url": "https://www.smh.com.au/national/sydney-hit-by-wild-christmas-day-weather-20261225-p61osi.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
-            "date": "25 Dec, 19:01 AEDT",
-            "publishedAt": "2026-12-25T08:01:55.000Z",
-            "summary": "Some of Sydney’s most popular beaches were closed on Christmas Day as dangerous surf and weather lashed the NSW coast.",
-            "image": "https://static.ffx.io/images/$width_800%2C$height_450/t_crop_fill/q_86%2Cf_jpg/78332eace66d9bc93e68dc8258688f19fdfb80af"
+            "title": "‘We’ve taken all that DNA’: How Twiggy Forrest is using F1 know-how to try to save the planet",
+            "url": "https://www.smh.com.au/environment/climate-change/we-ve-taken-all-that-dna-how-twiggy-forrest-is-using-f1-know-how-to-try-to-save-the-planet-20261226-p61lom.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+            "date": "26 Dec, 06:00 AEDT",
+            "publishedAt": "2026-12-25T19:00:00.000Z",
+            "summary": "Fortescue’s mining operations burn a billion litres of diesel a year. To change that, the company brought in specialists with an unlikely pedigree.",
+            "image": "https://static.ffx.io/images/$zoom_0.2541%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_108/t_crop_custom/q_86%2Cf_auto/f393218be1ef2a3835abe79495b5e15c46ea1932"
           },
           {
             "id": "au-02-7",
-            "title": "MCG prepares for Boxing Day blockbuster",
-            "url": "https://www.smh.com.au/national/mcg-prepares-for-boxing-day-blockbuster-20261225-p61osh.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
-            "date": "25 Dec, 19:01 AEDT",
-            "publishedAt": "2026-12-25T08:01:16.000Z",
-            "summary": "While much of the country celebrates Christmas, the MCG has been busy preparing for a Boxing Day blockbuster.",
-            "image": "https://static.ffx.io/images/$width_800%2C$height_450/t_crop_fill/q_86%2Cf_jpg/ff1fd0741bd7c12279d2b3ce86c02e761095d5a6"
+            "title": "Can Albanese recover from this slump? History and the polls have an answer",
+            "url": "https://www.smh.com.au/politics/federal/can-albanese-recover-from-this-slump-history-and-the-polls-have-an-answer-20261226-p61ncg.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+            "date": "26 Dec, 05:33 AEDT",
+            "publishedAt": "2026-12-25T18:33:16.000Z",
+            "summary": "Anthony Albanese and Labor are on the skids in the polls. History suggests there may be time to turn it around.",
+            "image": "https://static.ffx.io/images/$zoom_0.5171%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/3246710069a39b063f5545c18495ec2f4d7b0cd29eaa4460f64f5c0daff67cb1"
           },
           {
             "id": "au-02-8",
-            "title": "Bodies of two men missing in Tasmania boat accident found as death toll rises to five",
-            "url": "https://www.smh.com.au/national/bodies-of-two-men-missing-in-tasmania-boat-accident-found-as-death-toll-rises-to-five-20261225-p61os0.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
-            "date": "25 Dec, 19:00 AEDT",
-            "publishedAt": "2026-12-25T08:00:54.000Z",
-            "summary": "Police have found the bodies of two men missing after a boating accident off the Tasmanian coast, bringing the total confirmed dead to five.",
-            "image": "https://static.ffx.io/images/$width_800%2C$height_450/t_crop_fill/q_86%2Cf_jpg/4e95f546130c1d8e1c5e28bef199453b57c2cded"
+            "title": "Bell v Beck: The rivalry driving this year’s Sydney to Hobart favourites",
+            "url": "https://www.smh.com.au/sport/sailing/bell-v-beck-the-rivalry-driving-this-year-s-sydney-to-hobart-favourites-20261226-p61ok9.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+            "date": "26 Dec, 05:33 AEDT",
+            "publishedAt": "2026-12-25T18:33:00.000Z",
+            "summary": "This year’s 81st Sydney to Hobart promises to be the spiciest on the water in years.",
+            "image": "https://static.ffx.io/images/$zoom_0.1765%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/d9c007741dacef3c4dfd5889cd647f00c843d8a0"
           },
           {
             "id": "au-02-9",
-            "title": "Loved the first Harry Potter film? The new show does it better",
-            "url": "https://www.smh.com.au/culture/tv-and-radio/harry-potter-hbo-series-review-philosophers-stone-live-up-to-hype-20261225-p61odo.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
-            "date": "25 Dec, 19:00 AEDT",
-            "publishedAt": "2026-12-25T08:00:00.000Z",
-            "summary": "The story of the boy wizard has been given new life in this laugh-out-loud and moving adaptation.",
-            "image": "https://static.ffx.io/images/$zoom_1.0677841435185185%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_546%2C$y_38/t_crop_custom/q_86%2Cf_auto/e30632cef92baabd0df23514d71cc6cd2323ac49"
+            "title": "The big world news quiz: 2026 in 26 questions",
+            "url": "https://www.smh.com.au/world/oceania/the-big-world-news-quiz-2026-in-26-questions-20261226-p61mgn.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+            "date": "26 Dec, 05:30 AEDT",
+            "publishedAt": "2026-12-25T18:30:00.000Z",
+            "summary": "How much attention did you pay to the big – and small – stories this year? Try our quiz and test your total recall of another year’s hectic planetary…",
+            "image": "https://static.ffx.io/images/$zoom_0.5516%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_52/t_crop_custom/q_86%2Cf_auto/678d374dc8ed74189ef7a7b486c419be5a745cc83162464a9f926ebdf5450192"
           },
           {
             "id": "au-02-10",
-            "title": "Rinehart claim on PM’s ‘socialism’ is delusional",
-            "url": "https://www.smh.com.au/national/nsw/rinehart-claim-on-pm-s-socialism-is-delusional-20261225-p61oi4.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
-            "date": "25 Dec, 18:30 AEDT",
-            "publishedAt": "2026-12-25T07:30:00.000Z",
-            "summary": "If she had her way, her primary aims would probably be extensive deregulation and cutting of taxes for high-income earners.",
-            "image": "https://static.ffx.io/images/$zoom_0.3876281112737921%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/88943b705893315c85cb48923e6f2068b1eaa0f105ae9a546c17968ca26d3bdb"
+            "title": "Weird lyrics and Sean Connery lookalikes: How Scotland shaped new year’s",
+            "url": "https://www.smh.com.au/lifestyle/life-and-relationships/weird-lyrics-and-sean-connery-lookalikes-how-scotland-shaped-new-year-s-20261226-p61n6j.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+            "date": "26 Dec, 05:09 AEDT",
+            "publishedAt": "2026-12-25T18:09:00.000Z",
+            "summary": "Even if you’ve never heard of Hogmanay, you’ve certainly felt its impact.",
+            "image": "https://static.ffx.io/images/$zoom_0.3539%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_109/t_crop_custom/q_86%2Cf_auto/97b6a2527c0bc4c76e51bbedab84b360e1ba3e2f"
           }
         ]
       },
@@ -269,6 +269,24 @@
         "stories": [
           {
             "id": "au-04-1",
+            "title": "Late slip on advertising stickers costs Kings on Christmas Day",
+            "url": "https://www.abc.net.au/news/2026-12-26/nbl-advertising-stickers-gaining-unwanted-attention/107537584",
+            "date": "26 Dec, 08:00 AEDT",
+            "publishedAt": "2026-12-25T21:00:55.000Z",
+            "summary": "Sydney coach Brian Goorjian has said he cannot recall a time in his long association with the NBL when on-court advertising stickers have been so problematic.",
+            "image": "https://live-production.wcms.abc-cdn.net.au/3586ab5eccacbeaf6958f2a4a69d892c?impolicy=wcms_crop_resize&cropH=1688&cropW=3000&xPos=0&yPos=156&width=862&height=485"
+          },
+          {
+            "id": "au-04-2",
+            "title": "Clarence Munyai, South African champ and Enhanced Games runner, dies aged 28",
+            "url": "https://www.abc.net.au/news/2026-12-26/clarence-munyai-sprinter-dies-aged-28/107537544",
+            "date": "26 Dec, 06:59 AEDT",
+            "publishedAt": "2026-12-25T19:59:46.000Z",
+            "summary": "Clarence Munyai, South Africa's national 200-metre record holder, has died at the age of 28, according to his family.",
+            "image": "https://live-production.wcms.abc-cdn.net.au/1e7e6f21ea9e3c3b4c25f98b4ebdc1b7?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=260&width=862&height=485"
+          },
+          {
+            "id": "au-04-3",
             "title": "Cummins and Hazlewood return for Boxing Day Test",
             "url": "https://www.abc.net.au/news/2026-12-25/boxing-day-test-australia-vs-new-zealand/107534772",
             "date": "25 Dec, 10:13 AEDT",
@@ -277,7 +295,7 @@
             "image": "https://live-production.wcms.abc-cdn.net.au/3f3c1b2b4d2b5f3b18d251ff5f5e7cd4?impolicy=wcms_crop_resize&cropH=1665&cropW=2960&xPos=0&yPos=169&width=862&height=485"
           },
           {
-            "id": "au-04-2",
+            "id": "au-04-4",
             "title": "Friendships, fathers and sons – Caliban's Sydney-Hobart journey",
             "url": "https://www.abc.net.au/news/2026-12-25/friendships-fathers-sons-caliban-sydney-hobart-journey/107458142",
             "date": "25 Dec, 05:30 AEDT",
@@ -286,7 +304,7 @@
             "image": "https://live-production.wcms.abc-cdn.net.au/1d7b70ea7019d41f67d46da0581a7875?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=801&width=862&height=485"
           },
           {
-            "id": "au-04-3",
+            "id": "au-04-5",
             "title": "How to watch and follow Australia and New Zealand in the Boxing Day Test",
             "url": "https://www.abc.net.au/news/2026-12-25/australia-new-zealand-boxing-day-test-melbourne-how-to-watch/107527480",
             "date": "25 Dec, 05:30 AEDT",
@@ -295,7 +313,7 @@
             "image": "https://live-production.wcms.abc-cdn.net.au/5819b981dd7894a1a0088695181f7aa8?impolicy=wcms_crop_resize&cropH=2541&cropW=4517&xPos=0&yPos=10&width=862&height=485"
           },
           {
-            "id": "au-04-4",
+            "id": "au-04-6",
             "title": "World Cup timeslot too late for young Diamonds fans",
             "url": "https://www.abc.net.au/news/2026-12-24/diamonds-fans-unhappy-about-late-world-cup-matches/107535700",
             "date": "24 Dec, 17:44 AEDT",
@@ -304,7 +322,7 @@
             "image": "https://live-production.wcms.abc-cdn.net.au/376c680e3b8838d301ef4e052f52c43d?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=151&width=862&height=485"
           },
           {
-            "id": "au-04-5",
+            "id": "au-04-7",
             "title": "LeBron says nothing is changing in Nike relationship after Durant split",
             "url": "https://www.abc.net.au/news/2026-12-24/lebron-james-nike-deal-pulls-out-futures-basketball-league/107535430",
             "date": "24 Dec, 15:47 AEDT",
@@ -313,7 +331,7 @@
             "image": "https://live-production.wcms.abc-cdn.net.au/9c9bce89f97132cfded7aa078eebeb7c?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=436&width=862&height=485"
           },
           {
-            "id": "au-04-6",
+            "id": "au-04-8",
             "title": "Cummins and Hazlewood pass key training session ahead of Boxing Day",
             "url": "https://www.abc.net.au/news/2026-12-24/cricket-cummins-hazlewood-set-for-boxing-day-return-australia/107535142",
             "date": "24 Dec, 14:34 AEDT",
@@ -322,7 +340,7 @@
             "image": "https://live-production.wcms.abc-cdn.net.au/0b4d06f547d8ccd9692f198a20d76075?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=62&width=862&height=485"
           },
           {
-            "id": "au-04-7",
+            "id": "au-04-9",
             "title": "Modra back behind wheel of same truck involved in tree crash in June",
             "url": "https://www.abc.net.au/news/2026-12-24/tony-modra-family-reflect-on-recovery-since-truck-crash/107534296",
             "date": "24 Dec, 12:21 AEDT",
@@ -331,31 +349,13 @@
             "image": "https://live-production.wcms.abc-cdn.net.au/6fbce3250d10a5b2f6bc1e62593fc66d?impolicy=wcms_crop_resize&cropH=608&cropW=1080&xPos=0&yPos=290&width=862&height=485"
           },
           {
-            "id": "au-04-8",
+            "id": "au-04-10",
             "title": "Retired UFC fighter Dustin Poirier reveals 'irreversible' brain damage",
             "url": "https://www.abc.net.au/news/2026-12-24/retired-ufc-star-dustin-poirier-reveals-brain-damage/107534514",
             "date": "24 Dec, 11:38 AEDT",
             "publishedAt": "2026-12-24T00:38:00.000Z",
             "summary": "Former UFC interim lightweight champion Dustin Poirier reveals he has permanent brain damage.",
             "image": "https://live-production.wcms.abc-cdn.net.au/1996065c4f94556086f69b922a9524aa?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=260&width=862&height=485"
-          },
-          {
-            "id": "au-04-9",
-            "title": "Ronaldo penalty helps Postecoglou win another trophy",
-            "url": "https://www.abc.net.au/news/2026-12-24/cristiano-ronaldo-scores-in-saudi-super-cup/107534076",
-            "date": "24 Dec, 07:42 AEDT",
-            "publishedAt": "2026-12-23T20:42:08.000Z",
-            "summary": "Australian manager Ange Postecoglou wins his first trophy in Saudi Arabia as Al Nassr claims the Saudi Super Cup.",
-            "image": "https://live-production.wcms.abc-cdn.net.au/a2f7bf1e2bc2061c1d144ceeeda972a9?impolicy=wcms_crop_resize&cropH=2250&cropW=4000&xPos=0&yPos=260&width=862&height=485"
-          },
-          {
-            "id": "au-04-10",
-            "title": "Steve Smith signs deal worth reported $1.1m in Pakistan Super League",
-            "url": "https://www.abc.net.au/news/2026-12-24/steve-smith-multan-sultans-pakistan-super-league/107534042",
-            "date": "24 Dec, 07:26 AEDT",
-            "publishedAt": "2026-12-23T20:26:10.000Z",
-            "summary": "Pakistan Super League franchise Multan Sultans have announced the retention of Australian batter Steve Smith, making him their third direct signing ahead of…",
-            "image": "https://live-production.wcms.abc-cdn.net.au/316fb048091488170ff347336745bdb7?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=260&width=862&height=485"
           }
         ]
       },
@@ -367,93 +367,93 @@
         "stories": [
           {
             "id": "au-05-1",
-            "title": "Downed object was likely Russian cruise missile, Finnish president says",
+            "title": "Finland says it shot down ‘likely’ Russian cruise missile, reports new airspace violation",
             "url": "https://www.theage.com.au/world/europe/downed-object-was-likely-russian-cruise-missile-finnish-president-says-20261226-p61osq.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
-            "date": "26 Dec, 03:27 AEDT",
-            "publishedAt": "2026-12-25T16:27:45.000Z",
-            "summary": "Alexander Stubb said the incident was “very serious and exceptional” but that there was no reason to believe it was a “deliberate directed act against Finland,…",
+            "date": "26 Dec, 09:02 AEDT",
+            "publishedAt": "2026-12-25T22:02:30.000Z",
+            "summary": "President Alexander Stubb said the incident was “very serious and exceptional” but that there was no reason to believe it was a “deliberate directed act…",
             "image": "https://static.ffx.io/images/$zoom_0.4075%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/b9bb0e31e209216d764caba17c297335a177ac79"
           },
           {
             "id": "au-05-2",
-            "title": "King warns against tech ‘eclipse’ of humanity in Christmas message",
-            "url": "https://www.theage.com.au/world/europe/queen-camilla-to-miss-christmas-church-service-due-to-illness-20261225-p61osk.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
-            "date": "26 Dec, 02:31 AEDT",
-            "publishedAt": "2026-12-25T15:31:09.000Z",
-            "summary": "Earlier, Charles led other members of the royal family in a festive Christmas Day church service, but Queen Camilla was absent due to flu.",
-            "image": "https://static.ffx.io/images/$zoom_0.5515625%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_88/t_crop_custom/q_86%2Cf_auto/9c73b212ea8e00f289bb08932dbb803762bd285f171b084972fd62faf26a14e7"
+            "title": "King Charles warns of AI rise in Christmas message",
+            "url": "https://www.theage.com.au/national/king-charles-warns-of-ai-rise-in-christmas-message-20261226-p61osy.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+            "date": "26 Dec, 08:02 AEDT",
+            "publishedAt": "2026-12-25T21:02:43.000Z",
+            "summary": "King Charles has delivered his Christmas message, issuing a powerful warning about the rise of artificial intelligence.",
+            "image": "https://static.ffx.io/images/$width_800%2C$height_450/t_crop_fill/q_86%2Cf_jpg/dfe75b7eeff06f699eaf9b8ceb4283b3b615eab4"
           },
           {
             "id": "au-05-3",
-            "title": "Test your general knowledge with the Good Weekend kid’s quiz",
-            "url": "https://www.theage.com.au/national/test-your-general-knowledge-with-the-good-weekend-kid-s-quiz-20261225-p61khc.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
-            "date": "25 Dec, 23:59 AEDT",
-            "publishedAt": "2026-12-25T12:59:00.000Z",
-            "summary": "Trivia buffs: can you get a perfect score in the interactive superquiz?",
-            "image": "https://static.ffx.io/images/$zoom_1%2C$multiply_0.3720%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/17dd72aee13e8e2638695481b5ea1f02aea58a2eb7d8372ac555d4b57aac1ccb"
+            "title": "Clean-up underway after wild NSW Christmas weather",
+            "url": "https://www.theage.com.au/national/clean-up-underway-after-wild-nsw-christmas-weather-20261226-p61osw.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+            "date": "26 Dec, 07:56 AEDT",
+            "publishedAt": "2026-12-25T20:56:25.000Z",
+            "summary": "A major clean-up is underway across NSW after wild weather lashed the state.",
+            "image": "https://static.ffx.io/images/$width_800%2C$height_450/t_crop_fill/q_86%2Cf_jpg/5b60204555b988707f608e8169e7a21aae08b057"
           },
           {
             "id": "au-05-4",
-            "title": "Rough start for Wilson government’s agenda",
-            "url": "https://www.theage.com.au/national/victoria/rough-start-for-wilson-government-s-agenda-20261225-p61org.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
-            "date": "25 Dec, 20:00 AEDT",
-            "publishedAt": "2026-12-25T09:00:00.000Z",
-            "summary": "Readers react to the legislative agenda moved by Jess Wilson in the past week.",
-            "image": "https://static.ffx.io/images/$zoom_0.3363%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_35%2C$y_0/t_crop_custom/q_86%2Cf_auto/b5c262e8c769d8158588228db0c765c6f6cc8c36"
+            "title": "Australians to spend record amount in Boxing Day sales",
+            "url": "https://www.theage.com.au/national/australians-to-spend-record-amount-in-boxing-day-sales-20261226-p61osx.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+            "date": "26 Dec, 07:56 AEDT",
+            "publishedAt": "2026-12-25T20:56:25.000Z",
+            "summary": "Australians are set to spend a record-breaking amount during the Boxing Day sales, amid an ongoing wave of cyberattacks.",
+            "image": "https://static.ffx.io/images/$width_800%2C$height_450/t_crop_fill/q_86%2Cf_jpg/90db5044d8a30cbbaef761d22043fd508a2f0c36"
           },
           {
             "id": "au-05-5",
-            "title": "Pharmacy prescribing, AI management: The new courses at Sydney’s universities in 2027",
-            "url": "https://www.theage.com.au/national/nsw/pharmacy-prescribing-ai-management-the-new-courses-at-sydney-s-universities-in-2027-20261225-p61i1q.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
-            "date": "25 Dec, 19:30 AEDT",
-            "publishedAt": "2026-12-25T08:30:00.000Z",
-            "summary": "The seismic impact of AI and the tightening of student numbers have forced universities to revamp course offerings for next year.",
-            "image": "https://static.ffx.io/images/$zoom_0.496114417989418%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_31%2C$y_774/t_crop_custom/q_86%2Cf_auto/11b523a610d845735483b6c8e7f5025f6f5dc7968552399a87fb71b436a9752f"
+            "title": "Boxing Day storms could trigger evacuations, further floods after wild Christmas weather",
+            "url": "https://www.theage.com.au/national/nsw/one-shower-after-another-sydney-braces-for-sodden-christmas-as-winds-lash-coastline-20261225-p61or0.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+            "date": "26 Dec, 07:32 AEDT",
+            "publishedAt": "2026-12-25T20:32:23.000Z",
+            "summary": "The wild weather could wreak further havoc on Boxing Day, as emergency crews warned South Coast residents might have to flee their homes.",
+            "image": "https://static.ffx.io/images/$zoom_0.26475%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_110/t_crop_custom/q_86%2Cf_auto/c983654205162da724d3700cea827919b66db513"
           },
           {
             "id": "au-05-6",
-            "title": "Fragile ceasefire between Russia and Ukraine appears to hold",
-            "url": "https://www.theage.com.au/world/fragile-ceasefire-between-russia-and-ukraine-appears-to-hold-20261225-p61osj.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
-            "date": "25 Dec, 19:03 AEDT",
-            "publishedAt": "2026-12-25T08:03:18.000Z",
-            "summary": "Ukrainian President Volodymyr Zelensky has proposed a two-week continuous ceasefire between Russia and Ukraine as a two-day Christmas ceasefire appears to be…",
-            "image": "https://static.ffx.io/images/$width_800%2C$height_450/t_crop_fill/q_86%2Cf_jpg/07b60026aca31e03034a7324b0a170b7212fb04d"
+            "title": "‘We’ve taken all that DNA’: How Twiggy Forrest is using F1 know-how to try to save the planet",
+            "url": "https://www.theage.com.au/environment/climate-change/we-ve-taken-all-that-dna-how-twiggy-forrest-is-using-f1-know-how-to-try-to-save-the-planet-20261226-p61lom.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+            "date": "26 Dec, 06:00 AEDT",
+            "publishedAt": "2026-12-25T19:00:00.000Z",
+            "summary": "Fortescue’s mining operations burn a billion litres of diesel a year. To change that, the company brought in specialists with an unlikely pedigree.",
+            "image": "https://static.ffx.io/images/$zoom_0.2541%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_108/t_crop_custom/q_86%2Cf_auto/f393218be1ef2a3835abe79495b5e15c46ea1932"
           },
           {
             "id": "au-05-7",
-            "title": "Sydney hit by wild Christmas Day weather",
-            "url": "https://www.theage.com.au/national/sydney-hit-by-wild-christmas-day-weather-20261225-p61osi.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
-            "date": "25 Dec, 19:01 AEDT",
-            "publishedAt": "2026-12-25T08:01:55.000Z",
-            "summary": "Some of Sydney’s most popular beaches were closed on Christmas Day as dangerous surf and weather lashed the NSW coast.",
-            "image": "https://static.ffx.io/images/$width_800%2C$height_450/t_crop_fill/q_86%2Cf_jpg/78332eace66d9bc93e68dc8258688f19fdfb80af"
+            "title": "Can Albanese recover from this slump? History and the polls have an answer",
+            "url": "https://www.theage.com.au/politics/federal/can-albanese-recover-from-this-slump-history-and-the-polls-have-an-answer-20261226-p61ncg.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+            "date": "26 Dec, 05:33 AEDT",
+            "publishedAt": "2026-12-25T18:33:16.000Z",
+            "summary": "Anthony Albanese and Labor are on the skids in the polls. History suggests there may be time to turn it around.",
+            "image": "https://static.ffx.io/images/$zoom_0.5171%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/3246710069a39b063f5545c18495ec2f4d7b0cd29eaa4460f64f5c0daff67cb1"
           },
           {
             "id": "au-05-8",
-            "title": "MCG prepares for Boxing Day blockbuster",
-            "url": "https://www.theage.com.au/national/mcg-prepares-for-boxing-day-blockbuster-20261225-p61osh.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
-            "date": "25 Dec, 19:01 AEDT",
-            "publishedAt": "2026-12-25T08:01:16.000Z",
-            "summary": "While much of the country celebrates Christmas, the MCG has been busy preparing for a Boxing Day blockbuster.",
-            "image": "https://static.ffx.io/images/$width_800%2C$height_450/t_crop_fill/q_86%2Cf_jpg/ff1fd0741bd7c12279d2b3ce86c02e761095d5a6"
+            "title": "Bell v Beck: The rivalry driving this year’s Sydney to Hobart favourites",
+            "url": "https://www.theage.com.au/sport/sailing/bell-v-beck-the-rivalry-driving-this-year-s-sydney-to-hobart-favourites-20261226-p61ok9.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+            "date": "26 Dec, 05:33 AEDT",
+            "publishedAt": "2026-12-25T18:33:00.000Z",
+            "summary": "This year’s 81st Sydney to Hobart promises to be the spiciest on the water in years.",
+            "image": "https://static.ffx.io/images/$zoom_0.1765%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/d9c007741dacef3c4dfd5889cd647f00c843d8a0"
           },
           {
             "id": "au-05-9",
-            "title": "Bodies of two men missing in Tasmania boat accident found as death toll rises to five",
-            "url": "https://www.theage.com.au/national/bodies-of-two-men-missing-in-tasmania-boat-accident-found-as-death-toll-rises-to-five-20261225-p61os0.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
-            "date": "25 Dec, 19:00 AEDT",
-            "publishedAt": "2026-12-25T08:00:54.000Z",
-            "summary": "Police have found the bodies of two men missing after a boating accident off the Tasmanian coast, bringing the total confirmed dead to five.",
-            "image": "https://static.ffx.io/images/$width_800%2C$height_450/t_crop_fill/q_86%2Cf_jpg/4e95f546130c1d8e1c5e28bef199453b57c2cded"
+            "title": "The big world news quiz: 2026 in 26 questions",
+            "url": "https://www.theage.com.au/world/oceania/the-big-world-news-quiz-2026-in-26-questions-20261226-p61mgn.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+            "date": "26 Dec, 05:30 AEDT",
+            "publishedAt": "2026-12-25T18:30:00.000Z",
+            "summary": "How much attention did you pay to the big – and small – stories this year? Try our quiz and test your total recall of another year’s hectic planetary…",
+            "image": "https://static.ffx.io/images/$zoom_0.5516%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_52/t_crop_custom/q_86%2Cf_auto/678d374dc8ed74189ef7a7b486c419be5a745cc83162464a9f926ebdf5450192"
           },
           {
             "id": "au-05-10",
-            "title": "Loved the first Harry Potter film? The new show does it better",
-            "url": "https://www.theage.com.au/culture/tv-and-radio/harry-potter-hbo-series-review-philosophers-stone-live-up-to-hype-20261225-p61odo.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
-            "date": "25 Dec, 19:00 AEDT",
-            "publishedAt": "2026-12-25T08:00:00.000Z",
-            "summary": "The story of the boy wizard has been given new life in this laugh-out-loud and moving adaptation.",
-            "image": "https://static.ffx.io/images/$zoom_1.0677841435185185%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_546%2C$y_38/t_crop_custom/q_86%2Cf_auto/e30632cef92baabd0df23514d71cc6cd2323ac49"
+            "title": "Weird lyrics and Sean Connery lookalikes: How Scotland shaped new year’s",
+            "url": "https://www.theage.com.au/lifestyle/life-and-relationships/weird-lyrics-and-sean-connery-lookalikes-how-scotland-shaped-new-year-s-20261226-p61n6j.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+            "date": "26 Dec, 05:09 AEDT",
+            "publishedAt": "2026-12-25T18:09:00.000Z",
+            "summary": "Even if you’ve never heard of Hogmanay, you’ve certainly felt its impact.",
+            "image": "https://static.ffx.io/images/$zoom_0.3539%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_109/t_crop_custom/q_86%2Cf_auto/97b6a2527c0bc4c76e51bbedab84b360e1ba3e2f"
           }
         ]
       },
@@ -565,24 +565,15 @@
         "stories": [
           {
             "id": "world-01-1",
-            "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
-            "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-            "date": "26 Dec, 24:03 AEDT",
-            "publishedAt": "2026-12-25T13:03:48.000Z",
-            "summary": "Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires.",
-            "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/972d/live/811d0a00-0059-11f2-a018-bd4753dcd909.png"
+            "title": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
+            "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+            "date": "26 Dec, 08:14 AEDT",
+            "publishedAt": "2026-12-25T21:14:34.000Z",
+            "summary": "The short ceasefire was the first of three brokered by the US earlier this month covering Christmas, the New Year and the Orthodox Christmas.",
+            "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/61da/live/15756a50-008a-11f2-bc93-6998beb19a10.jpg"
           },
           {
             "id": "world-01-2",
-            "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
-            "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
-            "date": "25 Dec, 07:56 AEDT",
-            "publishedAt": "2026-12-24T20:56:02.000Z",
-            "summary": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
-            "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3b83/live/71de7e80-ffe0-11f1-857b-116d6e26972c.jpg"
-          },
-          {
-            "id": "world-01-3",
             "title": "China warns of global economic chaos over US chip law",
             "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
             "date": "26 Dec, 01:01 AEDT",
@@ -591,22 +582,31 @@
             "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg"
           },
           {
-            "id": "world-01-4",
-            "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+            "id": "world-01-3",
+            "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
             "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-            "date": "26 Dec, 03:19 AEDT",
-            "publishedAt": "2026-12-25T16:19:14.000Z",
-            "summary": "The northeast has been hardest hit, and about 1,500 flights are delayed and 350 others cancelled so far.",
+            "date": "26 Dec, 08:15 AEDT",
+            "publishedAt": "2026-12-25T21:15:05.000Z",
+            "summary": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
             "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e839/live/d5a194e0-0065-11f2-a06d-cf1182b337bc.png"
           },
           {
-            "id": "world-01-5",
+            "id": "world-01-4",
             "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
             "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
             "date": "26 Dec, 03:09 AEDT",
             "publishedAt": "2026-12-25T16:09:00.000Z",
             "summary": "The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless.",
             "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d563/live/787cf3c0-005d-11f2-b462-6bbda1ac84cb.jpg"
+          },
+          {
+            "id": "world-01-5",
+            "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+            "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
+            "date": "26 Dec, 06:26 AEDT",
+            "publishedAt": "2026-12-25T19:26:38.000Z",
+            "summary": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.",
+            "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ca2c/live/a98329b0-0091-11f2-ab96-45b32b02d0a2.jpg"
           },
           {
             "id": "world-01-6",
@@ -628,30 +628,30 @@
           },
           {
             "id": "world-01-8",
-            "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
-            "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
-            "date": "26 Dec, 04:00 AEDT",
-            "publishedAt": "2026-12-25T17:00:53.000Z",
-            "summary": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.",
-            "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/df51/live/64baff90-007f-11f2-9fe4-03042059f9c8.jpg"
+            "title": "DR Congo floods kill at least 115 in Kinshasa",
+            "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
+            "date": "25 Dec, 10:14 AEDT",
+            "publishedAt": "2026-12-24T23:14:26.000Z",
+            "summary": "Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say.",
+            "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/18ac/live/65202da0-0009-11f2-83aa-1be806eb3ef7.jpg"
           },
           {
             "id": "world-01-9",
-            "title": "Belgium's king uses Christmas message to call for end to political crisis",
-            "url": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
-            "date": "25 Dec, 03:58 AEDT",
-            "publishedAt": "2026-12-24T16:58:08.000Z",
-            "summary": "King Philippe accuses \"partisan interests\" of prevailing over \"the common good\" in his speech following the resignation of the prime minister.",
-            "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1155/live/9e1df120-ffb2-11f1-8339-b1ccc0a8b0b9.jpg"
-          },
-          {
-            "id": "world-01-10",
             "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
             "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
             "date": "25 Dec, 07:54 AEDT",
             "publishedAt": "2026-12-24T20:54:43.000Z",
             "summary": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.",
             "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c6f8/live/525d6c80-ffd4-11f1-857b-116d6e26972c.jpg"
+          },
+          {
+            "id": "world-01-10",
+            "title": "Sale of Meta smart glasses banned in Netherlands",
+            "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+            "date": "25 Dec, 03:40 AEDT",
+            "publishedAt": "2026-12-24T16:40:54.000Z",
+            "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
+            "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a21/live/09aacc20-ff9e-11f1-857b-116d6e26972c.jpg"
           }
         ]
       },
@@ -663,15 +663,24 @@
         "stories": [
           {
             "id": "world-02-1",
+            "title": "King Charles Warns of A.I. Dangers in Christmas Address",
+            "url": "https://www.nytimes.com/2026/12/25/world/europe/king-charles-christmas-message.html",
+            "date": "26 Dec, 06:26 AEDT",
+            "publishedAt": "2026-12-25T19:26:08.000Z",
+            "summary": "The British monarch, in an eight-minute speech, said that technology should never “eclipse the brightest flame of all, that light of humanity within us.”",
+            "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25int-uk-king-message-tlkh/25int-uk-king-message-tlkh-mediumSquareAt3X.jpg"
+          },
+          {
+            "id": "world-02-2",
             "title": "Finland Says Downed Object Was ‘Likely’ a Russian Cruise Missile",
             "url": "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html",
-            "date": "26 Dec, 03:17 AEDT",
-            "publishedAt": "2026-12-25T16:17:26.000Z",
+            "date": "26 Dec, 04:47 AEDT",
+            "publishedAt": "2026-12-25T17:47:16.000Z",
             "summary": "President Alexander Stubb said this did not seem to be a deliberate attack. It was not the first time the Russia-Ukraine war has spilled over into other…",
             "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25int-finland-missile-01-fbhc/25int-finland-missile-01-fbhc-mediumSquareAt3X.jpg"
           },
           {
-            "id": "world-02-2",
+            "id": "world-02-3",
             "title": "The Priest Who Became a D.J.",
             "url": "https://www.nytimes.com/2026/12/25/world/europe/priest-dj.html",
             "date": "25 Dec, 21:00 AEDT",
@@ -680,7 +689,7 @@
             "image": "https://static01.nyt.com/images/2026/12/14/multimedia/00int-Portugal-DJ-01-fpgw/00int-Portugal-DJ-01-fpgw-mediumSquareAt3X.jpg"
           },
           {
-            "id": "world-02-3",
+            "id": "world-02-4",
             "title": "Japan Will Pay 50 Percent More for U.S. Troop Presence",
             "url": "https://www.nytimes.com/2026/12/25/world/asia/japan-us-american-military-troops.html",
             "date": "25 Dec, 17:48 AEDT",
@@ -689,7 +698,7 @@
             "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25int-japan-us-troops-bmlz/25int-japan-us-troops-bmlz-mediumSquareAt3X.jpg"
           },
           {
-            "id": "world-02-4",
+            "id": "world-02-5",
             "title": "Blasts in Serbia Send Message to Russia’s Onetime Friends: No One Is Safe",
             "url": "https://www.nytimes.com/2026/12/25/world/europe/serbia-blasts-russia-armenia-moldova.html",
             "date": "25 Dec, 16:01 AEDT",
@@ -698,7 +707,7 @@
             "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25in-russia-new-cpzh/25in-russia-new-cpzh-mediumSquareAt3X.jpg"
           },
           {
-            "id": "world-02-5",
+            "id": "world-02-6",
             "title": "Pope Leo, at Christmas, Tells Humanity to ‘Rediscover the Meaning of Life’",
             "url": "https://www.nytimes.com/2026/12/25/world/europe/pope-leo-christmas-speech.html",
             "date": "26 Dec, 02:50 AEDT",
@@ -707,7 +716,7 @@
             "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25int-pope-xmas-qhbv/25int-pope-xmas-qhbv-mediumSquareAt3X.jpg"
           },
           {
-            "id": "world-02-6",
+            "id": "world-02-7",
             "title": "London’s Biggest Christmas Tradition Is Turning Everything Off",
             "url": "https://www.nytimes.com/2026/12/25/world/europe/london-christmas-shutdown.html",
             "date": "26 Dec, 24:12 AEDT",
@@ -716,7 +725,7 @@
             "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25xp-london-xmas-qtfp/25xp-london-xmas-qtfp-mediumSquareAt3X.jpg"
           },
           {
-            "id": "world-02-7",
+            "id": "world-02-8",
             "title": "Weary of Disasters, Nepal’s Flood Victims Try to Rebuild. Again.",
             "url": "https://www.nytimes.com/2026/12/25/world/asia/nepal-floods-refugees-aid.html",
             "date": "25 Dec, 16:01 AEDT",
@@ -725,7 +734,7 @@
             "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23int-nepal-recovery-01-hkmw/23int-nepal-recovery-01-hkmw-mediumSquareAt3X.jpg"
           },
           {
-            "id": "world-02-8",
+            "id": "world-02-9",
             "title": "Want a Deal on a Seized Car? A Narco-Linked Hotel? This Auction Is for You.",
             "url": "https://www.nytimes.com/2026/12/25/world/americas/mexico-narco-auction.html",
             "date": "25 Dec, 21:01 AEDT",
@@ -734,22 +743,13 @@
             "image": ""
           },
           {
-            "id": "world-02-9",
+            "id": "world-02-10",
             "title": "At a Mass Burial Site in Nepal, Some Families are Finding Closure",
             "url": "https://www.nytimes.com/2026/12/25/world/asia/nepal-floods-bodies-dna.html",
             "date": "25 Dec, 16:01 AEDT",
             "publishedAt": "2026-12-25T05:01:25.000Z",
             "summary": "The grim task of identifying the thousands of people killed by the catastrophic August flooding continues as many still wait for news of lost loved ones.",
             "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23int-nepal-dna-01-hvtc/23int-nepal-dna-01-hvtc-mediumSquareAt3X.jpg"
-          },
-          {
-            "id": "world-02-10",
-            "title": "Feuds and a Fortune: A French Fry Heiress Takes the Family Firm to Court",
-            "url": "https://www.nytimes.com/2026/12/25/world/canada/eleanor-mccain-court-new-brunswick.html",
-            "date": "25 Dec, 21:01 AEDT",
-            "publishedAt": "2026-12-25T10:01:22.000Z",
-            "summary": "McCain Foods, the world’s largest maker of French fries, is mired in a bitter legal dispute brought by a daughter who wants to exit the family business.",
-            "image": "https://static01.nyt.com/images/2026/12/25/world/25int-canada-mccain/25int-canada-mccain-mediumSquareAt3X.jpg"
           }
         ]
       },
@@ -761,92 +761,92 @@
         "stories": [
           {
             "id": "world-03-1",
-            "title": "Suspected AI hack compromises data of 860,000 travellers to South Korea",
-            "url": "https://www.aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea?traffic_source=rss",
-            "date": "26 Dec, 03:09 AEDT",
-            "publishedAt": "2026-12-25T16:09:27.000Z",
-            "summary": "Authorities investigate large data breach affecting names, birth dates, and passport details of travellers.",
-            "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b2e797fc0e7-1798207871.jpg?resize=1200%2C675"
+            "title": "UK homeless remain on streets despite PM’s festive pledge",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/aje-onl-nf_uk-homeless-remain-on-streets-despite-pms-pledge-251226?traffic_source=rss",
+            "date": "26 Dec, 07:56 AEDT",
+            "publishedAt": "2026-12-25T20:56:10.000Z",
+            "summary": "People sleeping rough remain in the UK despite Andy Burnham’s pledge to offer a route off the streets by Christmas Day.",
+            "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798232157.jpg?resize=1920%2C1080&quality=80"
           },
           {
             "id": "world-03-2",
-            "title": "Europe’s far right says it is saving Christmas; but from whom?",
-            "url": "https://www.aljazeera.com/news-analysis/2026/12/25/europes-far-right-says-it-is-saving-christmas-but-from-whom?traffic_source=rss",
-            "date": "26 Dec, 02:11 AEDT",
-            "publishedAt": "2026-12-25T15:11:51.000Z",
-            "summary": "From carols to nativity scenes, Christian symbols are being turned into a political badge, analysts say.",
-            "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b2e0f6a2b-1798180714.jpg?resize=1920%2C1440"
+            "title": "Christmas gifts bring cheer to children with Ebola in DR Congo",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/christmas-gifts-bring-cheer-to-children-with-ebola-in-dr-congo?traffic_source=rss",
+            "date": "26 Dec, 07:51 AEDT",
+            "publishedAt": "2026-12-25T20:51:52.000Z",
+            "summary": "Christmas gifts brought joy to children receiving Ebola treatment in eastern DR Congo.",
+            "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798231804.jpg?resize=1920%2C1080&quality=80"
           },
           {
             "id": "world-03-3",
-            "title": "Finland says it likely shot down an armed Russian cruise missile",
-            "url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss",
-            "date": "26 Dec, 02:10 AEDT",
-            "publishedAt": "2026-12-25T15:10:00.000Z",
-            "summary": "Finland summons Russia’s ambassador as its president says there is no evidence the country was deliberately targeted.",
-            "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-25T112831Z_1875917162_RC2QDPAZCQN9_RTRMADP_3_UKRAINE-CRISIS-FINLAND-RUSSIA-1798205996.jpg?resize=1920%2C1440"
+            "title": "Ukrainians fear renewed attacks as Christmas ceasefire ends",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss",
+            "date": "26 Dec, 07:18 AEDT",
+            "publishedAt": "2026-12-25T20:18:38.000Z",
+            "summary": "Christmas brought a brief US-brokered pause in fighting in Ukraine’s major cities.",
+            "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798229693.jpg?resize=1920%2C1080&quality=80"
           },
           {
             "id": "world-03-4",
-            "title": "Supply chain ‘chaos’: China warns US against signing export bill",
-            "url": "https://www.aljazeera.com/economy/2026/12/25/supply-chain-chaos-china-warns-us-against-signing-export-bill?traffic_source=rss",
-            "date": "26 Dec, 02:02 AEDT",
-            "publishedAt": "2026-12-25T15:02:20.000Z",
-            "summary": "Beijing says the US export control bill risks creating chaos in international industrial and supply chains.",
-            "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2e860c8a37-1798211084.jpg?resize=1920%2C1440"
+            "title": "As Trump again threatens Iran, what are the war’s prospects in 2027?",
+            "url": "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027?traffic_source=rss",
+            "date": "26 Dec, 07:12 AEDT",
+            "publishedAt": "2026-12-25T20:12:52.000Z",
+            "summary": "A likely breakthrough in diplomacy and more negative impacts on global energy trade are some of the predictions.",
+            "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2de5ac44b5d-1798170028.jpg?resize=1920%2C1440"
           },
           {
             "id": "world-03-5",
-            "title": "Pope Leo laments suffering in Gaza, Sudan, Ukraine in Christmas blessing",
-            "url": "https://www.aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing?traffic_source=rss",
-            "date": "26 Dec, 01:29 AEDT",
-            "publishedAt": "2026-12-25T14:29:32.000Z",
-            "summary": "The pope also decries the threat of AI and people's 'thirst for profit and success' instead of building together.",
-            "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2e696cc64c-1798203756.jpg?resize=1920%2C1440"
+            "title": "Pakistan shuts Al Jazeera bureau in Islamabad",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pakistan-shuts-al-jazeera-bureau-in-islamabad?traffic_source=rss",
+            "date": "26 Dec, 06:45 AEDT",
+            "publishedAt": "2026-12-25T19:45:43.000Z",
+            "summary": "CCTV captures security officials taking part in the closure of Al Jazeera’s Islamabad bureau.",
+            "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798227785.jpg?resize=1920%2C1080&quality=80"
           },
           {
             "id": "world-03-6",
-            "title": "China launches remote-sensing satellites",
-            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/china-launches-remote-sensing-satellites?traffic_source=rss",
-            "date": "26 Dec, 01:28 AEDT",
-            "publishedAt": "2026-12-25T14:28:11.000Z",
-            "summary": "China launches remote-sensing satellites",
+            "title": "Israeli strikes leave widespread destruction across Gaza",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/israeli-strikes-leave-widespread-destruction-across-gaza?traffic_source=rss",
+            "date": "26 Dec, 06:15 AEDT",
+            "publishedAt": "2026-12-25T19:15:44.000Z",
+            "summary": "Israeli strikes leave widespread destruction across Gaza",
             "image": ""
           },
           {
             "id": "world-03-7",
-            "title": "Where is Santa: How a wrong phone call started a Christmas tradition",
-            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/where-is-santa-how-a-wrong-phone-call-started-a-christmas-tradition?traffic_source=rss",
-            "date": "26 Dec, 01:15 AEDT",
-            "publishedAt": "2026-12-25T14:15:09.000Z",
-            "summary": "A wrong phone call in 1955 sparked NORAD’s Christmas tradition of tracking Santa that continues to this day.",
+            "title": "Trump says ‘MERRY CHRISTMAS’ while railing against criminals, immigration",
+            "url": "https://www.aljazeera.com/economy/2026/12/25/trump-says-merry-christmas-while-railing-against-criminals-immigration?traffic_source=rss",
+            "date": "26 Dec, 06:12 AEDT",
+            "publishedAt": "2026-12-25T19:12:43.000Z",
+            "summary": "US president touted his administration’s record on crime and deportations while downplaying Republicans’ midterm losses.",
             "image": ""
           },
           {
             "id": "world-03-8",
-            "title": "Russia says ceasefire holding as both sides report thousands of violations",
-            "url": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations?traffic_source=rss",
-            "date": "26 Dec, 24:23 AEDT",
-            "publishedAt": "2026-12-25T13:23:27.000Z",
-            "summary": "Ukraine reports 4,000 kamikaze drones in 24 hours as Russia accuses Kyiv of over 3,000 Christmas truce violations.",
+            "title": "Jerusalem Daily: 74-year-old Palestinian woman assaulted at Israeli base",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/jerusalem-daily-74-year-old-palestinian-woman-assaulted-at-israeli-base?traffic_source=rss",
+            "date": "26 Dec, 05:45 AEDT",
+            "publishedAt": "2026-12-25T18:45:31.000Z",
+            "summary": "Jerusalem Daily: 74-year-old Palestinian woman assaulted at Israeli base",
             "image": ""
           },
           {
             "id": "world-03-9",
-            "title": "Christmas travel disrupted as storms, floods hit US: What’s the latest?",
-            "url": "https://www.aljazeera.com/news/2026/12/25/christmas-travel-disrupted-as-storms-floods-hit-us-whats-the-latest?traffic_source=rss",
-            "date": "25 Dec, 23:38 AEDT",
-            "publishedAt": "2026-12-25T12:38:55.000Z",
-            "summary": "Winter storms threaten holiday celebrations as heavy rain, snow and winds cause flight disruptions and flood roads.",
+            "title": "Al Jazeera ‘strongly condemns’ Pakistan move to close its Islamabad bureau",
+            "url": "https://www.aljazeera.com/news/2026/12/25/al-jazeera-condemns-pakistan-decision-to-close-its-islamabad-bureau?traffic_source=rss",
+            "date": "26 Dec, 05:23 AEDT",
+            "publishedAt": "2026-12-25T18:23:08.000Z",
+            "summary": "Authorities had previously tightened controls for international media outlets.",
             "image": ""
           },
           {
             "id": "world-03-10",
-            "title": "‘Somali refugees can seek other relief options against deportation,’ says U",
-            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/somali-refugees-can-seek-other-relief-options-against-deportation-says-u?traffic_source=rss",
-            "date": "25 Dec, 23:20 AEDT",
-            "publishedAt": "2026-12-25T12:20:19.000Z",
-            "summary": "US immigration lawyer Afia Yunus told Al Jazeera that Somali refugees can still pursue other forms of legal relief.",
+            "title": "How is Iran exporting oil despite the US naval blockade?",
+            "url": "https://www.aljazeera.com/news/2026/12/25/how-is-iran-exporting-oil-despite-the-us-naval-blockade?traffic_source=rss",
+            "date": "26 Dec, 05:18 AEDT",
+            "publishedAt": "2026-12-25T18:18:20.000Z",
+            "summary": "US asserts naval blockade halts Iran's crude exports, while Tehran explores unofficial routes and diversifies exports.",
             "image": ""
           }
         ]
@@ -859,6 +859,69 @@
         "stories": [
           {
             "id": "world-05-1",
+            "title": "'They hang up and cancel the ride': Why getting around is still a struggle for people with disabilities",
+            "url": "https://www.channelnewsasia.com/singapore/disabilities-transport-accessibility-ride-hailing-taxis-private-hire-drivers-fares-6735531",
+            "date": "26 Dec, 09:00 AEDT",
+            "publishedAt": "2026-12-25T22:00:00.000Z",
+            "summary": "A recent government report found that satisfaction with point-to-point transport has declined among people with disabilities, with those who spoke to CNA…",
+            "image": "https://dam.mediacorp.sg/image/upload/s--_1niEjVE--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2021-08:cna,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/24/pwd_transport_010.JPG?itok=8tYjCV-n"
+          },
+          {
+            "id": "world-05-2",
+            "title": "Powered by wind, crafted by hand – inside Singapore's jong boat racing scene",
+            "url": "https://www.channelnewsasia.com/cna-insider/in-pixels/jong-boat-racing-singapore-tradition-heritage-6729186",
+            "date": "26 Dec, 09:00 AEDT",
+            "publishedAt": "2026-12-25T22:00:00.000Z",
+            "summary": "",
+            "image": "https://dam.mediacorp.sg/image/upload/s--SGBLxZmL--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2021-08:cna,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/23/ayt_6283.jpg?itok=IVyeqzHP"
+          },
+          {
+            "id": "world-05-3",
+            "title": "Thailand’s dinosaur kingdom: How prehistoric giants could revive the fortunes of the forgotten northeast",
+            "url": "https://www.channelnewsasia.com/asia/dinosaurs-thailand-fossil-tourism-discovery-6717166",
+            "date": "26 Dec, 09:00 AEDT",
+            "publishedAt": "2026-12-25T22:00:00.000Z",
+            "summary": "Fifty years after Thailand’s first dinosaur discovery, a new wave of fossil finds is drawing international scientific attention and raising hopes for economic…",
+            "image": "https://dam.mediacorp.sg/image/upload/s--5jngm755--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2021-08:cna,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/15/dinosaurs_thailand-21.jpg?itok=JG1tHVZU"
+          },
+          {
+            "id": "world-05-4",
+            "title": "Finland says object it shot down was likely to have been a Russian cruise missile",
+            "url": "https://www.channelnewsasia.com/world/finland-says-object-it-shot-down-was-likely-have-been-russian-cruise-missile-6736951",
+            "date": "26 Dec, 08:36 AEDT",
+            "publishedAt": "2026-12-25T21:36:20.000Z",
+            "summary": "“The risk of unintended escalation is real. Europe must act together to end this war,” President Alexander Stubb says after Finland downs a suspected Russian…",
+            "image": "https://dam.mediacorp.sg/image/upload/s--b8hZEdQi--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-25T113443Z_2_LYNXMPEMBO0AW_RTROPTP_3_FINLAND-SECURITY-DRONE.JPG?itok=h7Kf_DKK"
+          },
+          {
+            "id": "world-05-5",
+            "title": "Sheikh Hasina, Bangladesh's ousted PM, plans to return home despite death sentence",
+            "url": "https://www.channelnewsasia.com/asia/sheikh-hasina-bangladeshs-ousted-pm-plans-return-home-despite-death-sentence-6737071",
+            "date": "26 Dec, 08:04 AEDT",
+            "publishedAt": "2026-12-25T21:04:10.000Z",
+            "summary": "Bangladesh tightens border and airport security as Sheikh Hasina plans a return from India despite a death sentence and fresh unrest fears.",
+            "image": "https://dam.mediacorp.sg/image/upload/s--zesP-tvm--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-25T140235Z_1_LYNXMPEMBO0E9_RTROPTP_3_BANGLADESH-POLITICS-HASINA.JPG?itok=avj691qf"
+          },
+          {
+            "id": "world-05-6",
+            "title": "Pope prays for Gaza, Sudan, Ukraine in Christmas blessing",
+            "url": "https://www.channelnewsasia.com/world/pope-prays-gaza-sudan-ukraine-in-christmas-blessing-6737196",
+            "date": "26 Dec, 07:06 AEDT",
+            "publishedAt": "2026-12-25T20:06:00.000Z",
+            "summary": "Civilian suffering in Gaza, Sudan and Ukraine takes centre stage as Pope Leo XIV uses his Christmas blessing to urge an end to global conflict.",
+            "image": "https://dam.mediacorp.sg/image/upload/s--6LeI91Qr--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/26/2026-12-25t113109z_364642811_rc2zepaylczx_rtrmadp_3_christmas-season-pope.JPG?itok=QmbHMSrF"
+          },
+          {
+            "id": "world-05-7",
+            "title": "King Charles warns AI must not eclipse humanity in Christmas message",
+            "url": "https://www.channelnewsasia.com/world/king-charles-warns-ai-must-not-eclipse-humanity-in-christmas-message-6737186",
+            "date": "26 Dec, 06:17 AEDT",
+            "publishedAt": "2026-12-25T19:17:28.000Z",
+            "summary": "King Charles warns AI can bring “great harm” as well as huge benefits, urging humanity and compassion to outrank technology in his Christmas message.",
+            "image": "https://dam.mediacorp.sg/image/upload/s--J1l7lvdV--/fl_relative,g_south_east,l_one-cms:core:watermark:ap_data-1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/Britain-House-of-Lords_98744.jpg?itok=jB4gutPW"
+          },
+          {
+            "id": "world-05-8",
             "title": "Hackers stole payment data in cyber incident at Italy's Nexi, company blog says",
             "url": "https://www.channelnewsasia.com/business/hackers-stole-payment-data-in-cyber-incident-italys-nexi-company-blog-says-6737161",
             "date": "26 Dec, 03:34 AEDT",
@@ -867,7 +930,7 @@
             "image": "https://dam.mediacorp.sg/image/upload/s--guv2ts6E--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-25T163407Z_1_LYNXMPEMBO0FV_RTROPTP_3_NEXI-IPO.JPG?itok=YcmeYC-U"
           },
           {
-            "id": "world-05-2",
+            "id": "world-05-9",
             "title": "My fourth child is starting Primary 1. I’m more worried but better prepared",
             "url": "https://www.channelnewsasia.com/cna-insider/voices/primary-1-preparation-school-readiness-parenting-6728811",
             "date": "26 Dec, 24:30 AEDT",
@@ -876,76 +939,13 @@
             "image": "https://dam.mediacorp.sg/image/upload/s--vxT67i2g--/c_crop,h_955,w_1698,x_0,y_9/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/23/parenting-primary-1-child-kelly-ang_2.jpg?itok=eJVP3dzH"
           },
           {
-            "id": "world-05-3",
+            "id": "world-05-10",
             "title": "He came home broke after his Game of Thrones venture failed. Now he's bringing fictional worlds to life in Singapore",
             "url": "https://www.channelnewsasia.com/cna-insider/up-close/game-thrones-venture-failed-immersive-gaming-experiences-6714116",
             "date": "26 Dec, 24:30 AEDT",
             "publishedAt": "2026-12-25T13:30:00.000Z",
             "summary": "From a Monopoly-themed wedding to securing licensing deals with major entertainment companies, Mr Lim Yee Hung has found ways to turn his personal passions…",
             "image": "https://dam.mediacorp.sg/image/upload/s--HaIcJ6T_--/c_crop,h_1125,w_2000,x_0,y_182/fl_relative,g_south_east,l_mediacorp:cna:watermark:2021-08:cna,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/16/llt_3278.jpg?itok=9Doet1at"
-          },
-          {
-            "id": "world-05-4",
-            "title": "Japan says data of 300,000 people exposed after cyberattack",
-            "url": "https://www.channelnewsasia.com/east-asia/japan-cyberattack-data-exposed-government-6737026",
-            "date": "25 Dec, 23:29 AEDT",
-            "publishedAt": "2026-12-25T12:29:00.000Z",
-            "summary": "Most of the leaked data consists of people's names and addresses, but 9,000 unique identification numbers as well as 11,000 bank account numbers may have also…",
-            "image": "https://dam.mediacorp.sg/image/upload/s--SaN1PbyM--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-08-21T082200Z_1_LYNXMPEM7K0IF_RTROPTP_3_JAPAN-BOJ.JPG?itok=oKe6jCeP"
-          },
-          {
-            "id": "world-05-5",
-            "title": "SIA flight to Delhi returns to Singapore due to landing gear door issue",
-            "url": "https://www.channelnewsasia.com/singapore/sia-flight-delhi-returns-singapore-due-landing-gear-door-issue-6736996",
-            "date": "25 Dec, 23:04 AEDT",
-            "publishedAt": "2026-12-25T12:04:00.000Z",
-            "summary": "A replacement flight was also delayed after a minor dent was detected on the aircraft's door. Engineers subsequently certified it safe to operate.",
-            "image": "https://dam.mediacorp.sg/image/upload/s---0UEe95A--/c_crop,h_540,w_960,x_0,y_0/f_auto,q_auto/c_fill,g_auto,h_468,w_830/file-photo--airbus-a380-800-aircraft-of-singapore-airlines-takes-off-from-zurich-airport-5_0.jpg?itok=imYAgOZq"
-          },
-          {
-            "id": "world-05-6",
-            "title": "South African sprinter Munyai dies aged 28",
-            "url": "https://www.channelnewsasia.com/sport/south-african-sprinter-munyai-dies-aged-28-6737006",
-            "date": "25 Dec, 22:59 AEDT",
-            "publishedAt": "2026-12-25T11:59:47.000Z",
-            "summary": "",
-            "image": "https://dam.mediacorp.sg/image/upload/s--7dsVLLP4--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-25T115947Z_1_LYNXMPEMBO0C6_RTROPTP_3_OLYMPICS-2020-ATH-M-200M-RND1.JPG?itok=TGA6edkK"
-          },
-          {
-            "id": "world-05-7",
-            "title": "Uzbek president promises banking privatisations and IPOs in 2027",
-            "url": "https://www.channelnewsasia.com/business/uzbek-president-promises-banking-privatisations-and-ipos-in-2027-6736971",
-            "date": "25 Dec, 22:08 AEDT",
-            "publishedAt": "2026-12-25T11:08:10.000Z",
-            "summary": "",
-            "image": "https://dam.mediacorp.sg/image/upload/s--2X_-zqRj--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-25T110810Z_1_LYNXMPEMBO0AP_RTROPTP_3_UZBEKISTAN-FUEL-SHORTAGES.JPG?itok=h68MyDio"
-          },
-          {
-            "id": "world-05-8",
-            "title": "120 evacuated from Teban Gardens HDB block after Christmas morning fire",
-            "url": "https://www.channelnewsasia.com/singapore/teban-gardens-fire-christmas-morning-scdf-6736896",
-            "date": "25 Dec, 21:18 AEDT",
-            "publishedAt": "2026-12-25T10:18:39.000Z",
-            "summary": "Two people who were nearby helped alert residents to the fire and assisted with evacuation efforts before firefighters arrived.",
-            "image": "https://dam.mediacorp.sg/image/upload/s--TjPuVK60--/c_crop,h_759,w_1350,x_0,y_68/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/25/2-panel-composite-30.png?itok=CFxAX0nU"
-          },
-          {
-            "id": "world-05-9",
-            "title": "England's Asa Tribe out of South Africa test series after surgery",
-            "url": "https://www.channelnewsasia.com/sport/englands-asa-tribe-out-south-africa-test-series-after-surgery-6736936",
-            "date": "25 Dec, 21:17 AEDT",
-            "publishedAt": "2026-12-25T10:17:40.000Z",
-            "summary": "",
-            "image": "https://dam.mediacorp.sg/image/upload/s--QsZFX0ts--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-25T101740Z_1_LYNXMPEMBO0A5_RTROPTP_3_CRICKET-TEST-ZAF-ENG.JPG?itok=aqvM9xVr"
-          },
-          {
-            "id": "world-05-10",
-            "title": "Japan residents sue GLP to halt data centre project, first suit against developer",
-            "url": "https://www.channelnewsasia.com/business/japan-residents-sue-glp-halt-data-centre-project-first-suit-against-developer-6736911",
-            "date": "25 Dec, 20:58 AEDT",
-            "publishedAt": "2026-12-25T09:58:25.000Z",
-            "summary": "",
-            "image": "https://dam.mediacorp.sg/image/upload/s--XmZo3wM9--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-25T101128Z_3_LYNXMPEMBO09C_RTROPTP_3_JAPAN-DATACENTRE-GLP-LAWSUIT.JPG?itok=2SmtPQam"
           }
         ]
       },
@@ -957,6 +957,24 @@
         "stories": [
           {
             "id": "world-06-1",
+            "title": "French superstar Wembanyama scores 41 to blast Spurs past Knicks in NBA Finals rematch",
+            "url": "https://www.france24.com/en/sport/20261225-french-superstar-wembanyama-scores-41-blast-spurs-past-knicks-christmas-nba-finals-rematch",
+            "date": "26 Dec, 07:29 AEDT",
+            "publishedAt": "2026-12-25T20:29:56.000Z",
+            "summary": "San Antonio Spurs forward Victor Wembanyama helped his team bar the New York Knicks from a repeat of their victory in June's NBA Finals by scoring 41 points…",
+            "image": "https://s.france24.com/media/display/ab3c2040-00a0-11f2-9ab9-b345180e84f4/w:1024/p:16x9/AP26359692076732.jpg"
+          },
+          {
+            "id": "world-06-2",
+            "title": "Peru's mudslide death toll rises to more than 70, with scores still missing",
+            "url": "https://www.france24.com/en/americas/20261225-death-toll-in-peru-rises-to-73-after-mudslide-triggered-by-heavy-rains",
+            "date": "26 Dec, 05:45 AEDT",
+            "publishedAt": "2026-12-25T18:45:39.000Z",
+            "summary": "The death toll from a mudslide linked to the El Nino weather phenomenon in southeastern Peru rose again Friday to 73, a local official said, with dozens still…",
+            "image": "https://s.france24.com/media/display/60435426-0093-11f2-bb16-c96e65c7c051/w:1024/p:16x9/08b64fcb6d2ec2f7abfcb46217fcd6eaf04d2745.jpg"
+          },
+          {
+            "id": "world-06-3",
             "title": "King Charles III says technology must not 'eclipse' humanity in annual Christmas message",
             "url": "https://www.france24.com/en/europe/20261225-king-charles-iii-technology-must-not-eclipse-humanity-annual-christmas-message",
             "date": "26 Dec, 04:18 AEDT",
@@ -965,7 +983,7 @@
             "image": "https://s.france24.com/media/display/7b29d838-007e-11f2-9128-dda51d11c6f2/w:1024/p:16x9/AP26357626118681.jpg"
           },
           {
-            "id": "world-06-2",
+            "id": "world-06-4",
             "title": "Ex-PM Hasina plans to enter Bangladesh",
             "url": "https://www.france24.com/en/ex-pm-hasina-plans-to-enter-bangladesh",
             "date": "26 Dec, 03:42 AEDT",
@@ -974,7 +992,7 @@
             "image": "https://s.france24.com/media/display/e2af9f76-0081-11f2-bdcd-b345180e84f4/w:1024/p:16x9/EN-20261225-160728-160919-CS.jpg"
           },
           {
-            "id": "world-06-3",
+            "id": "world-06-5",
             "title": "Myanmar: Tense Christmas in Karen region",
             "url": "https://www.france24.com/en/myanmar-tense-christmas-in-karen-region",
             "date": "26 Dec, 01:50 AEDT",
@@ -983,7 +1001,7 @@
             "image": "https://s.france24.com/media/display/3256bb96-0072-11f2-8284-93f4f5b28d02/w:1024/p:16x9/EN-20261225-151113-151318-CS.jpg"
           },
           {
-            "id": "world-06-4",
+            "id": "world-06-6",
             "title": "Finland summons Russian ambassador after 'serious and exceptional' violation of country's airspace",
             "url": "https://www.france24.com/en/europe/20261225-finland-summons-russian-ambassador-after-serious-and-exceptional-violation-of-country-s-airspace",
             "date": "26 Dec, 01:42 AEDT",
@@ -992,7 +1010,7 @@
             "image": "https://s.france24.com/media/display/b1a2b9b8-0068-11f2-beaa-216aed18483f/w:1024/p:16x9/AP26357548306738.jpg"
           },
           {
-            "id": "world-06-5",
+            "id": "world-06-7",
             "title": "Ndjili River overflows banks, causing landslides",
             "url": "https://www.france24.com/en/ndjili-river-overflows-banks-causing-landslides",
             "date": "26 Dec, 24:54 AEDT",
@@ -1001,7 +1019,7 @@
             "image": "https://s.france24.com/media/display/ca8a872e-0065-11f2-a903-216aed18483f/w:1024/p:16x9/EN-20261225-140905-141022-CS.jpg"
           },
           {
-            "id": "world-06-6",
+            "id": "world-06-8",
             "title": "From the ISS to Paris concert halls: Some of the women who made history in 2026",
             "url": "https://www.france24.com/en/culture/20261225-from-the-iss-to-paris-s-concert-halls-some-of-the-women-who-made-history-in-2026",
             "date": "25 Dec, 23:50 AEDT",
@@ -1010,7 +1028,7 @@
             "image": "https://s.france24.com/media/display/16b52a3a-feb0-11f1-ae7b-dda51d11c6f2/w:1024/p:16x9/mxzwovyg.jfif"
           },
           {
-            "id": "world-06-7",
+            "id": "world-06-9",
             "title": "Pope seeks end to humanity's darkness",
             "url": "https://www.france24.com/en/pope-seeks-end-to-humanity-s-darkness",
             "date": "25 Dec, 23:18 AEDT",
@@ -1019,31 +1037,13 @@
             "image": "https://s.france24.com/media/display/0a2ea972-005d-11f2-bfb2-93f4f5b28d02/w:1024/p:16x9/EN-20261225-130157-130658-CS.jpg"
           },
           {
-            "id": "world-06-8",
+            "id": "world-06-10",
             "title": "Santa visits war-torn Goma, DRC",
             "url": "https://www.france24.com/en/santa-visits-war-torn-goma-drc",
             "date": "25 Dec, 22:37 AEDT",
             "publishedAt": "2026-12-25T11:37:59.000Z",
             "summary": "Meanwhile, in conflict-ravaged eastern Democratic Republic of the Congo, residents of Goma were treated to some Christmas cheer as Santa Claus made a special…",
             "image": "https://s.france24.com/media/display/796f2aa2-0056-11f2-bad0-b345180e84f4/w:1024/p:16x9/EN-20261225-121029-121159-CS.jpg"
-          },
-          {
-            "id": "world-06-9",
-            "title": "Kyiv, Moscow trade blame over ceasefire violations",
-            "url": "https://www.france24.com/en/kyiv-moscow-trade-blame-over-ceasefire-violations",
-            "date": "25 Dec, 22:33 AEDT",
-            "publishedAt": "2026-12-25T11:33:43.000Z",
-            "summary": "A temporary US-brokered Christmas truce on Thursday was largely holding between Kyiv and Moscow, despite each accusing the other of violations along the front…",
-            "image": "https://s.france24.com/media/display/019b45ec-0056-11f2-ba7c-216aed18483f/w:1024/p:16x9/EN-20261225-120148-120328-CS.jpg"
-          },
-          {
-            "id": "world-06-10",
-            "title": "At least 115 people killed in DR Congo after days of flooding in Kinshasa",
-            "url": "https://www.france24.com/en/africa/20261225-at-least-115-people-killed-in-dr-congo-after-days-of-flooding-in-kinshasa",
-            "date": "25 Dec, 21:38 AEDT",
-            "publishedAt": "2026-12-25T10:38:01.000Z",
-            "summary": "Days of flooding in Kinshasa have killed at least 115 people, authorities said on Thursday. The floods, which began on Monday and were caused by heavy rain,…",
-            "image": "https://s.france24.com/media/display/404370cc-0046-11f2-b1fc-c96e65c7c051/w:1024/p:16x9/2026-12-24T231836Z-909499058-RC2LEPARKXQX-RTRMADP-3-CONGO-FLOODS.jpg"
           }
         ]
       }
@@ -1057,93 +1057,93 @@
         "stories": [
           {
             "id": "vn-01-1",
-            "title": "Tạm dừng hoãn xuất cảnh với một số trường hợp nợ thuế đến giữa năm 2028",
-            "url": "https://vnexpress.net/tam-dung-hoan-xuat-canh-voi-mot-so-truong-hop-no-thue-den-giua-nam-2028-5160360.html",
-            "date": "26 Dec, 02:59 AEDT",
-            "publishedAt": "2026-12-25T15:59:38.000Z",
-            "summary": "Một số trường hợp không hoạt động tại địa chỉ đăng ký, có nợ thuế gốc dưới ngưỡng quy định, được tạm dừng hoãn xuất cảnh đến hết tháng 6/2028.",
-            "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/25/wm1-wm1-dsc2571-1798213327-8901-1798214099.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=gm-04Dap3Z0EJf1zMNV_kg"
+            "title": "Lộ ảnh mô hình của iPhone 18, 18e và Air 2",
+            "url": "https://vnexpress.net/lo-anh-mo-hinh-cua-iphone-18-18e-va-air-2-5159922.html",
+            "date": "26 Dec, 09:00 AEDT",
+            "publishedAt": "2026-12-25T22:00:00.000Z",
+            "summary": "Ảnh mô hình thực tế cho thấy bộ đôi iPhone 18 và 18e có thiết kế gần tương đồng, trong khi iPhone Air 2 bổ sung ống kính thứ hai.",
+            "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/24/sonny-dickson-iphonee-air-dumm-4619-6335-1798124442.webp?w=1200&h=0&q=100&dpr=1&fit=crop&s=qpCn4WhkWg7_mzIc0rMzpA"
           },
           {
             "id": "vn-01-2",
-            "title": "Ông Trump nêu lý do yêu thích phim 'Ở nhà một mình 2'",
-            "url": "https://vnexpress.net/ong-trump-neu-ly-do-yeu-thich-phim-o-nha-mot-minh-2-5160335.html",
-            "date": "26 Dec, 02:29 AEDT",
-            "publishedAt": "2026-12-25T15:29:43.000Z",
-            "summary": "Khi được hỏi về bộ phim phải xem dịp Giáng sinh, ông Trump chọn \"Ở nhà một mình 2\" vì ông có vai diễn trong đó, thay vì phần thứ nhất mà bà Melania yêu thích.",
-            "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/25/ap26358827100698-1798209748-6918-1798209958.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=pKs9WectZ79A5rO0wCeZGg"
+            "title": "Nữ nhân viên văn phòng stress vì áp lực sổ sách cuối năm",
+            "url": "https://vnexpress.net/nu-nhan-vien-van-phong-stress-vi-ap-luc-so-sach-cuoi-nam-5159120.html",
+            "date": "26 Dec, 09:00 AEDT",
+            "publishedAt": "2026-12-25T22:00:00.000Z",
+            "summary": "Quá tải vì làm việc với nhiều hồ sơ, số liệu, người phụ nữ 43 tuổi khó tập trung, thường xuyên quên việc vừa giao. được bác sĩ chẩn đoán stress, rối loạn lo…",
+            "image": "https://vcdn1-suckhoe.vnecdn.net/2026/12/23/images-jpeg-1797990111-8646-1797990135.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=0O-Im1qJSOXjQ131O6_M5Q"
           },
           {
             "id": "vn-01-3",
-            "title": "CAHN lỡ cơ hội vô địch lượt đi V-League vì hiệu số",
-            "url": "https://vnexpress.net/cahn-lo-co-hoi-vo-dich-luot-di-v-league-vi-hieu-so-5160341.html",
-            "date": "26 Dec, 02:15 AEDT",
-            "publishedAt": "2026-12-25T15:15:33.000Z",
-            "summary": "Công an hà Nội thắng đậm nhất từ đầu mùa khi hạ Bắc Ninh 5-2 ở trận đấu bù vòng 8, nhưng không đủ giúp đội chiếm đầu bảng của Nam Định sau lượt đi V-League…",
-            "image": "https://vcdn1-thethao.vnecdn.net/2026/12/25/1798205424593-a4b62dd213adb897-8153-3979-1798211602.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=jTYn7SukiLNxfe8gn38dlg"
+            "title": "Volkswagen ID. ERA 9X có gì với mức giá 3 tỷ đồng?",
+            "url": "https://vnexpress.net/volkswagen-id-era-9x-co-gi-voi-muc-gia-3-ty-dong-5160107.html",
+            "date": "26 Dec, 09:00 AEDT",
+            "publishedAt": "2026-12-25T22:00:00.000Z",
+            "summary": "Cấu hình EREV, treo khí nén, di chuyển ngang như cua, cấu hình 6 chỗ, tiện nghi như xe sang là những thứ nổi bật trên mẫu xe Đức.",
+            "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/25/ID-ERA-9X-vnexpress-333-1798179509.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=Xlb81YEdg2fWoR2HtDMY7Q"
           },
           {
             "id": "vn-01-4",
-            "title": "Gắn biển tên đường nhà thơ Quang Dũng tại quê hương ông",
-            "url": "https://vnexpress.net/gan-bien-ten-duong-nha-tho-quang-dung-tai-que-huong-ong-5160288.html",
-            "date": "26 Dec, 02:10 AEDT",
-            "publishedAt": "2026-12-25T15:10:00.000Z",
-            "summary": "Con đường mang tên nhà thơ Quang Dũng được hoàn thành tại xã Đan Phượng, Hà Nội, quê nhà của ông.",
-            "image": "https://vcdn1-giaitri.vnecdn.net/2026/12/25/quangdung1-1798211635-2699-1798211649.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=J0gd3FdjJmaAKelTZa-v-g"
+            "title": "Siêu thị Mỹ lao đao khi người nghèo bị cắt giảm tem phiếu thực phẩm",
+            "url": "https://vnexpress.net/sieu-thi-my-lao-dao-khi-nguoi-ngheo-bi-cat-giam-tem-phieu-thuc-pham-5160098.html",
+            "date": "26 Dec, 08:00 AEDT",
+            "publishedAt": "2026-12-25T21:00:00.000Z",
+            "summary": "Từng phục vụ những người nghèo nhận trợ cấp tem phiếu thực phẩm, siêu thị Mario’s Westside Market giờ đây lao đao khi chương trình bị cắt giảm.",
+            "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/25/21086010web1snapstores014-1798-4731-1767-1798179656.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=2oO0zb_fTHMoAebt_9g88A"
           },
           {
             "id": "vn-01-5",
-            "title": "Hà Nội miễn phí xe buýt, tàu điện 23 ngày năm 2027",
-            "url": "https://vnexpress.net/ha-noi-mien-phi-xe-buyt-tau-dien-23-ngay-nam-2027-5160345.html",
-            "date": "26 Dec, 02:05 AEDT",
-            "publishedAt": "2026-12-25T15:05:25.000Z",
-            "summary": "Người dân và du khách được miễn tiền vé xe buýt, đường sắt đô thị có trợ giá tại Hà Nội trong 23 ngày lễ, Tết và ngày kỷ niệm năm 2027.",
-            "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/25/buyt-1798209985-5481-1798210143.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=nP10LNYJc5FcV-uaJUeljA"
+            "title": "5 thói quen hàng ngày có thể tàn phá hệ tiêu hóa",
+            "url": "https://vnexpress.net/5-thoi-quen-hang-ngay-co-the-tan-pha-he-tieu-hoa-5157389.html",
+            "date": "26 Dec, 06:03 AEDT",
+            "publishedAt": "2026-12-25T19:03:00.000Z",
+            "summary": "Ăn uống thất thường, nhai không kỹ, thiếu chất xơ, ít vận động và nhịn đi đại tiện là những thói quen có thể gây rối loạn hoạt động của hệ tiêu hóa.",
+            "image": "https://vcdn1-suckhoe.vnecdn.net/2026/12/19/rau-xanh-jpeg-1797666802-6949-1797668024.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=D8jXfUiuuWndwLhtjQYswQ"
           },
           {
             "id": "vn-01-6",
-            "title": "Lâm Đồng chấp thuận dự án thủy điện vốn hơn 800 tỷ đồng",
-            "url": "https://vnexpress.net/lam-dong-chap-thuan-du-an-thuy-dien-von-hon-800-ty-dong-5160310.html",
-            "date": "26 Dec, 02:02 AEDT",
-            "publishedAt": "2026-12-25T15:02:51.000Z",
-            "summary": "Dự án thủy điện Đức Hạnh công suất 22 MW, vốn đầu tư 809 tỷ đồng, được triển khai trên diện tích gần 9,4 ha tại hai xã Hoài Đức và Trà Tân.",
-            "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/25/song-la-nga-jpg-1798200573-3443-1798201194.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=51sUtuDoJOTWC5jdiY8kow"
+            "title": "Cuộc thử nghiệm hé lộ ưu thế của Trung Quốc trước Mỹ trên vũ trụ",
+            "url": "https://vnexpress.net/cuoc-thu-nghiem-he-lo-uu-the-cua-trung-quoc-truoc-my-tren-vu-tru-5159629.html",
+            "date": "26 Dec, 05:00 AEDT",
+            "publishedAt": "2026-12-25T18:00:00.000Z",
+            "summary": "Trung Quốc dường như đã đi trước Mỹ khi phóng thử tên lửa đánh chặn trên không gian, công nghệ mà Washington chưa có hoặc chưa thử nghiệm.",
+            "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/24/USSF-1798099825-5809-1798101000.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=8cN4Hf40LT7H9mC4_RyehQ"
           },
           {
             "id": "vn-01-7",
-            "title": "Đề xuất bỏ thuế VAT với hoạt động đào tạo lái xe",
-            "url": "https://vnexpress.net/de-xuat-bo-thue-vat-voi-hoat-dong-dao-tao-lai-xe-5160340.html",
-            "date": "26 Dec, 01:24 AEDT",
-            "publishedAt": "2026-12-25T14:24:47.000Z",
-            "summary": "Bộ Xây dựng đề xuất sửa hai luật, đưa hoạt động đào tạo lái xe vào diện không chịu thuế giá trị gia tăng (VAT), nhằm giảm chi phí cho người học.",
-            "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/25/img-jpg-1798206372-1919-1798206402.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=UHZqNTYomOs6oztmKgueMg"
+            "title": "Đầu gối sưng căng sau khi đi bộ nhiều, nên làm gì?",
+            "url": "https://vnexpress.net/dau-goi-sung-cang-sau-khi-di-bo-nhieu-nen-lam-gi-5158285.html",
+            "date": "26 Dec, 05:00 AEDT",
+            "publishedAt": "2026-12-25T18:00:00.000Z",
+            "summary": "Sau một ngày đi bộ nhiều, đầu gối tôi hay bị căng tức, phồng hơn, gập chân không hơn, vì sao đi bộ nhiều lại gây sưng gối, tôi nên làm gì để cải thiện?…",
+            "image": "https://vcdn1-suckhoe.vnecdn.net/2026/12/21/screenshot-at-1797818258-7057-1797818275.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=WJd3uS8uJKszdpEu-EYBNw"
           },
           {
             "id": "vn-01-8",
-            "title": "Diễn viên Tuấn Voi bị bắt vì đóng phim giang hồ 'Bạn và Bè'",
-            "url": "https://vnexpress.net/dien-vien-tuan-voi-bi-bat-vi-dong-phim-giang-ho-ban-va-be-5160344.html",
-            "date": "26 Dec, 01:22 AEDT",
-            "publishedAt": "2026-12-25T14:22:11.000Z",
-            "summary": "Sau khi khởi tố 8 người liên quan phim ca nhạc \"Bạn và Bè\" cổ xúy bạo lực, lối sống giang hồ, cảnh sát bắt thêm Đặng Trung Tuấn cùng 5 người tham gia sản xuất,…",
-            "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/25/attjxofMewbaNpMNYZMzGr9aqv5IDz-2437-8994-1798210829.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=g7F6_RNoLtfp-zIjzkyFbA"
+            "title": "Vì sao huyết áp cao gây suy thận?",
+            "url": "https://vnexpress.net/vi-sao-huyet-ap-cao-gay-suy-than-5159760.html",
+            "date": "26 Dec, 04:05 AEDT",
+            "publishedAt": "2026-12-25T17:05:00.000Z",
+            "summary": "Huyết áp cao kéo dài có thể làm tổn thương mạch máu nhỏ, giảm khả năng lọc chất thải của thận, lâu ngày dẫn đến bệnh thận mạn và suy thận.",
+            "image": "https://vcdn1-suckhoe.vnecdn.net/2026/12/24/suy-than-1798097724-9505-1798097751.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=N7pzIRg5w9iWvNjg0iNelw"
           },
           {
             "id": "vn-01-9",
-            "title": "Trấn Thành: 'Cảm ơn Hari Won đã đến và thay đổi tôi'",
-            "url": "https://vnexpress.net/tran-thanh-cam-on-hari-won-da-den-va-thay-doi-toi-5160323.html",
-            "date": "26 Dec, 01:14 AEDT",
-            "publishedAt": "2026-12-25T14:14:19.000Z",
-            "summary": "Diễn viên Trấn Thành bật khóc, cảm ơn vợ đã kiên nhẫn bên anh trong một thập niên hôn nhân nhiều thăng trầm, ở \"đám cưới thiếc\" tối 25/12.",
-            "image": "https://vcdn1-giaitri.vnecdn.net/2026/12/25/937444611102472552673390704401-4607-5703-1798207177.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=abGzwKPj0Mn7R_FuDcN9Gg"
+            "title": "Bệnh Basedow",
+            "url": "https://vnexpress.net/suc-khoe/cam-nang/benh-basedow-471",
+            "date": "26 Dec, 04:04 AEDT",
+            "publishedAt": "2026-12-25T17:04:00.000Z",
+            "summary": "Basedow là bệnh tự miễn khiến tuyến giáp tăng tiết hormone, gây tim đập nhanh, sụt cân, run tay, lồi mắt.",
+            "image": "https://vcdn1-suckhoe.vnecdn.net/2026/12/25/cancanhoimattunhienrangngoi-17-9075-4902-1798185975.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=3iAh42ryoha4fe-mG6pdAA"
           },
           {
             "id": "vn-01-10",
-            "title": "Lũ lụt kéo dài ở CHDC Congo, ít nhất 115 người chết",
-            "url": "https://vnexpress.net/lu-lut-keo-dai-o-chdc-congo-it-nhat-115-nguoi-chet-5160144.html",
-            "date": "26 Dec, 01:08 AEDT",
-            "publishedAt": "2026-12-25T14:08:41.000Z",
-            "summary": "Mưa lớn kéo dài từ 21/12 đến nay khiến nhiều khu vực tại thủ đô Kinshasa chìm trong biển nước, ảnh hưởng hơn 5.600 hộ dân.",
-            "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/25/Breaking9112136143696433127424-6726-6858-1798176499.gif?w=1200&h=0&q=100&dpr=1&fit=crop&s=TpBNBugRBrFEosiflDHT1A&t=image"
+            "title": "Dự luật siết bán chip Mỹ sang Trung Quốc quy định những gì?",
+            "url": "https://vnexpress.net/du-luat-siet-ban-chip-my-sang-trung-quoc-quy-dinh-nhung-gi-5160268.html",
+            "date": "26 Dec, 04:03 AEDT",
+            "publishedAt": "2026-12-25T17:03:00.000Z",
+            "summary": "Dự luật mới của Mỹ yêu cầu chặt hơn về việc theo dấu chip, 'chưng cất' AI và sự hợp tác từ các đồng minh.",
+            "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/25/afp-d7ad3we-v2-highres-nvidiac-6876-6958-1798216128.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=HeHmpru-ys6Toq0xgLaZmA"
           }
         ]
       },
@@ -1155,15 +1155,69 @@
         "stories": [
           {
             "id": "vn-02-1",
+            "title": "Tin tức sáng 26-12: TP.HCM mở rộng diện hỗ trợ khi vận động hiến đất, mở hẻm",
+            "url": "https://tuoitre.vn/tin-tuc-sang-26-12-tphcm-mo-rong-dien-ho-tro-khi-van-dong-hien-dat-mo-hem-100261225223451818.htm",
+            "date": "26 Dec, 12:29 AEDT",
+            "publishedAt": "2026-12-26T01:29:00.000Z",
+            "summary": "Tin tức đáng chú ý: TP.HCM mở rộng diện hỗ trợ khi vận động hiến đất, mở hẻm; Từ 1-4-2027, thống nhất một đầu mối quản lý nhà nước về an toàn thực phẩm; Hơn…",
+            "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/25/hien-dat-1717217340488799294824-0-0-1080-1728-crop-1798212443260747537574.jpg"
+          },
+          {
+            "id": "vn-02-2",
+            "title": "Mr Pips, Shark Bình và 170 bị cáo khác xin giảm án, bố mẹ Mr Pips xin hưởng án treo",
+            "url": "https://tuoitre.vn/mr-pips-shark-binh-va-170-bi-cao-khac-xin-giam-an-bo-me-mr-pips-xin-huong-an-treo-10026122523361698.htm",
+            "date": "26 Dec, 12:26 AEDT",
+            "publishedAt": "2026-12-26T01:26:00.000Z",
+            "summary": "Sau hơn một tháng bị tuyên án sơ thẩm, Mr Pips và Shark Bình đều kháng cáo xin giảm nhẹ hình phạt. Bố mẹ Mr Pips gửi đơn kháng cáo xin hưởng án treo, đề nghị…",
+            "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/25/mr-pips-e-17947618351801049251129-15-149-353-689-crop-1798215797521665982668.jpg"
+          },
+          {
+            "id": "vn-02-3",
+            "title": "Phê chuẩn khởi tố đại gia buôn lợn Nguyễn Văn Chiến ở Hải Phòng về tội trốn thuế",
+            "url": "https://tuoitre.vn/phe-chuan-khoi-to-dai-gia-nguyen-van-chien-o-hai-phong-ve-toi-tron-thue-100261225195220174.htm",
+            "date": "26 Dec, 12:23 AEDT",
+            "publishedAt": "2026-12-26T01:23:00.000Z",
+            "summary": "Ông Nguyễn Văn Chiến, đại gia buôn lợn nổi tiếng với biệt thự dát vàng, bị Cơ quan điều tra Công an TP Hải Phòng khởi tố bị can để điều tra hành vi trốn thuế…",
+            "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/25/dai-gia-chien-2-17982029536491438797270-33-0-433-640-crop-1798203022422304778492.png"
+          },
+          {
+            "id": "vn-02-4",
+            "title": "Thảm kịch ngày Giáng sinh: 19 người chết vì chen nhau nhận đồ từ thiện",
+            "url": "https://tuoitre.vn/tham-kich-ngay-giang-sinh-19-nguoi-chet-vi-chen-nhau-nhan-do-tu-thien-100261225234741563.htm",
+            "date": "26 Dec, 10:54 AEDT",
+            "publishedAt": "2026-12-25T23:54:00.000Z",
+            "summary": "19 người đã thiệt mạng trong vụ giẫm đạp ở Nigeria, sau khi có tin đồn về chương trình phát gạo miễn phí dịp Giáng sinh.",
+            "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/25/nigeria-dam-dap-edit-1798217941445518703896-111-0-1711-2560-crop-1798218016881148184406.png"
+          },
+          {
+            "id": "vn-02-5",
+            "title": "Chính thức tạm ngưng áp dụng biện pháp tạm hoãn xuất cảnh với kiều bào, người nợ thuế",
+            "url": "https://tuoitre.vn/chinh-thuc-go-vuong-tam-hoan-xuat-canh-cho-kieu-bao-nguoi-no-thue-100261225231647934.htm",
+            "date": "26 Dec, 10:25 AEDT",
+            "publishedAt": "2026-12-25T23:25:00.000Z",
+            "summary": "Kiều bào nợ thuế gốc dưới 50 triệu đồng thuộc diện được gỡ tạm hoãn xuất cảnh đến hết tháng 6-2028. Ngay cả trường hợp nợ thuế gốc từ 50 triệu đồng trở lên…",
+            "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/18/tam-hoan-xuat-canh-vi-nghia-vu-thue-17949878148971829942809-1797309190313862559600-8-0-464-730-crop-17975856547011909892145.png"
+          },
+          {
+            "id": "vn-02-6",
+            "title": "Đất Xanh Miền Nam liên quan gì khoản tiền hơn 735 tỉ để ngoài sổ sách trong vụ án nữ đại gia Phạm Thị Hường?",
+            "url": "https://tuoitre.vn/dat-xanh-mien-nam-lien-quan-gi-khoan-tien-hon-735-ti-de-ngoai-so-sach-trong-vu-an-nu-dai-gia-pham-thi-huong-100261225223854132.htm",
+            "date": "26 Dec, 10:15 AEDT",
+            "publishedAt": "2026-12-25T23:15:00.000Z",
+            "summary": "Theo kết luận điều tra, Tổng giám đốc Công ty Đất Xanh Miền Nam Đỗ Văn Mạnh đã chỉ đạo nhân viên ký hợp đồng đặt cọc với các công ty của bà Phạm Thị Hường…",
+            "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/25/screen-shot-2026-12-25-at-223350-1798212842539512211081-23-0-858-1336-crop-17982129438671347325733.png"
+          },
+          {
+            "id": "vn-02-7",
             "title": "Bắt nhân viên một ngân hàng ở An Giang nghi lừa đảo chiếm đoạt hơn 13 tỉ đồng",
             "url": "https://tuoitre.vn/bat-nhan-vien-mot-ngan-hang-o-an-giang-nghi-lua-dao-chiem-doat-hon-13-ti-dong-100261225154810114.htm",
             "date": "26 Dec, 09:55 AEDT",
             "publishedAt": "2026-12-25T22:55:00.000Z",
             "summary": "Công an tỉnh An Giang cho biết vừa ra quyết định khởi tố vụ án, khởi tố bị can và bắt tạm giam Huỳnh Văn Chọt (42 tuổi, ở phường Rạch Giá, tỉnh An Giang) về…",
-            "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/25/chot-1798188345754329527334-49-0-799-1200-crop-17981883754271816596242.jpg"
+            "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/25/chot-edit-copy-17982159643121094243141-438-290-2252-3193-crop-17982160107961806841630.jpg"
           },
           {
-            "id": "vn-02-2",
+            "id": "vn-02-8",
             "title": "Tổng Bí thư, Chủ tịch nước Tô Lâm chủ trì phiên họp Ban Chỉ đạo Trung ương về đối ngoại và hội nhập quốc tế",
             "url": "https://tuoitre.vn/tong-bi-thu-chu-tich-nuoc-to-lam-chu-tri-phien-hop-ban-chi-dao-trung-uong-ve-doi-ngoai-va-hoi-nhap-quoc-te-100261225201153771.htm",
             "date": "26 Dec, 09:38 AEDT",
@@ -1172,7 +1226,7 @@
             "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/25/tbt-ctn-to-lam-25122026-edit-copy-1798213401229286892891-53-545-866-1847-crop-1798213522993197240275.jpg"
           },
           {
-            "id": "vn-02-3",
+            "id": "vn-02-9",
             "title": "HLV Polking: 'Đình Bắc là người xứng đáng giành Quả bóng vàng nhất'",
             "url": "https://tuoitre.vn/hlv-polking-dinh-bac-la-nguoi-xung-dang-gianh-qua-bong-vang-nhat-100261225220931518.htm",
             "date": "26 Dec, 09:26 AEDT",
@@ -1181,67 +1235,13 @@
             "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/25/dinh-bac-2-17982112775431497040116-16-0-962-1514-crop-1798211285257972489645.jpeg"
           },
           {
-            "id": "vn-02-4",
+            "id": "vn-02-10",
             "title": "Đình Bắc lập cú đúp trong trận Công An Hà Nội thắng Bắc Ninh",
             "url": "https://tuoitre.vn/dinh-bac-lap-cu-dup-trong-tran-cong-an-ha-noi-thang-bac-ninh-100261225212300929.htm",
             "date": "26 Dec, 08:54 AEDT",
             "publishedAt": "2026-12-25T21:54:00.000Z",
             "summary": "Tiền đạo Nguyễn Đình Bắc tiếp tục thể hiện phong độ cao sau chấn thương, khi ghi bàn và kiến tạo liên tục ở những vòng cuối lượt đi LPBank V-League 2026-2027.",
             "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/25/dinh-bac-1-17982079884872032077284-191-278-1442-2280-crop-1798208364633393073061.jpeg"
-          },
-          {
-            "id": "vn-02-5",
-            "title": "Nhân rộng mô hình Trạm Công dân số, mở thêm 'điểm chạm' chăm sóc sức khỏe số trong cộng đồng",
-            "url": "https://tuoitre.vn/nhan-rong-mo-hinh-tram-cong-dan-so-mo-them-diem-cham-cham-soc-suc-khoe-so-trong-cong-dong-100261225211537521.htm",
-            "date": "26 Dec, 08:41 AEDT",
-            "publishedAt": "2026-12-25T21:41:00.000Z",
-            "summary": "Sáng 25-12, UBND phường Bình Phước, tỉnh Đồng Nai tổ chức triển khai thí điểm Trạm Công dân số và công bố vận hành Trung tâm Điều hành (OC) phường. Đây là trạm…",
-            "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/25/2-17982078295161248142353-146-0-2336-3504-crop-17982078368631017290655.jpg"
-          },
-          {
-            "id": "vn-02-6",
-            "title": "Phần Lan bắn hạ vật thể lạ bay gần kho đạn, triệu đại sứ Nga yêu cầu giải thích",
-            "url": "https://tuoitre.vn/phan-lan-ban-ha-vat-the-la-bay-gan-kho-dan-trieu-dai-su-nga-yeu-cau-giai-thich-100261225210246922.htm",
-            "date": "26 Dec, 08:38 AEDT",
-            "publishedAt": "2026-12-25T21:38:00.000Z",
-            "summary": "Phần Lan đã triệu đại sứ Nga sau vụ một vật thể nghi là tên lửa hành trình mang thuốc nổ xâm phạm không phận nước này.",
-            "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/25/alexander-stubb-edit-1798210111623121024716-79-0-1679-2560-crop-1798210168094985934576.png"
-          },
-          {
-            "id": "vn-02-7",
-            "title": "Bắt nghi phạm cướp giật dây chuyền vàng 5 chỉ tại tiệm vàng",
-            "url": "https://tuoitre.vn/bat-nghi-pham-cuop-giat-day-chuyen-vang-5-chi-tai-tiem-vang-100261225210755897.htm",
-            "date": "26 Dec, 08:36 AEDT",
-            "publishedAt": "2026-12-25T21:36:00.000Z",
-            "summary": "Sau hơn 2 giờ truy xét, Công an tỉnh Sơn La đã bắt giữ nghi phạm 22 tuổi cướp giật sợi dây chuyền vàng 5 chỉ tại một tiệm vàng trên địa bàn.",
-            "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/25/nghi-pham-edit-1798209753919582459142-447-323-1366-1793-crop-17982098578491834268163.jpg"
-          },
-          {
-            "id": "vn-02-8",
-            "title": "Bắt nhóm cascadeur 'Tuấn voi' liên quan phim 'Bạn và bè'",
-            "url": "https://tuoitre.vn/bat-nhom-cascadeur-tuan-voi-lien-quan-phim-ban-va-be-10026122521145554.htm",
-            "date": "26 Dec, 08:33 AEDT",
-            "publishedAt": "2026-12-25T21:33:00.000Z",
-            "summary": "Mở rộng điều tra vụ án liên quan phim 'Bạn và bè', Công an TP.HCM đã khởi tố nhóm cascadeur do \"Tuấn voi\" làm trưởng nhóm.",
-            "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/25/tuan-voi-edit-1798209449022968165020-384-417-1400-2043-crop-1798209608787252219321.jpeg"
-          },
-          {
-            "id": "vn-02-9",
-            "title": "TP.HCM quản lý hơn 5.500 thiết bị bức xạ, nguồn phóng xạ: Vi phạm có thể bị phạt tới 2 tỉ đồng",
-            "url": "https://tuoitre.vn/tphcm-quan-ly-hon-5500-thiet-bi-buc-xa-nguon-phong-xa-vi-pham-co-the-bi-phat-toi-2-ti-dong-100261225193023841.htm",
-            "date": "26 Dec, 08:20 AEDT",
-            "publishedAt": "2026-12-25T21:20:00.000Z",
-            "summary": "TP.HCM hiện có 1.375 cơ sở sử dụng 4.047 thiết bị X-quang, cùng 145 cơ sở quản lý 1.460 nguồn phóng xạ và máy gia tốc phục vụ y tế, công nghiệp và nghiên cứu.",
-            "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/25/hoi-thao-phong-xa-edit-17982087224531832175946-557-943-1370-2244-crop-179820891342347324502-0-0-777-1243-crop-1798208931212301230704.jpg"
-          },
-          {
-            "id": "vn-02-10",
-            "title": "Xây dựng đề án tổng kết Hiến pháp năm 2013 và nghiên cứu đề xuất sửa đổi tổng thể Hiến pháp",
-            "url": "https://tuoitre.vn/xay-dung-de-an-tong-ket-hien-phap-nam-2013-va-nghien-cuu-de-xuat-sua-doi-tong-the-hien-phap-100261225203557094.htm",
-            "date": "26 Dec, 07:58 AEDT",
-            "publishedAt": "2026-12-25T20:58:00.000Z",
-            "summary": "Năm 2027, Ủy ban Thường vụ Quốc hội sẽ chỉ đạo xây dựng, triển khai đề án Tổng kết Hiến pháp năm 2013 và nghiên cứu đề xuất sửa đổi tổng thể Hiến pháp năm 2013…",
-            "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/25/quoc-hoi-22-edit-17982079437981068837210-338-444-1579-2429-crop-17982080793071973400997.jpg"
           }
         ]
       },
@@ -1449,6 +1449,42 @@
         "stories": [
           {
             "id": "vn-05-1",
+            "title": "Đảng Dân chủ trước bài toán đảo chiều chính sách của Mỹ",
+            "url": "https://thanhnien.vn/dang-dan-chu-truoc-bai-toan-dao-chieu-chinh-sach-cua-my-185261225205623044.htm",
+            "date": "26 Dec, 09:00 AEDT",
+            "publishedAt": "2026-12-25T22:00:00.000Z",
+            "summary": "Kết thúc kỳ nghỉ đang diễn ra, đảng Dân chủ sẽ chính thức kiểm soát cả lưỡng viện Quốc hội Mỹ, nhưng có thể đối mặt nhiều thách thức để đảo chiều nhiều chính…",
+            "image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/25/24a-1798206853942397102935-0-209-1441-2515-crop-1798206895218808066555.jpg"
+          },
+          {
+            "id": "vn-05-2",
+            "title": "Lịch âm hôm nay 26.12.2026: Ngày Giáp Tuất, tháng Canh Tý, năm Bính Ngọ",
+            "url": "https://thanhnien.vn/lich-am-hom-nay-26122026-ngay-giap-tuat-thang-canh-ty-nam-binh-ngo-185261225115025203.htm",
+            "date": "26 Dec, 09:00 AEDT",
+            "publishedAt": "2026-12-25T22:00:00.000Z",
+            "summary": "Hôm nay 26.12.2026 nhằm ngày 18 tháng 11 âm lịch, còn gọi là ngày Giáp Tuất, tháng Canh Tý, năm Bính Ngọ. Những sự kiện đáng chú ý trong ngày này là ngày Dân…",
+            "image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/25/chu-cho-hoa-va-tiec-chuot-vui-nhon-1798174255078671356269-0-84-941-1590-crop-1798174289750785054363.png"
+          },
+          {
+            "id": "vn-05-3",
+            "title": "Tiến sĩ rời phố thị, về xứ biển hoang sơ dựng trại nuôi tôm công nghệ cao",
+            "url": "https://thanhnien.vn/tien-si-roi-pho-thi-ve-xu-bien-hoang-so-dung-trai-nuoi-tom-cong-nghe-cao-185261223174112045.htm",
+            "date": "26 Dec, 08:59 AEDT",
+            "publishedAt": "2026-12-25T21:59:00.000Z",
+            "summary": "Đang có công việc ổn định ở TP.HCM, tiến sĩ Trần Hữu Lộc (42 tuổi) bất ngờ tìm về vùng ven biển Gành Hào - nơi chưa có đường giao thông, điện lưới còn thiếu,…",
+            "image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/24/tnw-l2-1798021949200411752923-0-114-720-1266-crop-17980833888951351914388.jpg"
+          },
+          {
+            "id": "vn-05-4",
+            "title": "Bóng đá Việt Nam 2026 nhìn lại: Giữ cúp Đông Nam Á, ghi dấu ở đấu trường châu lục",
+            "url": "https://thanhnien.vn/bong-da-viet-nam-2026-nhin-lai-giu-cup-dong-nam-a-ghi-dau-o-dau-truong-chau-luc-18526122514201544.htm",
+            "date": "26 Dec, 08:19 AEDT",
+            "publishedAt": "2026-12-25T21:19:00.000Z",
+            "summary": "Năm 2026, đội tuyển Việt Nam giữ cúp Đông Nam Á, U.23 Việt Nam đứng thứ 3 châu Á và CLB Công an Hà Nội vào vòng đấu chính Cúp C1 châu Á. Bóng đá nữ bắt đầu…",
+            "image": "https://thanhnien.mediacdn.vn/zoom/600_315/325084952045817856/2026/12/24/base64-17980911739281073627771.jpeg"
+          },
+          {
+            "id": "vn-05-5",
             "title": "Ngoại hạng Anh trước 'khúc cua tử thần'",
             "url": "https://thanhnien.vn/ngoai-hang-anh-truoc-khuc-cua-tu-than-18526122521321147.htm",
             "date": "26 Dec, 04:00 AEDT",
@@ -1457,7 +1493,7 @@
             "image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/25/photo-1798208980244-1798208981118539847632-91-0-1341-2000-crop-1798208994557120250093.jpeg"
           },
           {
-            "id": "vn-05-2",
+            "id": "vn-05-6",
             "title": "Lịch thi đấu CLB Công an TP.HCM vs CLB TP.Đồng Nai hôm nay: Chủ nhà 'lột xác' bằng sự đơn giản",
             "url": "https://thanhnien.vn/lich-thi-dau-clb-cong-an-tphcm-vs-clb-tpdong-nai-hom-nay-chu-nha-lot-xac-bang-su-don-gian-185261225212818325.htm",
             "date": "26 Dec, 04:00 AEDT",
@@ -1466,7 +1502,7 @@
             "image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/25/photo-1798208774251-1798208776439870097228-116-0-1366-2000-crop-17982087919161168774824.jpeg"
           },
           {
-            "id": "vn-05-3",
+            "id": "vn-05-7",
             "title": "Xuân Son xuống hạng nhất: Khác biệt thế nào với Hoàng Đức và Văn Lâm?",
             "url": "https://thanhnien.vn/xuan-son-xuong-hang-nhat-khac-biet-the-nao-voi-hoang-duc-va-van-lam-185261225171339383.htm",
             "date": "26 Dec, 04:00 AEDT",
@@ -1475,7 +1511,7 @@
             "image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/25/tnw-dnkl0953-17981914833571023242896-36-0-1636-2560-crop-17981916296111549743451.jpg"
           },
           {
-            "id": "vn-05-4",
+            "id": "vn-05-8",
             "title": "Mỗi bước đối ngoại, hội nhập phải giúp đất nước mạnh lên, giàu lên",
             "url": "https://thanhnien.vn/moi-buoc-doi-ngoai-hoi-nhap-phai-giup-dat-nuoc-manh-len-giau-len-185261225215958603.htm",
             "date": "26 Dec, 03:19 AEDT",
@@ -1484,7 +1520,7 @@
             "image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/25/base64-17982118640611437095783-0-55-1164-1917-crop-1798211872978991766996.jpeg"
           },
           {
-            "id": "vn-05-5",
+            "id": "vn-05-9",
             "title": "Chính thức tạm dừng áp dụng biện pháp tạm hoãn xuất cảnh do nợ thuế từ 25.12",
             "url": "https://thanhnien.vn/chinh-thuc-tam-dung-ap-dung-bien-phap-tam-hoan-xuat-canh-do-no-thue-tu-2512-18526122410394231.htm",
             "date": "26 Dec, 03:18 AEDT",
@@ -1493,49 +1529,13 @@
             "image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/25/thxc-17908273059901718448203-126-0-766-1024-crop-17982135464171995518613.jpg"
           },
           {
-            "id": "vn-05-6",
+            "id": "vn-05-10",
             "title": "Đình Bắc nói gì sau màn trình diễn thăng hoa cùng CLB Công an Hà Nội?",
             "url": "https://thanhnien.vn/dinh-bac-noi-gi-sau-man-trinh-dien-thang-hoa-cung-clb-cong-an-ha-noi-185261225212253937.htm",
             "date": "26 Dec, 02:01 AEDT",
             "publishedAt": "2026-12-25T15:01:00.000Z",
             "summary": "Tiền đạo Nguyễn Đình Bắc đã tỏa sáng với 2 bàn thắng và 1 kiến tạo để giúp CLB Công an Hà Nội cân bằng điểm số với đội đầu bảng Nam Định.",
             "image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/25/17982057993964565676173657170456g6314023621468146139f3fbab76ba481275eb42c474ba013b39-17982098303221611402829-165-107-1511-2260-crop-1798209981001990014265.jpg"
-          },
-          {
-            "id": "vn-05-7",
-            "title": "Nicolas Cornet: Người 'khảo cổ' ký ức thị giác Việt Nam suốt gần 4 thập kỷ",
-            "url": "https://thanhnien.vn/nicolas-cornet-nguoi-khao-co-ky-uc-thi-giac-viet-nam-suot-gan-4-thap-ky-185261225211843974.htm",
-            "date": "26 Dec, 02:01 AEDT",
-            "publishedAt": "2026-12-25T15:01:00.000Z",
-            "summary": "Gắn bó với Việt Nam từ năm 1987, nhiếp ảnh gia Pháp Nicolas Cornet đã dành gần 40 năm ghi lại những đổi thay của đất nước qua ống kính. Nhìn lại hành trình ấy,…",
-            "image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/25/4-cornet-17982080039921294538547-0-0-1600-2560-crop-179820820482844995302.jpg"
-          },
-          {
-            "id": "vn-05-8",
-            "title": "Bảng xếp hạng V-League mới nhất: Nam Định vô địch lượt đi, CLB CAHN ngậm ngùi tốp 2, HAGL thoát đáy",
-            "url": "https://thanhnien.vn/bang-xep-hang-v-league-moi-nhat-nam-dinh-vo-dich-luot-di-clb-cahn-ngam-ngui-top-2-hagl-thoat-day-185261225211647875.htm",
-            "date": "26 Dec, 01:43 AEDT",
-            "publishedAt": "2026-12-25T14:43:00.000Z",
-            "summary": "CLB Bắc Ninh dù thua vẫn chơi quật khởi đã ngáng chân khiến CLB CAHN hụt mất cơ hội đoạt ngôi đầu từ CLB Nam Định, nhìn đội bóng thành Nam trở thành nhà vô…",
-            "image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/25/cahn-vs-bnfc-minh-tu-17982057816801415056674-54-0-1654-2560-crop-17982072087992095625938.jpg"
-          },
-          {
-            "id": "vn-05-9",
-            "title": "Vụ phim ca nhạc 'Bạn và Bè': Công an TP.HCM khởi tố thêm 6 bị can",
-            "url": "https://thanhnien.vn/vu-phim-ca-nhac-ban-va-be-cong-an-tphcm-khoi-to-them-6-bi-can-185261225212537045.htm",
-            "date": "26 Dec, 01:35 AEDT",
-            "publishedAt": "2026-12-25T14:35:00.000Z",
-            "summary": "Ngày 25.12, Cơ quan Cảnh sát điều tra Công an TP.HCM cho biết đã khởi tố, bắt tạm giam thêm 6 bị can liên quan đến việc sản xuất, phát tán phim ca nhạc 'Bạn và…",
-            "image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/25/base64-17982085078202054876588-0-52-941-1558-crop-17982085258193126677.jpeg"
-          },
-          {
-            "id": "vn-05-10",
-            "title": "Chuyển Bộ Công an điều tra 'dấu hiệu hình sự' liên quan Công ty Hoàn Cầu Nha Trang",
-            "url": "https://thanhnien.vn/chuyen-bo-cong-an-dieu-tra-dau-hieu-hinh-su-lien-quan-cong-ty-hoan-cau-nha-trang-185261225211240017.htm",
-            "date": "26 Dec, 01:34 AEDT",
-            "publishedAt": "2026-12-25T14:34:00.000Z",
-            "summary": "Thanh tra Chính phủ chuyển Bộ Công an để chỉ đạo điều tra 4 vụ việc có dấu hiệu hình sự liên quan dự án Khu du lịch và giải trí Sông Lô (Khánh Hòa) do Công ty…",
-            "image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/25/anh-chup-man-hinh-2026-12-15-luc-202001-1797340819275239158170-31-0-761-1168-crop-1798207931001193602786.png"
           }
         ]
       },
@@ -1547,6 +1547,42 @@
         "stories": [
           {
             "id": "vn-06-1",
+            "title": "Từ 1/1/2027, tất cả người dân làm hộ chiếu chú ý thay đổi sau",
+            "url": "https://kenh14.vn/tu-1-1-2027-tat-ca-nguoi-dan-lam-ho-chieu-chu-y-thay-doi-sau-215261226041021924.chn",
+            "date": "26 Dec, 08:10 AEDT",
+            "publishedAt": "2026-12-25T21:10:00.000Z",
+            "summary": "Từ 01/01/2027, lệ phí cấp mới hộ chiếu trở lại 200.000 đồng, cấp lại do hỏng hoặc mất là 400.000 đồng, gấp đôi mức đang thu. Riêng công dân đủ điều kiện trên…",
+            "image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/25/avatar1798232956691-1798232957266658885190.jpg"
+          },
+          {
+            "id": "vn-06-2",
+            "title": "Toàn cảnh trung tâm TP.HCM đêm Noel: Điểm vui chơi thưa khách, đường phố vẫn ken đặc xe",
+            "url": "https://kenh14.vn/toan-canh-trung-tam-tphcm-dem-noel-diem-vui-choi-thua-khach-duong-pho-van-ken-dac-xe-215261226002442829.chn",
+            "date": "26 Dec, 05:59 AEDT",
+            "publishedAt": "2026-12-25T18:59:00.000Z",
+            "summary": "Tối 25/12, không khí Giáng sinh tại trung tâm TP.HCM trầm lắng hơn hẳn đêm trước. Phố đi bộ Nguyễn Huệ thưa người, hàng quán xung quanh có khách nhưng không…",
+            "image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/25/avatar1798218697206-1798218698137232817553-0-30-450-750-crop-17982189415942023791535.gif"
+          },
+          {
+            "id": "vn-06-3",
+            "title": "Bức ảnh xúc động nhất hôm nay: Cha mẹ mất sớm, anh trai 12 năm nuôi em ăn học, bật khóc ngày em tốt nghiệp thủ khoa",
+            "url": "https://kenh14.vn/buc-anh-xuc-dong-nhat-hom-nay-cha-me-mat-som-anh-trai-12-nam-nuoi-em-an-hoc-bat-khoc-ngay-em-tot-nghiep-thu-khoa-215261226010937364.chn",
+            "date": "26 Dec, 05:09 AEDT",
+            "publishedAt": "2026-12-25T18:09:00.000Z",
+            "summary": "Khoảnh khắc anh Nguyễn Ngọc Nhất Thương (SN 1994, Gia Lai) rưng rưng trong ngày vui của em trai út Nguyễn Ngọc Thạch khiến nhiều người nghẹn ngào.",
+            "image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/25/mixcollage-26-dec-2026-12-58-am-5320-17982221206921248805079-0-0-900-1440-crop-17982221346571860207766.jpg"
+          },
+          {
+            "id": "vn-06-4",
+            "title": "Ngô Văn Hoàng SN 1999 chuyển khoản 107.330.000 đồng vào tài khoản tên Phạm Đình Diệm: Công an phường nhận tin báo, làm rõ giao dịch",
+            "url": "https://kenh14.vn/ngo-van-hoang-sn-1999-chuyen-khoan-107330000-dong-vao-tai-khoan-ten-pham-dinh-diem-cong-an-phuong-nhan-tin-bao-lam-ro-giao-dich-215261225230746523.chn",
+            "date": "26 Dec, 05:00 AEDT",
+            "publishedAt": "2026-12-25T18:00:00.000Z",
+            "summary": "Sau khi tiếp nhận thông tin của người dân trình báo, Công an phường Hồng Châu đã nhanh chóng phối hợp xác minh, làm rõ chủ tài khoản chuyển tiền.",
+            "image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/25/avatar1798214767438-1798214767898375699455-6-0-312-490-crop-1798214816261114920805.jpg"
+          },
+          {
+            "id": "vn-06-5",
             "title": "Chàng trai Gia Lai là thủ khoa Học viện Kỹ thuật quân sự",
             "url": "https://kenh14.vn/chang-trai-gia-lai-la-thu-khoa-hoc-vien-ky-thuat-quan-su-215261226001217805.chn",
             "date": "26 Dec, 04:12 AEDT",
@@ -1555,7 +1591,7 @@
             "image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/25/tpktqs-1-17982186586261123592800-175-0-813-1020-crop-17982186712341285467171.png"
           },
           {
-            "id": "vn-06-2",
+            "id": "vn-06-6",
             "title": "Con gái du học Mỹ 7 năm tốn hơn 28 tỷ đồng, về nước làm công việc lương 11 triệu/tháng, cần hơn 200 năm mới gỡ lại vốn",
             "url": "https://kenh14.vn/con-gai-du-hoc-my-7-nam-ton-hon-28-ty-dong-ve-nuoc-lam-cong-viec-luong-11-trieu-thang-can-hon-200-nam-moi-go-lai-von-215261225210454722.chn",
             "date": "26 Dec, 04:04 AEDT",
@@ -1564,7 +1600,7 @@
             "image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/25/downloaded-image-16-1798207403510-17982074038102006407643-176-0-688-819-crop-1798207450736248906926.jpeg"
           },
           {
-            "id": "vn-06-3",
+            "id": "vn-06-7",
             "title": "Loạt robot phá kỷ lục Guinness năm 2026: chạy vượt con người, giải Rubik nhanh hơn chớp mắt",
             "url": "https://kenh14.vn/loat-robot-pha-ky-luc-guinness-nam-2026-chay-vuot-con-nguoi-giai-rubik-nhanh-hon-chop-mat-215261225203720685.chn",
             "date": "26 Dec, 04:03 AEDT",
@@ -1573,7 +1609,7 @@
             "image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/25/avatar1798205812612-17982058128792099756378.jpg"
           },
           {
-            "id": "vn-06-4",
+            "id": "vn-06-8",
             "title": "Apple sẽ không ra mắt iPhone 19?",
             "url": "https://kenh14.vn/apple-se-khong-ra-mat-iphone-19-215261225224513448.chn",
             "date": "26 Dec, 04:00 AEDT",
@@ -1582,7 +1618,7 @@
             "image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/25/avatar1798213426986-17982134279231799035815.jpg"
           },
           {
-            "id": "vn-06-5",
+            "id": "vn-06-9",
             "title": "Nam thanh niên SN 1999 đưa bố mẹ đến ngân hàng rút 150 triệu đồng tiền tiết kiệm, nhân viên Agribank lập tức báo công an",
             "url": "https://kenh14.vn/nam-thanh-nien-sn-1999-dua-bo-me-den-ngan-hang-rut-150-trieu-dong-tien-tiet-kiem-nhan-vien-agribank-lap-tuc-bao-cong-an-215261225221535163.chn",
             "date": "26 Dec, 04:00 AEDT",
@@ -1591,49 +1627,13 @@
             "image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/25/avatar1798211621034-1798211625186867314885.png"
           },
           {
-            "id": "vn-06-6",
+            "id": "vn-06-10",
             "title": "Nó là \"kẻ thù của cholesterol\": Ăn một ít mỗi ngày cũng dịu phổi và giảm ho, bảo vệ tim mạch, thúc đẩy nhu động ruột và chống lão hóa",
             "url": "https://kenh14.vn/no-la-ke-thu-cua-cholesterol-an-mot-it-moi-ngay-cung-diu-phoi-va-giam-ho-bao-ve-tim-mach-thuc-day-nhu-dong-ruot-va-chong-lao-hoa-215261225213255091.chn",
             "date": "26 Dec, 04:00 AEDT",
             "publishedAt": "2026-12-25T17:00:00.000Z",
             "summary": "Mùa đông không thể thiếu nó!",
             "image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/25/avatar1798208987044-17982089873571097116686-0-46-534-900-crop-1798209078924368982578.jpg"
-          },
-          {
-            "id": "vn-06-7",
-            "title": "Diễn viên trẻ bị chỉ trích lười biếng, yếu kém",
-            "url": "https://kenh14.vn/dien-vien-tre-bi-chi-trich-luoi-bieng-yeu-kem-215261225105957314.chn",
-            "date": "26 Dec, 03:49 AEDT",
-            "publishedAt": "2026-12-25T16:49:00.000Z",
-            "summary": "Diễn viên kỳ cựu Lý Nãi Văn chỉ trích hiện tượng nghệ sĩ thiếu chuyên nghiệp trong quá trình quay phim. Sự lười biếng cũng dẫn đến thế hệ diễn viên trẻ năng…",
-            "image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/25/avatar1798171079488-17981710806162084453383.webp"
-          },
-          {
-            "id": "vn-06-8",
-            "title": "Mâm cơm nhà 3 món ăn tối ấm nóng nấu trong vòng 20 phút sau khi tan làm",
-            "url": "https://kenh14.vn/mam-com-nha-3-mon-an-toi-am-nong-nau-trong-vong-20-phut-sau-khi-tan-lam-21526122523115273.chn",
-            "date": "26 Dec, 03:35 AEDT",
-            "publishedAt": "2026-12-25T16:35:00.000Z",
-            "summary": "Đây là những món ăn kết hợp nhanh chóng và dễ làm giúp làm ấm dạ dày, xua tan cảm lạnh và dưỡng ẩm cho da khô.",
-            "image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/25/avatar1798215077301-1798215077823397294348.png"
-          },
-          {
-            "id": "vn-06-9",
-            "title": "Lộ diện thiết kế được cho là iPhone 20",
-            "url": "https://kenh14.vn/lo-dien-thiet-ke-duoc-cho-la-iphone-20-215261225224319465.chn",
-            "date": "26 Dec, 03:30 AEDT",
-            "publishedAt": "2026-12-25T16:30:00.000Z",
-            "summary": "Apple có thể mang đến diện mạo mới cho iPhone 20 với thiết kế mỏng nhẹ và pin dung lượng cao hơn.",
-            "image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/25/avatar1798213308473-17982133091071150097042.jpg"
-          },
-          {
-            "id": "vn-06-10",
-            "title": "Ăn rau lang nên ăn lá hay cọng? Nghiên cứu của Mỹ hé lộ một sự khác biệt thú vị",
-            "url": "https://kenh14.vn/an-rau-lang-nen-an-la-hay-cong-nghien-cuu-cua-my-he-lo-mot-su-khac-biet-thu-vi-21526122522254316.chn",
-            "date": "26 Dec, 03:30 AEDT",
-            "publishedAt": "2026-12-25T16:30:00.000Z",
-            "summary": "Khi so sánh thành phần dinh dưỡng giữa lá và cọng rau lang, các nhà khoa học Mỹ phát hiện hàm lượng một loại vitamin ở hai bộ phận này chênh lệch tới hơn 5…",
-            "image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/25/avatar1798212153945-17982121542201736944126.jpg"
           }
         ]
       },
@@ -1745,6 +1745,24 @@
         "stories": [
           {
             "id": "sport-01-1",
+            "title": "Late slip on advertising stickers costs Kings on Christmas Day",
+            "url": "https://www.abc.net.au/news/2026-12-26/nbl-advertising-stickers-gaining-unwanted-attention/107537584",
+            "date": "26 Dec, 08:00 AEDT",
+            "publishedAt": "2026-12-25T21:00:55.000Z",
+            "summary": "Sydney coach Brian Goorjian has said he cannot recall a time in his long association with the NBL when on-court advertising stickers have been so problematic.",
+            "image": "https://live-production.wcms.abc-cdn.net.au/3586ab5eccacbeaf6958f2a4a69d892c?impolicy=wcms_crop_resize&cropH=1688&cropW=3000&xPos=0&yPos=156&width=862&height=485"
+          },
+          {
+            "id": "sport-01-2",
+            "title": "Clarence Munyai, South African champ and Enhanced Games runner, dies aged 28",
+            "url": "https://www.abc.net.au/news/2026-12-26/clarence-munyai-sprinter-dies-aged-28/107537544",
+            "date": "26 Dec, 06:59 AEDT",
+            "publishedAt": "2026-12-25T19:59:46.000Z",
+            "summary": "Clarence Munyai, South Africa's national 200-metre record holder, has died at the age of 28, according to his family.",
+            "image": "https://live-production.wcms.abc-cdn.net.au/1e7e6f21ea9e3c3b4c25f98b4ebdc1b7?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=260&width=862&height=485"
+          },
+          {
+            "id": "sport-01-3",
             "title": "Cummins and Hazlewood return for Boxing Day Test",
             "url": "https://www.abc.net.au/news/2026-12-25/boxing-day-test-australia-vs-new-zealand/107534772",
             "date": "25 Dec, 10:13 AEDT",
@@ -1753,7 +1771,7 @@
             "image": "https://live-production.wcms.abc-cdn.net.au/3f3c1b2b4d2b5f3b18d251ff5f5e7cd4?impolicy=wcms_crop_resize&cropH=1665&cropW=2960&xPos=0&yPos=169&width=862&height=485"
           },
           {
-            "id": "sport-01-2",
+            "id": "sport-01-4",
             "title": "Friendships, fathers and sons – Caliban's Sydney-Hobart journey",
             "url": "https://www.abc.net.au/news/2026-12-25/friendships-fathers-sons-caliban-sydney-hobart-journey/107458142",
             "date": "25 Dec, 05:30 AEDT",
@@ -1762,7 +1780,7 @@
             "image": "https://live-production.wcms.abc-cdn.net.au/1d7b70ea7019d41f67d46da0581a7875?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=801&width=862&height=485"
           },
           {
-            "id": "sport-01-3",
+            "id": "sport-01-5",
             "title": "How to watch and follow Australia and New Zealand in the Boxing Day Test",
             "url": "https://www.abc.net.au/news/2026-12-25/australia-new-zealand-boxing-day-test-melbourne-how-to-watch/107527480",
             "date": "25 Dec, 05:30 AEDT",
@@ -1771,7 +1789,7 @@
             "image": "https://live-production.wcms.abc-cdn.net.au/5819b981dd7894a1a0088695181f7aa8?impolicy=wcms_crop_resize&cropH=2541&cropW=4517&xPos=0&yPos=10&width=862&height=485"
           },
           {
-            "id": "sport-01-4",
+            "id": "sport-01-6",
             "title": "World Cup timeslot too late for young Diamonds fans",
             "url": "https://www.abc.net.au/news/2026-12-24/diamonds-fans-unhappy-about-late-world-cup-matches/107535700",
             "date": "24 Dec, 17:44 AEDT",
@@ -1780,7 +1798,7 @@
             "image": "https://live-production.wcms.abc-cdn.net.au/376c680e3b8838d301ef4e052f52c43d?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=151&width=862&height=485"
           },
           {
-            "id": "sport-01-5",
+            "id": "sport-01-7",
             "title": "LeBron says nothing is changing in Nike relationship after Durant split",
             "url": "https://www.abc.net.au/news/2026-12-24/lebron-james-nike-deal-pulls-out-futures-basketball-league/107535430",
             "date": "24 Dec, 15:47 AEDT",
@@ -1789,7 +1807,7 @@
             "image": "https://live-production.wcms.abc-cdn.net.au/9c9bce89f97132cfded7aa078eebeb7c?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=436&width=862&height=485"
           },
           {
-            "id": "sport-01-6",
+            "id": "sport-01-8",
             "title": "Cummins and Hazlewood pass key training session ahead of Boxing Day",
             "url": "https://www.abc.net.au/news/2026-12-24/cricket-cummins-hazlewood-set-for-boxing-day-return-australia/107535142",
             "date": "24 Dec, 14:34 AEDT",
@@ -1798,7 +1816,7 @@
             "image": "https://live-production.wcms.abc-cdn.net.au/0b4d06f547d8ccd9692f198a20d76075?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=62&width=862&height=485"
           },
           {
-            "id": "sport-01-7",
+            "id": "sport-01-9",
             "title": "Modra back behind wheel of same truck involved in tree crash in June",
             "url": "https://www.abc.net.au/news/2026-12-24/tony-modra-family-reflect-on-recovery-since-truck-crash/107534296",
             "date": "24 Dec, 12:21 AEDT",
@@ -1807,31 +1825,13 @@
             "image": "https://live-production.wcms.abc-cdn.net.au/6fbce3250d10a5b2f6bc1e62593fc66d?impolicy=wcms_crop_resize&cropH=608&cropW=1080&xPos=0&yPos=290&width=862&height=485"
           },
           {
-            "id": "sport-01-8",
+            "id": "sport-01-10",
             "title": "Retired UFC fighter Dustin Poirier reveals 'irreversible' brain damage",
             "url": "https://www.abc.net.au/news/2026-12-24/retired-ufc-star-dustin-poirier-reveals-brain-damage/107534514",
             "date": "24 Dec, 11:38 AEDT",
             "publishedAt": "2026-12-24T00:38:00.000Z",
             "summary": "Former UFC interim lightweight champion Dustin Poirier reveals he has permanent brain damage.",
             "image": "https://live-production.wcms.abc-cdn.net.au/1996065c4f94556086f69b922a9524aa?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=260&width=862&height=485"
-          },
-          {
-            "id": "sport-01-9",
-            "title": "Ronaldo penalty helps Postecoglou win another trophy",
-            "url": "https://www.abc.net.au/news/2026-12-24/cristiano-ronaldo-scores-in-saudi-super-cup/107534076",
-            "date": "24 Dec, 07:42 AEDT",
-            "publishedAt": "2026-12-23T20:42:08.000Z",
-            "summary": "Australian manager Ange Postecoglou wins his first trophy in Saudi Arabia as Al Nassr claims the Saudi Super Cup.",
-            "image": "https://live-production.wcms.abc-cdn.net.au/a2f7bf1e2bc2061c1d144ceeeda972a9?impolicy=wcms_crop_resize&cropH=2250&cropW=4000&xPos=0&yPos=260&width=862&height=485"
-          },
-          {
-            "id": "sport-01-10",
-            "title": "Steve Smith signs deal worth reported $1.1m in Pakistan Super League",
-            "url": "https://www.abc.net.au/news/2026-12-24/steve-smith-multan-sultans-pakistan-super-league/107534042",
-            "date": "24 Dec, 07:26 AEDT",
-            "publishedAt": "2026-12-23T20:26:10.000Z",
-            "summary": "Pakistan Super League franchise Multan Sultans have announced the retention of Australian batter Steve Smith, making him their third direct signing ahead of…",
-            "image": "https://live-production.wcms.abc-cdn.net.au/316fb048091488170ff347336745bdb7?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=260&width=862&height=485"
           }
         ]
       },
@@ -2039,93 +2039,93 @@
         "stories": [
           {
             "id": "sport-05-1",
-            "title": "Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for Packers-Bears, Bills-Broncos, NFL Christmas Day",
-            "url": "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-packers-bears-bills-broncos-nfl-christmas-day/",
-            "date": "26 Dec, 04:16 AEDT",
-            "publishedAt": "2026-12-25T17:16:11.000Z",
+            "title": "Kyle Monangai injury: Bears RB carted off after Zaire Franklin yanks his leg following tackle",
+            "url": "https://www.cbssports.com/nfl/news/kyle-monangai-injury-bears-rb-carted-off-zaire-franklin-yanks-leg-tackle/",
+            "date": "26 Dec, 08:46 AEDT",
+            "publishedAt": "2026-12-25T21:46:35.000Z",
+            "summary": "Chicago quickly ruled Monangai out with a knee injury",
+            "image": "https://sportshub.cbsistatic.com/i/2026/12/25/a74a889c-f989-4dae-bc33-0956d2e4457f/kyle-monangai-bears.jpg"
+          },
+          {
+            "id": "sport-05-2",
+            "title": "Arkansas Sports Betting 2026: Best Legal AR Sportsbooks & Betting Apps",
+            "url": "https://www.cbssports.com/betting/news/arkansas/",
+            "date": "26 Dec, 08:30 AEDT",
+            "publishedAt": "2026-12-25T21:30:12.000Z",
+            "summary": "Find the best Arkansas sports betting apps in December 2026, and all you need to know about Arkansas sports betting.",
+            "image": "https://sportshub.cbsistatic.com/i/2026/03/25/62c41a06-a221-41ee-949a-6b3f0f51b0d4/arkansas-sports-betting.jpg"
+          },
+          {
+            "id": "sport-05-3",
+            "title": "76ers vs. Lakers picks, odds, prediction, NBA Christmas Day: Use Kalshi promo code CBSSPORTS55 for $55 bonus",
+            "url": "https://www.cbssports.com/prediction/news/76ers-lakers-picks-odds-prediction-nba-christmas-day-use-kalshi-promo-code-cbssports-for-55-bonus/",
+            "date": "26 Dec, 07:27 AEDT",
+            "publishedAt": "2026-12-25T20:27:10.000Z",
+            "summary": "Here's how users can make NBA predictions for 76ers vs. Lakers on Christmas Day",
+            "image": "https://sportshub.cbsistatic.com/i/2026/10/22/19a6cd59-5bf6-41ec-96a5-40ba26e6b016/lebron-james.jpg"
+          },
+          {
+            "id": "sport-05-4",
+            "title": "Week 16 Fantasy football sleepers: Elic Ayomanor and Xavier Restrepo could turn injury woes into playoff wins",
+            "url": "https://www.cbssports.com/fantasy/football/news/week-16-2026-fantasy-football-sleepers/",
+            "date": "26 Dec, 07:25 AEDT",
+            "publishedAt": "2026-12-25T20:25:51.000Z",
+            "summary": "Elic Ayomanor and Xavier Restrepo stand to benefit from Carnell Tate's absence, while Braelon Allen offers RB2 upside",
+            "image": "https://sportshub.cbsistatic.com/i/2026/12/25/01927bd4-aa7c-46d6-b053-7d06cc0a504c/elic-ayomanor-tennessee-titans-imagn-images.jpg"
+          },
+          {
+            "id": "sport-05-5",
+            "title": "Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for Bills-Broncos, Rams-Seahawks, NFL Christmas Day",
+            "url": "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-bills-broncos-rams-seahawks-nfl-christmas-day/",
+            "date": "26 Dec, 07:20 AEDT",
+            "publishedAt": "2026-12-25T20:20:00.000Z",
             "summary": "Use the latest MGM promo code CBSSPORTS to get $1,500 in bonus bets if your first bet loses for NFL betting on Christmas Day",
             "image": "https://sportshub.cbsistatic.com/i/2026/09/08/8c9b2f2a-2dd9-45bb-932a-45e8faf837ef/betmgm-promo-code-september-2026.jpg"
           },
           {
-            "id": "sport-05-2",
-            "title": "Use DraftKings promo code to get $150 bonus bets for Packers-Bears, Bills-Broncos, Rams-Seahawks NFL Christmas",
-            "url": "https://www.cbssports.com/betting/news/use-draftkings-promo-code-to-get-150-bonus-bets-for-packers-bears-bills-broncos-rams-seahawks-nfl-christmas/",
-            "date": "26 Dec, 04:14 AEDT",
-            "publishedAt": "2026-12-25T17:14:53.000Z",
-            "summary": "DraftKings offers $150 in bonus bets, paid within 14 days, after your first $5 wager for NFL betting on Christmas Day",
-            "image": "https://sportshub.cbsistatic.com/i/2026/09/21/58c9328c-818f-4a6b-9b3d-2f7d7296573e/draftkings-150-promo.png"
-          },
-          {
-            "id": "sport-05-3",
-            "title": "Best Kalshi promo code CBSSPORTS55: Earn $55 bonus for Packers vs. Bears, NFL Christmas Day, Week 16",
-            "url": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-55-bonus-packers-vs-bears-nfl-christmas-day-week-16/",
-            "date": "26 Dec, 04:10 AEDT",
-            "publishedAt": "2026-12-25T17:10:04.000Z",
-            "summary": "New Kalshi users can get a $55 bonus after making $25+ in trades on the NFC North Christmas Day showdown between the Packers and Bears",
-            "image": "https://sportshub.cbsistatic.com/i/2026/09/29/a90f0e22-5b54-4b88-8257-901a4e7cd93f/kalshi-promo-code-cbssports55.jpg"
-          },
-          {
-            "id": "sport-05-4",
-            "title": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for Packers-Bears, Bills-Broncos, Seahawks-Rams, NFL",
-            "url": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-packers-bears-bills-broncos-seahawks-rams-nfl/",
-            "date": "26 Dec, 04:07 AEDT",
-            "publishedAt": "2026-12-25T17:07:37.000Z",
-            "summary": "New Kalshi users can get a $55 bonus after making $25+ in trades on Christmas Day games",
-            "image": "https://sportshub.cbsistatic.com/i/2026/09/29/a90f0e22-5b54-4b88-8257-901a4e7cd93f/kalshi-promo-code-cbssports55.jpg"
-          },
-          {
-            "id": "sport-05-5",
-            "title": "College football score predictions for CFP and bowls in 2026-27: Model backs Northwestern, Oregon",
-            "url": "https://www.cbssports.com/betting/news/college-football-score-predictions-picks-bets-for-bowls-playoffs-2026-27/",
-            "date": "26 Dec, 04:01 AEDT",
-            "publishedAt": "2026-12-25T17:01:26.000Z",
-            "summary": "SportsLine's model has revealed its college football score predictions for every 2026-27 postseason game",
-            "image": "https://sportshub.cbsistatic.com/i/2026/12/25/2bf6595c-8e5d-4bc2-a85d-ac73735c28b6/dakorien-moore-oregon-ducks-imagn-images.jpg"
-          },
-          {
             "id": "sport-05-6",
-            "title": "Packers vs. Bears picks, odds, prediction, time: Betting preview, best bets for Christmas Day NFL Week 16",
-            "url": "https://www.cbssports.com/betting/news/packers-vs-bears-picks-odds-prediction-time-betting-preview-best-bets-for-christmas-day-nfl-week-16/",
-            "date": "26 Dec, 03:55 AEDT",
-            "publishedAt": "2026-12-25T16:55:08.000Z",
-            "summary": "Here's everything bettors need to know for Packers vs. Bears on Christmas Day in NFL Week 16",
-            "image": "https://sportshub.cbsistatic.com/i/2026/09/15/ad247b89-2bc2-4138-80bb-64d55f7d49d4/caleb-williams-bears.jpg"
+            "title": "Bills vs. Broncos picks, odds, prediction, time: Betting preview, best bets for NFL Christmas Day, Week 16",
+            "url": "https://www.cbssports.com/betting/news/bills-broncos-picks-odds-prediction-time-betting-preview-best-bets-nfl-christmas-day-week-16/",
+            "date": "26 Dec, 07:18 AEDT",
+            "publishedAt": "2026-12-25T20:18:34.000Z",
+            "summary": "Here's everything bettors need to know for a big AFC Bills vs. Broncos battle on Christmas Day in NFL Week 16",
+            "image": "https://sportshub.cbsistatic.com/i/2026/09/11/57cc3429-f268-4676-8a42-44995f49e58e/josh-allen-buffalo-bills.jpg"
           },
           {
             "id": "sport-05-7",
-            "title": "Packers vs. Bears odds, spread, picks: 2026 NFL Christmas Day predictions by expert on 51-21 run",
-            "url": "https://www.cbssports.com/betting/news/packers-bears-odds-spread-picks-2026-nfl-christmas-day-predictions-best-bets/",
-            "date": "26 Dec, 03:37 AEDT",
-            "publishedAt": "2026-12-25T16:37:14.000Z",
-            "summary": "R.J. White reveals his picks for the Green Bay Packers vs. Chicago Bears in the 2026 Week 16 Christmas Day matchup",
-            "image": "https://sportshub.cbsistatic.com/i/2026/11/03/f749773f-05d2-4224-9bec-86e1af2d7e87/jordan-love-green-bay-packers-imagn-images.jpg"
+            "title": "Lakers vs. 76ers prediction, odds, time: 2026 NBA picks for Christmas Day from proven model",
+            "url": "https://www.cbssports.com/betting/news/lakers-76ers-prediction-odds-game-time-2026-christmas-day-nba-picks-lebron-james-return-to-los-angeles/",
+            "date": "26 Dec, 07:00 AEDT",
+            "publishedAt": "2026-12-25T20:00:13.000Z",
+            "summary": "SportsLine's model reveals its Philadelphia 76ers vs. Los Angeles Lakers NBA best bets on Christmas Day as LeBron James makes his return to Los Angeles",
+            "image": "https://sportshub.cbsistatic.com/i/2026/11/02/64e497c1-87d8-4fff-8093-3508c022603c/lebron-james-philadelphia-76ers-imagn-images.jpg"
           },
           {
             "id": "sport-05-8",
-            "title": "Bears vs. Packers prediction, odds, time: 2026 NFL Christmas Day picks from proven model",
-            "url": "https://www.cbssports.com/betting/news/bears-packers-prediction-odds-time-2026-week-16-nfl-christmas-day-picks-best-bets/",
-            "date": "26 Dec, 03:19 AEDT",
-            "publishedAt": "2026-12-25T16:19:58.000Z",
-            "summary": "SportsLine's model reveals its Green Bay vs. Chicago picks and NFL best bets for Friday's matchup on Christmas Day",
-            "image": "https://sportshub.cbsistatic.com/i/2026/09/15/ad247b89-2bc2-4138-80bb-64d55f7d49d4/caleb-williams-bears.jpg"
+            "title": "Best Kalshi promo code CBSSPORTS55: Earn $55 bonus for Bills vs. Broncos, NFL Week 16 on Christmas Day",
+            "url": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-earn-55-bonus-bills-vs-broncos-nfl-week-16-christmas-day/",
+            "date": "26 Dec, 07:00 AEDT",
+            "publishedAt": "2026-12-25T20:00:11.000Z",
+            "summary": "New Kalshi users can get a $55 bonus after making $25+ in trades on Bills vs. Broncos on Christmas Day",
+            "image": "https://sportshub.cbsistatic.com/i/2026/09/29/a90f0e22-5b54-4b88-8257-901a4e7cd93f/kalshi-promo-code-cbssports55.jpg"
           },
           {
             "id": "sport-05-9",
-            "title": "NFL DFS, Christmas Day: Top daily Fantasy picks, lineups, advice for Friday's three-game slate",
-            "url": "https://www.cbssports.com/betting/news/nfl-dfs-christmas-day-2026-daily-fantasy-picks-lineups-draftkings-fanduel-contests/",
-            "date": "26 Dec, 03:13 AEDT",
-            "publishedAt": "2026-12-25T16:13:25.000Z",
-            "summary": "DFS millionaire Mike McClure shares his top daily Fantasy picks and advice for the NFL Christmas Day schedule featuring Bears vs. Packers, Bills vs. Broncos…",
-            "image": "https://sportshub.cbsistatic.com/i/2026/12/25/d74550f8-579c-4958-865b-99d78cd611e6/blake-corum-los-angeles-rams-imagn-images.jpg"
+            "title": "Winners and losers of NBA's Christmas slate: Victor Wembanyama leads the Spurs to victory over Knicks",
+            "url": "https://www.cbssports.com/nba/news/nba-christmas-2026-winners-losers/",
+            "date": "26 Dec, 07:06 AEDT",
+            "publishedAt": "2026-12-25T20:06:52.000Z",
+            "summary": "We have a packed five-game schedule on Friday and we've got it all covered",
+            "image": "https://sportshub.cbsistatic.com/i/2026/12/25/503d7709-caea-43a1-ad54-5e93285ce802/wemby-getty.png"
           },
           {
             "id": "sport-05-10",
-            "title": "NBA DFS, Christmas Day 2026: Top DraftKings, FanDuel daily Fantasy basketball picks include Jaylen Brown",
-            "url": "https://www.cbssports.com/betting/news/nba-dfs-christmas-day-2026-draftkings-fanduel-daily-fantasy-basketball-lineups-picks-draftkings-fanduel-contests/",
-            "date": "26 Dec, 03:04 AEDT",
-            "publishedAt": "2026-12-25T16:04:25.000Z",
-            "summary": "SportsLine's Mike McClure, a daily Fantasy pro with more than $2 million in winnings, gives optimal NBA DFS lineup advice for the five-game Christmas slate",
-            "image": "https://sportshub.cbsistatic.com/i/2026/12/25/9fcac60a-c51a-4aa9-bd5f-c274c7b2532d/jaylen-brown-philadelphia-76ers-imagn-images.jpg"
+            "title": "Bills vs. Broncos prediction, odds, time: 2026 NFL Christmas Day picks from proven model",
+            "url": "https://www.cbssports.com/betting/news/bills-broncos-prediction-odds-time-2026-nfl-christmas-day-picks-best-bets/",
+            "date": "26 Dec, 06:30 AEDT",
+            "publishedAt": "2026-12-25T19:30:17.000Z",
+            "summary": "SportsLine's model reveals its Denver vs. Buffalo best bets for their Week 16 NFL matchup on Christmas Day",
+            "image": "https://sportshub.cbsistatic.com/i/2026/12/25/bda12516-e867-4690-ae32-fc9522feb09e/josh-allen-buffalo-bills-imagn-images.jpg"
           }
         ]
       },
@@ -2137,93 +2137,93 @@
         "stories": [
           {
             "id": "sport-06-1",
-            "title": "Previewing Virginia Football’s Pinstripe Bowl matchup versus Northwestern",
-            "url": "https://sports.yahoo.com/college-football/articles/previewing-virginia-football-pinstripe-bowl-171018077.html",
-            "date": "26 Dec, 04:10 AEDT",
-            "publishedAt": "2026-12-25T17:10:18.000Z",
-            "summary": "An eight-win season is up for grabs at Yankee Stadium",
-            "image": "https://media.zenfs.com/en/sb_nation_articles_115/de5e3f8588f6de0acc495b7925008f36.jpg"
+            "title": "Betr Promo Code YAHOOBONUS. Get Up To $100 In Bonus. Rams at Seahawks Tonight.",
+            "url": "https://sports.yahoo.com/betting/article/betr-promo-code-yahoobonus-get-up-to-100-in-bonus-rams-at-seahawks-tonight-220000844.html",
+            "date": "26 Dec, 09:00 AEDT",
+            "publishedAt": "2026-12-25T22:00:00.000Z",
+            "summary": "The Betr promo code YAHOOBONUS gets new users a 50% match on a first purchase, up to $100 in Betr Bucks, plus a free entry.",
+            "image": "https://d29szjachogqwa.cloudfront.net/images/user-uploaded/betr-picks-banner-cta-121726-1_8078.jpg"
           },
           {
             "id": "sport-06-2",
-            "title": "LIVE! ALF League Results: Khamzat vs. MVP",
-            "url": "https://sports.yahoo.com/mma/articles/live-alf-league-results-khamzat-163000419.html",
-            "date": "26 Dec, 04:09 AEDT",
-            "publishedAt": "2026-12-25T17:09:15.000Z",
-            "summary": "Khamzat Chimaev, Michael Page clash in ALF League main event",
-            "image": "https://media.zenfs.com/en/sb_nation_articles_115/bad1ba006e4f5f8f985334d0d0d0ce7e.jpg"
+            "title": "Broncos vs. Bills: Week 16 Live Christmas Day Fan Discussion",
+            "url": "https://sports.yahoo.com/nfl/articles/broncos-vs-bills-week-16-210000758.html",
+            "date": "26 Dec, 08:57 AEDT",
+            "publishedAt": "2026-12-25T21:57:32.000Z",
+            "summary": "Join Mile High Report to discuss the action from this Week 16 Christmas Day matchup between the Denver Broncos and Buffalo Bills.",
+            "image": "https://media.zenfs.com/en/sb_nation_articles_115/10acafc2942640a85613f9fb9706b220.jpg"
           },
           {
             "id": "sport-06-3",
-            "title": "'The best captain is': Piyush Chawla picks his preferred skipper between MS Dhoni and Gautam Gambhir",
-            "url": "https://sports.yahoo.com/cricket/articles/best-captain-piyush-chawla-picks-170625098.html",
-            "date": "26 Dec, 04:06 AEDT",
-            "publishedAt": "2026-12-25T17:06:25.000Z",
-            "summary": "World Cup winner and former India all-rounder picks his pick between Gautam Gambhir and m MS Dhoni as his preferred captain.",
-            "image": "https://media.zenfs.com/en/the_cricket_news_articles_506/01fb339fca37fe9d0030c9f74760a12a"
+            "title": "Karl-Anthony Towns says he was surprised to get extension from Knicks after they had delayed talks",
+            "url": "https://sports.yahoo.com/nba/articles/karl-anthony-towns-says-surprised-215711277.html",
+            "date": "26 Dec, 08:57 AEDT",
+            "publishedAt": "2026-12-25T21:57:11.000Z",
+            "summary": "NEW YORK (AP) — Karl-Anthony Towns said Friday he was surprised to land a Christmas Eve contract extension with the New York Knicks.The All-Star center and the…",
+            "image": "https://s.yimg.com/lo/mysterio/api/01c63c2ee602c206162821151ab9c20b5983dd44ab7199bd89f97b76d19f325c/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fap.org%2Fe32c24d4ebd5f88f8fc3f52aeec38f65.jpg"
           },
           {
             "id": "sport-06-4",
-            "title": "WWE makes big Oba Femi, John Cena announcement on Christmas",
-            "url": "https://sports.yahoo.com/wrestling/articles/wwe-makes-big-oba-femi-170555180.html",
-            "date": "26 Dec, 04:05 AEDT",
-            "publishedAt": "2026-12-25T17:05:55.000Z",
-            "summary": "WWE announces Oba Femi’s return and special John Cena appearance on Christmas.",
-            "image": "https://media.zenfs.com/en/the_big_lead_articles_114/d79361c57a5f0d5cfdb250bf9b71b9b3.jpg"
+            "title": "Jordan Love: We’re all confident in Matt LaFleur",
+            "url": "https://sports.yahoo.com/nfl/articles/jordan-love-confident-matt-lafleur-215643351.html",
+            "date": "26 Dec, 08:56 AEDT",
+            "publishedAt": "2026-12-25T21:56:43.000Z",
+            "summary": "Clearly, Jordan Love doesn’t want a coaching change",
+            "image": "https://media.zenfs.com/en/sb_nation_articles_115/c67b93851ea5fb5daa3ef77d407987cb.jpg"
           },
           {
             "id": "sport-06-5",
-            "title": "Sabres GM confirms extension talks with breakout winger",
-            "url": "https://sports.yahoo.com/nhl/articles/sabres-gm-confirms-extension-talks-170432048.html",
-            "date": "26 Dec, 04:04 AEDT",
-            "publishedAt": "2026-12-25T17:04:32.000Z",
-            "summary": "The Buffalo Sabres have opened contract extension discussions with Jack Quinn , as general manager Jarmo Kekalainen confirmed the negotiations. The winger is…",
-            "image": "https://media.zenfs.com/en/clutchpoints_articles_939/b3236aa5fcd8f06085ce6b72b12df155.jpg"
+            "title": "Steelers young QB delivers fiery response to questions about his future",
+            "url": "https://sports.yahoo.com/nfl/articles/steelers-young-qb-delivers-fiery-215532085.html",
+            "date": "26 Dec, 08:55 AEDT",
+            "publishedAt": "2026-12-25T21:55:32.000Z",
+            "summary": "Pittsburgh Steelers quarterback Will Howard had a fiery response when asked about possibly auditioning for a future starting QB job in 2027 and beyond.",
+            "image": "https://s.yimg.com/lo/mysterio/api/3b8b39d60d0be0a17a357fb42e055832f93387a63ba78ff2b1ebe44427561a18/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpittsburgh_steelers_wire_usa_today_sports_articles_164%2Ff1fdd7834945c959e6a7e8b6a87bd5fd.jpg"
           },
           {
             "id": "sport-06-6",
-            "title": "Hawaii’s Kamuela Ka‘aihue leads UNLV over San Diego State in Hawaii Bowl",
-            "url": "https://sports.yahoo.com/college-football/articles/hawaii-kamuela-ka-aihue-leads-170400598.html",
-            "date": "26 Dec, 04:04 AEDT",
-            "publishedAt": "2026-12-25T17:04:00.000Z",
-            "summary": "What a homecoming … again. Roosevelt alum Kamuela Ka‘aihue of Papakolea contributed two second-half interceptions as UNLV’s defense joined the Rebels’…",
-            "image": ""
+            "title": "Five Buccaneers rookies to build around heading into 2027",
+            "url": "https://sports.yahoo.com/nfl/articles/five-buccaneers-rookies-build-around-215525708.html",
+            "date": "26 Dec, 08:55 AEDT",
+            "publishedAt": "2026-12-25T21:55:25.000Z",
+            "summary": "Despite a disappointing 2026 season, the Buccaneers have identified several young contributors who could become important pieces of the organization's future.",
+            "image": "https://s.yimg.com/lo/mysterio/api/f7a7eda3bdb32e6f9d17f35ecca89cdfaadd7f9a7276db36f29a7d8e195b4e78/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftampa_bay_buccaneers_wire_usa_today_sports_articles_162%2F15b07046de319432f8be8f05b3019e47.jpg"
           },
           {
             "id": "sport-06-7",
-            "title": "How to watch 3 NFL Christmas Day games in Week 16",
-            "url": "https://sports.yahoo.com/nfl/articles/watch-3-nfl-christmas-day-170324735.html",
-            "date": "26 Dec, 04:03 AEDT",
-            "publishedAt": "2026-12-25T17:03:24.000Z",
-            "summary": "The NFL has three games on Christmas Day. Here is how to watch all three.",
-            "image": "https://s.yimg.com/lo/mysterio/api/00e95f715aaf375cec2fe50360926e7b7e8b624b5e1b9c8a44e143340b13ead1/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Farizona_cardinals_wire_usa_today_sports_articles_662%2F7ef8978f317e4aa56e8dbc1cc89d1038.jpg"
+            "title": "Lions WR Amon-Ra St. Brown has positive injury update ahead of Giants game",
+            "url": "https://sports.yahoo.com/nfl/articles/lions-wr-amon-ra-st-215306572.html",
+            "date": "26 Dec, 08:53 AEDT",
+            "publishedAt": "2026-12-25T21:53:06.000Z",
+            "summary": "Amon-Ra St. Brown is inching closer to playing in the Detroit Lions’ Monday night showdown with the Green Bay Packers.",
+            "image": "https://media.zenfs.com/en/detroit_free_press_usa_today_sports_articles_655/39c790af8105b3c76a9dddb652641dac.jpg"
           },
           {
             "id": "sport-06-8",
-            "title": "America’s Team Is Now America’s Nightmare. Please Leave, Jerry Jones",
-            "url": "https://sports.yahoo.com/nfl/articles/america-team-now-america-nightmare-170323596.html",
-            "date": "26 Dec, 04:03 AEDT",
-            "publishedAt": "2026-12-25T17:03:23.000Z",
-            "summary": "Dallas Cowboys fans continue to defect since Jerry Jones bought the team. Over the last 30 years, Dallas hasn’t been to a Super Bowl - or even an NFC…",
-            "image": "https://media.zenfs.com/en/forbes_contributor_845/a5cfa436d9ef193b0485847c8567786f.jpg_up.jpg"
+            "title": "Lions WR Amon-Ra St. Brown has positive injury update ahead of Giants game",
+            "url": "https://sports.yahoo.com/nfl/articles/lions-wr-amon-ra-st-215306633.html",
+            "date": "26 Dec, 08:53 AEDT",
+            "publishedAt": "2026-12-25T21:53:06.000Z",
+            "summary": "Amon-Ra St. Brown is inching closer to playing in the Detroit Lions’ Monday night showdown with the Green Bay Packers.",
+            "image": "https://media.zenfs.com/en/detroit_free_press_natl_articles_245/39c790af8105b3c76a9dddb652641dac.jpg"
           },
           {
             "id": "sport-06-9",
-            "title": "Dabo Swinney thrilled with Clemson coaching hires despite painful process",
-            "url": "https://sports.yahoo.com/college-football/articles/dabo-swinney-thrilled-clemson-coaching-170239690.html",
-            "date": "26 Dec, 04:02 AEDT",
-            "publishedAt": "2026-12-25T17:02:39.000Z",
-            "summary": "Clemson head coach Dabo Swinney is thrilled with the end result as the Tigers add new coaches to the staff.",
-            "image": "https://s.yimg.com/lo/mysterio/api/7205b794d28b1825b534731430ffe4570ce2bb9b8fc02921b14fc0d8c31244b2/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fclemson_wire_usa_today_articles_107%2F457444b9b324e07d5846c5bd840d6e63.jpg"
+            "title": "Luka Doncic gifted the entire Lakers arena staff in a classy Christmas gesture",
+            "url": "https://sports.yahoo.com/nba/articles/luka-doncic-gifted-entire-lakers-215148503.html",
+            "date": "26 Dec, 08:51 AEDT",
+            "publishedAt": "2026-12-25T21:51:48.000Z",
+            "summary": "Doncic won't be at the arena, but the staff got some Christmas cheer courtesy of him.",
+            "image": "https://s.yimg.com/lo/mysterio/api/2ff0154b4602bb961f26c3cef766ac73d6510d011c0de8176e5c84bf39919d77/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fftw_outdoors_usa_today_article_609%2F8ba13a7864d13ca2dfef4daf6fac24fc.jpg"
           },
           {
             "id": "sport-06-10",
-            "title": "Bucky Irving shares thankful Christmas post after retirement turmoil",
-            "url": "https://sports.yahoo.com/nfl/articles/bucky-irving-shares-thankful-christmas-170201357.html",
-            "date": "26 Dec, 04:02 AEDT",
-            "publishedAt": "2026-12-25T17:02:01.000Z",
-            "summary": "Tampa Bay Buccaneers running back Bucky Irving shared a post to social media on Christmas morning.",
-            "image": "https://s.yimg.com/lo/mysterio/api/b345362f34a158695280b93852e1fad33a78685cb116e3672f17d139051a5d89/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_big_lead_articles_114%2F72faedf87f6bc1b6d2ee52ff278c52c2.jpg"
+            "title": "The 49ers are in first, but how did Christmas impact their ability to clinch the 1 seed?",
+            "url": "https://sports.yahoo.com/nfl/articles/49ers-first-did-christmas-impact-215103819.html",
+            "date": "26 Dec, 08:51 AEDT",
+            "publishedAt": "2026-12-25T21:51:03.000Z",
+            "summary": "We know the 49ers are in first place, but what happened on Christmas will impact them anyway.",
+            "image": "https://media.zenfs.com/en/sb_nation_articles_115/7405ac7098f5c8b90be984ad56c51ce9.jpg"
           }
         ]
       }
@@ -5148,6 +5148,27 @@
         "url": "https://www.espn.com/mma/fightcenter/_/id/600063620/league/ufc"
       },
       {
+        "id": "ufc-600064100",
+        "org": "ufc",
+        "isoDate": "2027-03-06T22:00Z",
+        "event": "UFC Fight Night: Vegas",
+        "venue": "Meta APEX, Las Vegas, USA",
+        "fighterA": "TBA",
+        "fighterB": "Opponent TBA",
+        "fighterAImg": "https://a.espncdn.com/i/headshots/mma/players/full/2431356.png",
+        "fighterBImg": "https://a.espncdn.com/i/headshots/mma/players/full/4402367.png",
+        "fighterAFlag": "https://www.espn.com/i/teamlogos/countries/500/blank.png",
+        "fighterBFlag": "https://www.espn.com/i/teamlogos/countries/500/blank.png",
+        "fighterARecord": "",
+        "fighterBRecord": "",
+        "division": "Main Event",
+        "isTitle": false,
+        "state": "pre",
+        "liveClock": "",
+        "source": "ESPN / UFC",
+        "url": "https://www.espn.com/mma/fightcenter/_/id/600064100/league/ufc"
+      },
+      {
         "id": "ufc-600063764",
         "org": "ufc",
         "isoDate": "2027-03-20T17:00Z",
@@ -5412,13 +5433,22 @@
     ],
     "photoWire": [
       {
-        "id": "wire-ufc-1-mmafighting",
+        "id": "wire-ufc-4-mmafighting",
         "org": "ufc",
         "source": "MMA Fighting",
-        "title": "LIVE! ALF League Results: Khamzat vs. MVP",
+        "title": "ALF League Results: Khamzat vs. MVP",
         "url": "https://www.mmafighting.com/ufc/528219/live-alf-league-results-khamzat-vs-mvp",
         "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/05/gettyimages-2275390568.jpg?quality=90&strip=all&crop=0,0,100,100",
-        "publishedAt": "2026-12-25T17:09:22.000Z"
+        "publishedAt": "2026-12-25T20:15:03.000Z"
+      },
+      {
+        "id": "wire-ufc-2-mmafighting",
+        "org": "ufc",
+        "source": "MMA Fighting",
+        "title": "ALF League results: Khamzat Chimaev shuts out savvy Michael Page in main event",
+        "url": "https://www.mmafighting.com/ufc/528317/alf-league-results-khamzat-chimaev-shuts-out-savvy-michael-page-in-main-event",
+        "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/Screenshot-2026-12-25-at-3.08.25-PM.png?quality=90&strip=all&crop=0,0,100,100",
+        "publishedAt": "2026-12-25T20:14:14.000Z"
       },
       {
         "id": "wire-boxing-1-badlefthook",
@@ -5430,31 +5460,13 @@
         "publishedAt": "2026-12-25T17:01:58.000Z"
       },
       {
-        "id": "wire-ufc-2-mmafighting",
+        "id": "wire-ufc-1-mmafighting",
         "org": "ufc",
         "source": "MMA Fighting",
-        "title": "The Battle for Christmas Part 3: Who is the greatest Christmas elf?",
-        "url": "https://www.mmafighting.com/ufc/527863/the-battle-for-christmas-part-3-who-is-the-greatest-christmas-elf",
-        "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/elf-tournament.jpg?quality=90&strip=all&crop=0,0,100,100",
-        "publishedAt": "2026-12-25T16:13:10.000Z"
-      },
-      {
-        "id": "wire-ufc-3-mmafighting",
-        "org": "ufc",
-        "source": "MMA Fighting",
-        "title": "Jake Paul releases defiant statement after 2nd straight knockout loss: ‘I didn’t come this far to let one night define me’",
-        "url": "https://www.mmafighting.com/boxing/528244/jake-paul-releases-defiant-statement-after-2nd-straight-knockout-loss-i-didnt-come-this-far-to-let-one-night-define-me",
-        "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/12242026_MF_PAUL-vs-DOUMBE-6.jpg?quality=90&strip=all&crop=0,0,100,100",
-        "publishedAt": "2026-12-25T15:36:27.000Z"
-      },
-      {
-        "id": "wire-ufc-4-mmafighting",
-        "org": "ufc",
-        "source": "MMA Fighting",
-        "title": "Jake Paul promoter slams KSI for ‘bullsh*t’ antics after near brawl in ring after knockout loss",
-        "url": "https://www.mmafighting.com/boxing/528181/jake-paul-promoter-slams-ksi-for-bullsht-antics-after-near-brawl-in-ring-after-knockout-loss",
-        "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/gettyimages-2310718430.jpg?quality=90&strip=all&crop=0,0,100,100",
-        "publishedAt": "2026-12-25T14:59:44.000Z"
+        "title": "KSI claims Jake Paul fight already signed, calls knockout loss a reality check: ‘You are not going to be a world champion’",
+        "url": "https://www.mmafighting.com/boxing/528231/ksi-claims-jake-paul-fight-already-signed-calls-knockout-loss-a-reality-check-you-are-not-going-to-be-a-world-champion",
+        "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/20261225_024322_Jake-Paul-vs-Cedric-Doumbe_42.jpg?quality=90&strip=all&crop=0,0,100,100",
+        "publishedAt": "2026-12-25T15:05:03.000Z"
       },
       {
         "id": "wire-boxing-2-skysportsboxing",
@@ -5473,6 +5485,15 @@
         "url": "https://www.skysports.com/boxing/news/12183/13627332/chantelle-cameron-beats-mikaela-mayer-on-jake-paul-vs-cedric-doumbe-card-to-retain-wbo-and-wba-super-welterweight-world-titles",
         "image": "https://e0.365dm.com/26/12/1920x1080/skysports-boxing-chantelle-cameron_7441105.jpg?20261224223828",
         "publishedAt": "2026-12-25T06:00:00.000Z"
+      },
+      {
+        "id": "wire-ufc-3-mmafighting",
+        "org": "ufc",
+        "source": "MMA Fighting",
+        "title": "Dustin Poirier details how he beat ‘God’s gift’ Conor McGregor in rematch, DM drama with wife",
+        "url": "https://www.mmafighting.com/ufc/527845/dustin-poirier-details-how-he-beat-gods-gift-conor-mcgregor-in-rematch-dm-drama-with-wife",
+        "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/gettyimages-1298056897.jpg?quality=90&strip=all&crop=0,0,100,100",
+        "publishedAt": "2026-12-25T00:40:29.000Z"
       },
       {
         "id": "wire-boxing-2-badlefthook",
@@ -5521,12 +5542,12 @@
       }
     ],
     "fighterPortraits": {
+      "Joseph Parker": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Joseph_Parker_2016.jpg/330px-Joseph_Parker_2016.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "Anthony Joshua": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Anthony_Joshua_Press_Conference_%28cropped%29.jpg/330px-Anthony_Joshua_Press_Conference_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "Tyson Fury": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Tyson_Fury_at_Place_Bell%2C_Laval_Quebec%2C_Canada_-_Dec_16_2017_%28cropped%29.jpg/330px-Tyson_Fury_at_Place_Bell%2C_Laval_Quebec%2C_Canada_-_Dec_16_2017_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "David Benavidez": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/David_Benavidez_2024.png/330px-David_Benavidez_2024.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "Joseph Parker": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Joseph_Parker_2016.jpg/330px-Joseph_Parker_2016.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "Dmitry Bivol": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Dmitry_Bivol_in_2023.jpg/330px-Dmitry_Bivol_in_2023.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "Canelo Alvarez": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Sa%C3%BAl_%C3%81lvarez.png/330px-Sa%C3%BAl_%C3%81lvarez.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "Dmitry Bivol": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Dmitry_Bivol_in_2023.jpg/330px-Dmitry_Bivol_in_2023.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "David Benavidez": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/David_Benavidez_2024.png/330px-David_Benavidez_2024.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "Daniel Dubois": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Daniel_Dubois_walkout_%28cropped%29.jpg/330px-Daniel_Dubois_walkout_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     }
   }
